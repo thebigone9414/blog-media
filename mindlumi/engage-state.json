@@ -51,15 +51,19 @@
   "replies": 0,
   "outside": 0,
   "answered": 0,
-  "checkedAt": "2026-11-28 22:27 KST",
-  "error": "post_unavailable"
+  "checkedAt": "2026-11-29 08:27 KST",
+  "error": "post_unavailable",
+  "skip": true,
+  "note": "비공개([교체됨], 11-14 운영 중 교체). 댓글 훑기에서 뺀다"
  },
  "https://www.youtube.com/watch?v=RWmNowp7oVY": {
   "replies": 0,
   "outside": 0,
   "answered": 0,
-  "checkedAt": "2026-11-28 22:27 KST",
-  "error": "post_unavailable"
+  "checkedAt": "2026-11-29 08:27 KST",
+  "error": "post_unavailable",
+  "skip": true,
+  "note": "비공개([교체됨], 11-14 운영 중 교체). 댓글 훑기에서 뺀다"
  },
  "https://www.youtube.com/watch?v=T3Sgu07oLK4": {
   "replies": 1,
@@ -744,5 +748,17 @@
   "outside": 0,
   "answered": 0,
   "checkedAt": "2026-11-28 22:27 KST"
+ },
+ "https://www.youtube.com/watch?v=VwalfichQfQ": {
+  "replies": 1,
+  "outside": 0,
+  "answered": 0,
+  "checkedAt": "2026-11-29 08:27 KST"
+ },
+ "https://www.instagram.com/reel/DgTYtwmqaA7/": {
+  "replies": 1,
+  "outside": 0,
+  "answered": 0,
+  "checkedAt": "2026-11-29 08:27 KST"
  }
 }
