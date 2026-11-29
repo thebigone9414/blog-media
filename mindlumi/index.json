@@ -1242,6 +1242,64 @@
    "tistory": null,
    "shorts": null,
    "excludeReason": null
+  },
+  {
+   "date": "2026-12-01",
+   "type": "people-shorts",
+   "title": "조코비치 사주에 앉은 구설의 별 🎾 끝자리 7년생이라면?",
+   "pairNaverPostId": "post_8566baa49ad83285",
+   "youtubePostId": "post_fd5e9d8ce176d9d0",
+   "snsPostId": "post_966c4c25b4e609ce",
+   "clipPostId": "post_0ffbc063bcfdc14d",
+   "status": "scheduled",
+   "scheduledAt": "2026-12-01T05:40+09:00",
+   "hookType": "인물 · 영화형(cine) 47초",
+   "mp4": "mindlumi/shorts/20261201-people-djokovic.mp4",
+   "spec": "_shorts/spec_mindlumi_20261201-people-djokovic-cine.json"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "guide",
+   "title": "마인드루미 사주 무료 명반 보는 법 - 원반과 제2명반을 나란히",
+   "categoryId": "22",
+   "naverPostId": "post_52906bcdc599d4b8",
+   "status": "scheduled",
+   "scheduledAt": "2026-12-02T05:40+09:00",
+   "keyword": "마인드루미",
+   "volume": "미측정(11-30 1페이지: 마인드루미 · 마인드루미 사주 우리 0건 / 마인드루미 자미두수 · mindlumi 우리 1·2위)",
+   "draft": "mindlumi/w49/g1.md",
+   "images": [
+    "mindlumi/w49/g1-1.png",
+    "mindlumi/w49/g1-chart-wonban.png",
+    "mindlumi/w49/g1-3.png",
+    "mindlumi/w49/g1-4.png",
+    "mindlumi/w49/g1-2.png",
+    "mindlumi/jensen-4-cta.png"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "type": "legend",
+   "episode": 19,
+   "title": "[자미두수 전설] 19화 - 타라(陀羅), 황천화",
+   "categoryId": "20",
+   "naverPostId": "post_5dbfbcd9c9c9a85e",
+   "youtubePostId": "post_562d65940b8ca71f",
+   "snsPostId": "post_c938572983333499",
+   "clipPostId": "post_9f0a65e5b259a4b5",
+   "youtubeTitle": "쓰러진 자리에 다시 선 장수가 끈기의 별이 됐다 | 자미두수 타라 #Shorts",
+   "status": "scheduled",
+   "scheduledAt": "글 2026-12-05T21:00 · 숏츠 21:30 +09:00",
+   "hookType": "이야기 · 영화형(cine) 46.5초",
+   "factCheck": "원전 대조 미완(이 환경에서 원문 쪽을 하나도 열지 못함). 발행 전 대조 필요",
+   "draft": "mindlumi/w49/a3.md",
+   "images": [
+    "_shorts/assets/mindlumi/char/wide/타라.jpg",
+    "mindlumi/w49/a3-2.png",
+    "mindlumi/w49/a3-3.png",
+    "mindlumi/jensen-4-cta.png"
+   ],
+   "mp4": "mindlumi/shorts/20261205-legend-tara-cine.mp4"
   }
  ]
 }
