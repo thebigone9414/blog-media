@@ -1,0 +1,39 @@
+{
+ "episode": "19화 타라 - 황천화",
+ "style": "Cinematic dark fantasy digital painting, square 1:1 composition with the main subject centered, ancient Chinese Shang dynasty mythic era, realistic painterly detail, dramatic film lighting, deep indigo and violet tones with warm gold firelight. Full-bleed image that fills the whole canvas, no border, no frame, no vignette edge. No text, no letters, no captions, no watermark, no blood, no gore.",
+ "scenes": [
+  {
+   "id": "01-hook",
+   "prompt": "A young warrior in ornate dark armor riding a pale jade-green qilin (a mythical horned, scaled, deer-like beast), holding a short silver war hammer in each hand, descending a misty mountain path toward a distant battlefield lit by campfires, seen from a low three-quarter angle."
+  },
+  {
+   "id": "02-mountain",
+   "prompt": "A small child in simple robes standing beside a tall old Taoist master with a long white beard at the mouth of a mountain cave temple high above a sea of clouds, pine trees, dawn light, the master's hand resting gently on the child's shoulder, both seen from behind looking out over the clouds."
+  },
+  {
+   "id": "03-father",
+   "prompt": "At the foot of a great stone fortress pass at night, a young Taoist warrior kneeling beside an older armored general who lies resting peacefully on the ground as if asleep, the young man holding a small glowing golden pill in his palm, soldiers with torches standing around in a quiet circle."
+  },
+  {
+   "id": "04-four",
+   "prompt": "Four towering armored generals standing side by side before a fortress city at dusk, one holding a sword, one a lute, one a closed jeweled umbrella, one with a small white creature on his arm, and in the foreground, small and seen from behind, a lone young warrior on a jade-green qilin facing them with two silver hammers."
+  },
+  {
+   "id": "05-vanguard",
+   "prompt": "A vast ancient army marching out through a mountain valley at sunrise with thousands of banners, and at the very front, far ahead of everyone else, a single young warrior riding a jade-green qilin, seen from behind and above."
+  },
+  {
+   "id": "06-swarm",
+   "prompt": "On a rocky mountain ridge at dusk, a dark swirling cloud of countless tiny flying insects pouring out of a small cloth pouch held up by a distant enemy rider, the swarm filling the sky, and a jade-green qilin rearing up on its hind legs in alarm in the foreground, its rider only a small silhouette."
+  },
+  {
+   "id": "07-empty",
+   "prompt": "A jade-green qilin standing alone with an empty saddle on a quiet ridge at twilight, two silver hammers resting on the ground beside it, and an older armored general standing a few steps away with his head bowed, seen from behind, long shadows, drifting mist."
+  },
+  {
+   "id": "08-chart",
+   "prompt": "A vast starry night sky above a sacred mountain peak silhouette, twelve softly glowing golden lights arranged in a large square ring in the sky like an ancient star chart, one light glowing a deeper steady amber than the others, drifting mist, calm and solemn."
+  }
+ ],
+ "requested": "2026-11-30 03:55 KST"
+}

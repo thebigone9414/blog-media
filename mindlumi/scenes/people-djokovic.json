@@ -1,0 +1,19 @@
+{
+ "episode": "인물 - 조코비치 거문화기",
+ "style": "Cinematic digital painting, square 1:1 composition with the main subject centered, modern setting, realistic painterly detail, dramatic film lighting, deep indigo and violet tones with warm gold light. Full-bleed image that fills the whole canvas, no border, no frame, no vignette edge. No people, no faces, no text, no letters, no numbers, no logos, no brand marks, no flags, no watermark.",
+ "scenes": [
+  {
+   "id": "01-court",
+   "prompt": "An empty professional tennis court at night inside a large dark stadium, seen from behind the baseline, a single tennis racket lying on the court surface with one tennis ball beside it, stadium floodlights cutting through haze, empty stands fading into darkness."
+  },
+  {
+   "id": "02-chair",
+   "prompt": "A tall empty tennis umpire's chair standing beside the net of an empty tennis court at night, lit by a single cold spotlight from above, the rest of the stadium dark, one tennis ball resting on the court near the base of the chair."
+  },
+  {
+   "id": "03-trophy",
+   "prompt": "A row of plain golden trophy cups on a dark stone shelf, softly lit by warm golden light from above, the row receding into deep violet darkness, dust motes floating in the light."
+  }
+ ],
+ "requested": "2026-11-30 03:55 KST"
+}
