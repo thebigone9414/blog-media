@@ -1,0 +1,82 @@
+{
+ "series": "MindLumi",
+ "layout": "cine",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "cards": [
+  {
+   "title": "쓰러진 자리에 다시 선 장수가<br><b>끈기의 별</b>이 됐다",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-19/01-hook.jpg",
+   "narration": "한 번 쓰러진 장수가 다시 일어나 끈기의 별이 됐습니다. 봉신연의의 황천화입니다.",
+   "dur": 5.5,
+   "ep": "19화 타라",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-19/02-mountain.jpg",
+   "narration": "{3살에|세살에} 산으로 간 아이였습니다. 도인 밑에서 자랐죠.",
+   "dur": 4.5,
+   "ep": "19화 타라",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-19/03-father.jpg",
+   "narration": "아버지가 관문 아래 쓰러지자, 산에서 내려와 약으로 깨웠습니다.",
+   "dur": 5,
+   "ep": "19화 타라",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-19/04-four.jpg",
+   "narration": "네 장수와의 첫 싸움에서는 자신이 쓰러졌습니다. 스승이 되살렸고, 그는 같은 싸움터로 돌아가 이겼습니다.",
+   "dur": 7.5,
+   "ep": "19화 타라",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-19/05-vanguard.jpg",
+   "narration": "그 뒤로 그는 늘 대군의 앞에 섰습니다.",
+   "dur": 3.5,
+   "ep": "19화 타라",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-19/06-swarm.jpg",
+   "narration": "하지만 한 고개에서 벌 떼가 그의 기린을 덮쳤습니다.",
+   "dur": 4.5,
+   "ep": "19화 타라",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-19/07-empty.jpg",
+   "narration": "그는 돌아오지 못했습니다. 그래서 타라는 더디지만 놓지 않는 별입니다.",
+   "dur": 6,
+   "ep": "19화 타라",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "내 <b>타라</b>는<br>어느 궁에?",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-19/08-chart.jpg",
+   "narration": "이 끈기가 일에 있는지 돈에 있는지는 내 명반의 궁이 정합니다.",
+   "dur": 5,
+   "ep": "19화 타라",
+   "tag": "자미두수 전설",
+   "cta": true
+  }
+ ]
+}

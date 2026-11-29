@@ -638,7 +638,7 @@ const CineView: React.FC<{ card: Card; data: Data; total: number }> = ({ card, d
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(7,6,12,0.75) 0%, rgba(7,6,12,0.15) 12%, rgba(7,6,12,0.15) 55%, rgba(7,6,12,0.92) 72%, #07060c 100%)" }} />
       {/* 위: 연재 이름 */}
       <div style={{ position: "absolute", top: 96, left: 0, right: 0, textAlign: "center", fontFamily: SFONT, color: CINE_GOLD, fontSize: 34, fontWeight: 700, letterSpacing: 6 }}>
-        {data.series === "MindLumi" ? "자미두수 전설" : data.series}{card.ep ? ` · ${card.ep}` : ""}
+        {card.kicker ?? (data.series === "MindLumi" ? "자미두수 전설" : data.series)}{card.ep ? ` · ${card.ep}` : ""}
       </div>
       <div style={{ position: "absolute", top: 154, left: "50%", width: 90, height: 2, marginLeft: -45, background: CINE_GOLD, opacity: 0.7 }} />
       {/* 그림 칸 */}

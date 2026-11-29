@@ -1,0 +1,75 @@
+{
+ "series": "MindLumi",
+ "layout": "cine",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 무료로 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "cards": [
+  {
+   "title": "<b>조코비치</b>가 타고난<br><b>구설의 별</b>",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/char/square/거문.jpg",
+   "narration": "조코비치가 타고난 구설의 별, 거문화기입니다. 끝자리 {7년생은|칠년생은} 모두 타고납니다.",
+   "dur": 3,
+   "kicker": "사주로 읽는 사람 · 조코비치",
+   "tag": "인물 명반",
+   "sub": "생시 확인 · Astro-Databank AA 등급"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/people-djokovic/01-court.jpg",
+   "narration": "{1987년생|천구백팔십칠년생} 테니스 선수 조코비치. 생시는 출생등록부로 확인됐습니다.",
+   "dur": 3,
+   "kicker": "사주로 읽는 사람 · 조코비치",
+   "tag": "인물 명반"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/mindlumi/people/assets/djokovic-cine-wonban.png",
+   "narration": "나 자신의 자리, 명궁에 거문화기가 있습니다.",
+   "dur": 3,
+   "kicker": "사주로 읽는 사람 · 조코비치",
+   "tag": "인물 명반"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/mindlumi/people/assets/djokovic-cine-secondary.png",
+   "narration": "{제2명반을|제이명반을} 겹치면 부모궁으로 갑니다. 나를 판정하는 윗자리입니다.",
+   "dur": 3,
+   "kicker": "사주로 읽는 사람 · 조코비치",
+   "tag": "인물 명반"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/people-djokovic/02-chair.jpg",
+   "narration": "{2020년|이천이십년} {US오픈|유에스오픈} 실격, {2022년|이천이십이년} 호주 비자 취소. 상대는 심판과 당국이었습니다.",
+   "dur": 3,
+   "kicker": "사주로 읽는 사람 · 조코비치",
+   "tag": "인물 명반"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/people-djokovic/03-trophy.jpg",
+   "narration": "다만 한 사람의 사례입니다. 메이저 최다 우승도 같은 명반입니다.",
+   "dur": 3,
+   "kicker": "사주로 읽는 사람 · 조코비치",
+   "tag": "인물 명반"
+  },
+  {
+   "title": "내 <b>거문</b>은<br>어느 궁에?",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-18/07-chart.jpg",
+   "narration": "{2027년은|이천이십칠년은} 모두에게 거문화기의 해입니다. 내 거문은 어디일까요? 네이버에서 마인드루미를 검색하세요.",
+   "dur": 3,
+   "kicker": "사주로 읽는 사람 · 조코비치",
+   "tag": "인물 명반",
+   "cta": true
+  }
+ ]
+}
