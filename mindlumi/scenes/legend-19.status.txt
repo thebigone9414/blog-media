@@ -1,0 +1,11 @@
+2026-11-29 18:45 UTC
+model=gemini-3.1-flash-image
+variant=v1beta-imageConfig
+success 01-hook 1024x1024
+success 02-mountain 1024x1024
+success 03-father 1024x1024
+success 04-four 1024x1024
+success 05-vanguard 1024x1024
+success 06-swarm 1024x1024
+success 07-empty 1024x1024
+success 08-chart 1024x1024
