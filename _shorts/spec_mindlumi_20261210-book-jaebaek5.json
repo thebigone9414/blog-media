@@ -1,0 +1,71 @@
+{
+ "series": "MindLumi",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "cards": [
+  {
+   "dur": 22,
+   "pop": true,
+   "motion": true,
+   "theme": "violet",
+   "tag": "열두 궁 책",
+   "kicker": "자미두수로 보는 내 사주",
+   "title": "내 <b>재백궁</b> 별은<br>어떤 돈?",
+   "pill": "💰 열네 별 가운데 다섯 별만",
+   "rows": [
+    [
+     "자미",
+     "자미",
+     "창고가 가득 차는 재물"
+    ],
+    [
+     "무곡",
+     "무곡",
+     "타고난 재물의 별"
+    ],
+    [
+     "천부",
+     "천부",
+     "든든한 재물 창고"
+    ],
+    [
+     "태음",
+     "태음",
+     "밝으면 창고 가득",
+     "어두우면 흩어진다"
+    ],
+    [
+     "탐랑",
+     "탐랑",
+     "한꺼번에 큰돈을 만지는 기운"
+    ]
+   ],
+   "col2W": 150,
+   "faceBase": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/face/",
+   "note": "나머지 아홉 별은 무료 요약본에 · mindlumi.ai",
+   "narration": "내 재백궁에는 어떤 별이 있나요? 돈이 들어오고 머무는 방식이 별마다 다릅니다.",
+   "narration2": "내 재백궁 별이 무엇인지는 마인드루미에서 무료로 확인하세요. 열네 별 표는 무료 요약본에, 전체 책은 탈잉에 있습니다.",
+   "narration2_at": 13.5,
+   "ask": "👉 내 명반 확인 · mindlumi.ai",
+   "ask2": "💬 내 재백궁 별은? 댓글로",
+   "hero": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/book/cover-square.jpg",
+   "example": {
+    "src": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/book/card-sample.jpg",
+    "h": 1331,
+    "heading": "에는 별마다 한 장씩",
+    "headingHl": "책",
+    "pill": "📖 열두 궁으로 읽는 나의 삶",
+    "foot": "👉 요약본 무료 · mindlumi.ai"
+   }
+  }
+ ]
+}
