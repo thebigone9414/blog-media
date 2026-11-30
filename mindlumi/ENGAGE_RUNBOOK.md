@@ -27,6 +27,7 @@
             유튜브 conn_40c47188dd302b4b · 인스타그램 conn_5f606a836d079e9b · 네이버 블로그 conn_1454e4b39c72db9a
             (틱톡은 댓글을 읽을 수 없고 네이버 클립은 댓글 쓰기가 안 된다 - 「못 읽음」으로 적고, 운영자가 앱에서 볼 것으로 보고에 건수 대신 그 사실을 남긴다)
             ⚠️ list_channel_posts limit 100 은 본문이 통째로 와서 한 채널에 5만 자가 넘는다(11-22). 전체 훑기는 engage-state.json 의 주소로 list_replies 를 돌리고,
+               ⚠️ list_replies 는 분당 60건 한도다(12-01 rate_limited 11건). 나란히 부를 때 1분에 55건을 넘기지 않는다
                새 글 찾기는 list_posts(우리가 올린 것)와 index.json 으로 한다. list_channel_posts 는 달마다 한 번, 빠진 옛 글을 찾을 때만 쓴다
             ⚠️ 유튜브 · 인스타그램은 list_replies 의 mine 값이 우리 댓글에도 false 다. 계정 이름(MindLumi_ai · mindlumi2026)으로 우리 것을 가린다
 읽기        각 글·영상에 list_replies. 우리 계정이 아직 답하지 않은 바깥 댓글을 전부 모은다

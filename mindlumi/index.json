@@ -425,7 +425,12 @@
    "tiktokUrl": "https://www.tiktok.com/@mindlumi_ai/video/7713695492873440518",
    "clipUrl": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=FED8CBEE705DA9E5DC6CD96732A009E527A9",
    "playlist": "",
-   "playlistTodo": "2027 신년운세 - 자미두수로 보는 정미년 (PC 대화에서 넣는다)"
+   "playlistTodo": "2027 신년운세 - 자미두수로 보는 정미년 (PC 대화에서 넣는다)",
+   "views24h": {
+    "youtube": 1,
+    "measuredAt": "2026-12-01T06:22+09:00",
+    "note": "발행 23시간 뒤. 07:30 발행분(장부 6번 둘째 표본). 인스타 0 · 틱톡 0"
+   }
   },
   {
    "logNo": "224477055499",
@@ -1258,11 +1263,19 @@
    "youtubePostId": "post_fd5e9d8ce176d9d0",
    "snsPostId": "post_966c4c25b4e609ce",
    "clipPostId": "post_0ffbc063bcfdc14d",
-   "status": "scheduled",
+   "status": "published",
    "scheduledAt": "2026-12-01T05:40+09:00",
    "hookType": "인물 · 영화형(cine) 47초",
    "mp4": "mindlumi/shorts/20261201-people-djokovic.mp4",
-   "spec": "_shorts/spec_mindlumi_20261201-people-djokovic-cine.json"
+   "spec": "_shorts/spec_mindlumi_20261201-people-djokovic-cine.json",
+   "naverUrl": "https://blog.naver.com/sweetspring978/224499149202",
+   "youtubeUrl": "https://www.youtube.com/watch?v=Qiq09CfuqyE",
+   "instagramUrl": "https://www.instagram.com/reel/DgYSRyiSn8_/",
+   "tiktokUrl": "https://www.tiktok.com/@mindlumi_ai/video/7714067245000903956",
+   "clipUrl": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=E2BC00A0AB96A012183647613EF5C6E1CFAC",
+   "shortsPublishedAt": "2026-12-01 05:40~05:42 (글 05:42)",
+   "playlist": "",
+   "playlistTodo": "인물 명반 - 자미두수로 읽는 사람 (PC 대화에서 넣는다)"
   },
   {
    "date": "2026-12-02",
@@ -1282,7 +1295,8 @@
     "mindlumi/w49/g1-4.png",
     "mindlumi/w49/g1-2.png",
     "mindlumi/jensen-4-cta.png"
-   ]
+   ],
+   "mediaNote": "12-01 06:18 그림 6장 다시 올림, 만료 12-03 06:18"
   },
   {
    "date": "2026-12-05",
