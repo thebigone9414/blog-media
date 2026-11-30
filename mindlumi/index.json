@@ -407,7 +407,7 @@
    "snsPostId": "post_113e9b186c1f1386",
    "clipPostId": "post_4c1ce90a89f8041c",
    "youtubeTitle": "내년엔 내 뜻대로 하고 싶은가요? 💪 천동이 여기 있다면 2027 #신년운세 #자미두수",
-   "status": "scheduled",
+   "status": "published",
    "scheduledAt": "2026-11-30T05:40+09:00",
    "hookType": "12궁 표 · 문제 훅",
    "shortsKind": "궁",
@@ -418,7 +418,14 @@
    "mp4": "mindlumi/shorts/20261130-palace-cheondong-hwagwon-m.mp4",
    "youtubeAt": "2026-11-30T07:30+09:00",
    "youtubeAtNote": "11-25 메인: 유튜브만 07:30 으로(장부 6번 판정). 인스타 · 틱톡 · 클립은 05:40 그대로",
-   "mediaNote": "11-28 22:27 영상 다시 올림(3건 교체), 만료 11-30 22:27"
+   "mediaNote": "11-28 22:27 영상 다시 올림(3건 교체), 만료 11-30 22:27",
+   "shortsPublishedAt": "2026-11-30 05:40~05:42 (유튜브 07:30)",
+   "youtubeUrl": "https://www.youtube.com/watch?v=WmgIMJgqwNE",
+   "instagramUrl": "https://www.instagram.com/reel/DgVtgqJB8Rq/",
+   "tiktokUrl": "https://www.tiktok.com/@mindlumi_ai/video/7713695492873440518",
+   "clipUrl": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=FED8CBEE705DA9E5DC6CD96732A009E527A9",
+   "playlist": "",
+   "playlistTodo": "2027 신년운세 - 자미두수로 보는 정미년 (PC 대화에서 넣는다)"
   },
   {
    "logNo": "224477055499",
@@ -1291,7 +1298,7 @@
    "status": "scheduled",
    "scheduledAt": "글 2026-12-05T21:00 · 숏츠 21:30 +09:00",
    "hookType": "이야기 · 영화형(cine) 46.5초",
-   "factCheck": "원전 대조 미완(이 환경에서 원문 쪽을 하나도 열지 못함). 발행 전 대조 필요",
+   "factCheck": "11-30 08:50 메인: 원문은 이 회차에서도 열지 못함. factsNotConfirmed 8줄을 줄거리 지식으로만 대조 - 어긋난 곳 0. 원문 대조는 미완 그대로",
    "draft": "mindlumi/w49/a3.md",
    "images": [
     "_shorts/assets/mindlumi/char/wide/타라.jpg",
