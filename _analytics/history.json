@@ -2,6 +2,538 @@
  "note": "매주 전략 점검이 누적한다. 최신 실행이 runs 맨 앞. 숫자는 도구가 준 값 그대로, 못 읽은 것은 unread 에 적는다.",
  "runs": [
   {
+   "checkedAt": "2026-12-02 04:51 KST",
+   "window": "2026-11-04 ~ 2026-12-02",
+   "source": "uplika get_insights (누적값. 도구가 표시한 값의 기준일은 2026-12-01, 날짜는 한국 시간 발행일)",
+   "totals": {
+    "유튜브 쇼츠": {
+     "count": 9,
+     "views": 482,
+     "11-28 3편": 347,
+     "11-21 3편": 52,
+     "11-14 3편": 83
+    },
+    "인스타 릴스": {
+     "count": 6,
+     "views": 0
+    },
+    "틱톡": {
+     "count": 6,
+     "views": 389,
+     "11-28 3편": 173,
+     "11-21 3편": 216
+    },
+    "네이버 클립": {
+     "count": 6,
+     "views": 18
+    },
+    "네이버 블로그": {
+     "count": 12,
+     "views": 272,
+     "정보시스템감리 4편": 186,
+     "주간 AI 4편": 46,
+     "주간 시황 4편": 40,
+     "창 밖 추적 11편·12편": 166
+    }
+   },
+   "unread": [
+    "네이버 클립 댓글: 도구가 댓글 수를 주지 않음",
+    "네이버 블로그 성적표(get_naver_visibility): 기록이 비어 있음(checkedPosts 0). 키워드를 새로 읽지 않음",
+    "블로그 10편과 10-31 주간 글 2편: 4주 창 밖이라 읽지 않음",
+    "16편 블로그 댓글 목록: 읽지 않음(수 1건만 확인)",
+    "웹 검색 3회 중 2회는 지난해 기사만 돌려줌"
+   ],
+   "comments": [
+    {
+     "where": "네이버 블로그 11-28 주간 시황",
+     "who": "바깥 1명",
+     "gist": "글의 「숏커버형 반등」 대목에 공감, 다음 주 변수로 젠슨 황 청문회를 꼽음. 운영 계정이 답글을 달았다"
+    },
+    {
+     "where": "숏츠 4채널 12편(11-21 · 11-28)",
+     "who": "바깥 0",
+     "gist": "유튜브·릴스 댓글은 모두 운영 계정 첫 댓글, 틱톡 0"
+    }
+   ],
+   "outside": {
+    "source": "uplika search_youtube_videos (format shorts, 5회)",
+    "searches": [
+     {
+      "q": "젠슨 황 복귀",
+      "period": "1m",
+      "note": "상위 12건이 14.7만~644만 회. 11-23~25 발행분이 대부분. 「트럼프가 젠슨 황을 11일만에 복귀시킨 이유」 167,162회/구독 2.7만 58초(11-28 발행)"
+     },
+     {
+      "q": "정보시스템감리사",
+      "period": "1m",
+      "note": "12건 중 11건이 한 채널(구독 292명)의 퀴즈형, 42~397회, 21~56초. 새로 보인 1건: 「정보시스템감리사 자격증, IT 경력자라면 도전할 만할까? 응시자격·시험·취업 전망」 67회/구독 7명 10초(11-27)"
+     },
+     {
+      "q": "AI 뉴스 정리",
+      "period": "1m",
+      "note": "9건 중 7건이 방송사·대형 채널의 사건 뉴스(수능 AI 안경, 젠슨 황). 주간 묶음형 없음. 「AI 안경 쓰고 수능 보면 생기는 일, 1분 컷 정리」 4,346회/구독 3,700명 49초"
+     },
+     {
+      "q": "코스피 주간",
+      "period": "1m",
+      "note": "「다음 주 코스피, 운명의 일정 4개」 1,327회/구독 165명 39초, 「코스피 하루 +6%, 다음 날 -6% 한 주는 +0.9% | 주간 결산 11/28」 1,062회/구독 112명 40초, 「2026-11-28 주간요약 / 개인이 판 4조 원, 누가 사 갔을까」 1,018회/구독 55명 47초, 「코스피 하루 ±6% 오르내린 11월 셋째 주, 성적은? 다음 주는?」 1,106회/구독 20명 59초"
+     },
+     {
+      "q": "IT 자격증 연봉",
+      "period": "3m",
+      "note": "3건뿐, 지난주와 같음. 「스펙 부족할 때 연봉 UP 시켜줄 IT 최고 자격증 ㅣ 정보보안기사 응시자격」 2,174회/구독 63명 52초"
+     }
+    ]
+   },
+   "items": [
+    {
+     "date": "2026-11-28",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "title": "정보시스템감리에서 자주 잡는 결함 5가지는? (화면 제목: 정보시스템감리 자주 잡는 결함?)",
+     "views": 23,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.youtube.com/watch?v=iWyR-LpGAw0",
+     "note": "비교 기준 꼴. 날짜별 11-29 12 / 11-30 14 / 12-01 23. 댓글 1건은 운영 계정 첫 댓글. 시청자 댓글 0"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 AI",
+     "channel": "유튜브 쇼츠",
+     "title": "젠슨 황, 사임 11일 만에 엔비디아 CEO 복귀 - 무슨 일이 있었나? (화면 제목: 젠슨 황 복귀, 11일간 무슨 일?)",
+     "views": 317,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.youtube.com/watch?v=eKNJp1nx8Xs",
+     "note": "실험 A 주제 1개 풀이. 날짜별 11-29 307 / 11-30 318 / 12-01 317(도구 값 그대로). 댓글 목록 확인 - 운영 계정 첫 댓글 1건뿐"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 시황",
+     "channel": "유튜브 쇼츠",
+     "title": "코스피 주간 +0.94%, 다음 주 확인할 일정 3가지는? (화면 제목: 코스피 +0.94%, 다음 주 볼 3가지)",
+     "views": 7,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.youtube.com/watch?v=JMYb9BiOrFE",
+     "note": "실험 B 다음 주 일정 3가지. 11-29 부터 7 그대로. 댓글 1건은 운영 계정 첫 댓글. 시청자 댓글 0"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "title": "정보시스템감리 지적사항, 다 같은 무게일까? 📝 필수·협의·권고",
+     "views": 27,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.youtube.com/watch?v=64VUavbBsKg",
+     "note": "11-24 11 / 11-28 16 / 12-01 27. 발행 뒤에도 늘고 있음"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "주간 AI",
+     "channel": "유튜브 쇼츠",
+     "title": "이번 주 AI, 6가지로 정리 🤖 엔비디아 1,158억 달러·앤트로픽 상장",
+     "views": 17,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.youtube.com/watch?v=-gD2cQ5zEtk",
+     "note": "11-24 16 / 12-01 17"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "주간 시황",
+     "channel": "유튜브 쇼츠",
+     "title": "코스피 -7.95%, 누가 팔았나? 📉 11월 16일-20일 주간 시황 숫자판",
+     "views": 8,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.youtube.com/watch?v=Oc1ffQPygyQ",
+     "note": "11-24 7 / 12-01 8"
+    },
+    {
+     "date": "2026-11-14",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "title": "감사가 아니라 감리다 | 감리와 감사, 뭐가 다를까?",
+     "views": 24,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=nUAsR0p6jiE",
+     "note": "8카드 약 50초. 11-24 22 / 12-01 24"
+    },
+    {
+     "date": "2026-11-14",
+     "series": "주간 AI",
+     "channel": "유튜브 쇼츠",
+     "title": "소프트뱅크 71억 달러 적자? 이번 주 AI 3줄 요약",
+     "views": 27,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=oF4E33jRmT4",
+     "note": "8카드 약 50초"
+    },
+    {
+     "date": "2026-11-14",
+     "series": "주간 시황",
+     "channel": "유튜브 쇼츠",
+     "title": "코스피 +4.56% 반등, 누가 샀나? | 주간 시황",
+     "views": 32,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=3apjR0TEU_A",
+     "note": "8카드 약 50초. 11-17 이후 그대로"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "정보시스템감리",
+     "channel": "틱톡",
+     "title": "정보시스템감리에서 자주 잡는 결함 5가지는? (화면 제목: 정보시스템감리 자주 잡는 결함?)",
+     "views": 60,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7713032286588980488",
+     "note": "공유 0. 좋아요 1건은 틱톡 첫 좋아요"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 AI",
+     "channel": "틱톡",
+     "title": "젠슨 황, 사임 11일 만에 엔비디아 CEO 복귀 - 무슨 일이 있었나? (화면 제목: 젠슨 황 복귀, 11일간 무슨 일?)",
+     "views": 56,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7713033203652627764",
+     "note": "공유 0"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 시황",
+     "channel": "틱톡",
+     "title": "코스피 주간 +0.94%, 다음 주 확인할 일정 3가지는? (화면 제목: 코스피 +0.94%, 다음 주 볼 3가지)",
+     "views": 57,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7713034462669327668",
+     "note": "공유 0"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "정보시스템감리",
+     "channel": "틱톡",
+     "title": "정보시스템감리 지적사항, 다 같은 무게일까? 📝 필수·협의·권고",
+     "views": 102,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7710458245864770836",
+     "note": "11-28 이후 그대로"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "주간 AI",
+     "channel": "틱톡",
+     "title": "이번 주 AI, 6가지로 정리 🤖 엔비디아 1,158억 달러·앤트로픽 상장",
+     "views": 27,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7710463385032330517",
+     "note": "11-28 이후 그대로"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "주간 시황",
+     "channel": "틱톡",
+     "title": "코스피 -7.95%, 누가 팔았나? 📉 11월 16일-20일 주간 시황 숫자판",
+     "views": 87,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7710460814028786952",
+     "note": "11-28 이후 그대로"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "정보시스템감리",
+     "channel": "인스타 릴스",
+     "title": "정보시스템감리에서 자주 잡는 결함 5가지는? (화면 제목: 정보시스템감리 자주 잡는 결함?)",
+     "views": 0,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.instagram.com/reel/DgREy5Oo1JZ/",
+     "note": "보관용(운영자 지정 11-28). 기록만. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 AI",
+     "channel": "인스타 릴스",
+     "title": "젠슨 황, 사임 11일 만에 엔비디아 CEO 복귀 - 무슨 일이 있었나? (화면 제목: 젠슨 황 복귀, 11일간 무슨 일?)",
+     "views": 0,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.instagram.com/reel/DgRE3yoBigJ/",
+     "note": "보관용(운영자 지정 11-28). 기록만. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 시황",
+     "channel": "인스타 릴스",
+     "title": "코스피 주간 +0.94%, 다음 주 확인할 일정 3가지는? (화면 제목: 코스피 +0.94%, 다음 주 볼 3가지)",
+     "views": 0,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.instagram.com/reel/DgRE86MgoY6/",
+     "note": "보관용(운영자 지정 11-28). 기록만. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "정보시스템감리",
+     "channel": "인스타 릴스",
+     "title": "정보시스템감리 지적사항, 다 같은 무게일까? 📝 필수·협의·권고",
+     "views": 0,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.instagram.com/reel/Df_NKlgC_Kz/",
+     "note": "보관용(운영자 지정 11-28). 기록만. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "주간 AI",
+     "channel": "인스타 릴스",
+     "title": "이번 주 AI, 6가지로 정리 🤖 엔비디아 1,158억 달러·앤트로픽 상장",
+     "views": 0,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.instagram.com/reel/Df_NcwjBr2f/",
+     "note": "보관용(운영자 지정 11-28). 기록만. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "주간 시황",
+     "channel": "인스타 릴스",
+     "title": "코스피 -7.95%, 누가 팔았나? 📉 11월 16일-20일 주간 시황 숫자판",
+     "views": 0,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.instagram.com/reel/Df_NVRUTf97/",
+     "note": "보관용(운영자 지정 11-28). 기록만. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "정보시스템감리",
+     "channel": "네이버 클립",
+     "title": "정보시스템감리에서 자주 잡는 결함 5가지는? (화면 제목: 정보시스템감리 자주 잡는 결함?)",
+     "views": 0,
+     "likes": 0,
+     "comments": null,
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 AI",
+     "channel": "네이버 클립",
+     "title": "젠슨 황, 사임 11일 만에 엔비디아 CEO 복귀 - 무슨 일이 있었나? (화면 제목: 젠슨 황 복귀, 11일간 무슨 일?)",
+     "views": 0,
+     "likes": 0,
+     "comments": null,
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 시황",
+     "channel": "네이버 클립",
+     "title": "코스피 주간 +0.94%, 다음 주 확인할 일정 3가지는? (화면 제목: 코스피 +0.94%, 다음 주 볼 3가지)",
+     "views": 9,
+     "likes": 0,
+     "comments": null,
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "정보시스템감리",
+     "channel": "네이버 클립",
+     "title": "정보시스템감리 지적사항, 다 같은 무게일까? 📝 필수·협의·권고",
+     "views": 3,
+     "likes": 0,
+     "comments": null,
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "주간 AI",
+     "channel": "네이버 클립",
+     "title": "이번 주 AI, 6가지로 정리 🤖 엔비디아 1,158억 달러·앤트로픽 상장",
+     "views": 6,
+     "likes": 0,
+     "comments": null,
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "주간 시황",
+     "channel": "네이버 클립",
+     "title": "코스피 -7.95%, 누가 팔았나? 📉 11월 16일-20일 주간 시황 숫자판",
+     "views": 0,
+     "likes": 0,
+     "comments": null,
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 16. 감리 지적사항 사례, 감리사가 자주 잡아내는 결함들",
+     "views": 15,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://blog.naver.com/sureview26/224495488165",
+     "note": "댓글 목록은 읽지 않음(1건, 운영 계정 첫 댓글로 추정)"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 시황",
+     "channel": "네이버 블로그",
+     "title": "[주간 시황] 코스피 +0.94% 제자리, 코스닥 +9.81% 급반등",
+     "views": 13,
+     "likes": 0,
+     "comments": 3,
+     "url": "https://blog.naver.com/sureview26/224495477019",
+     "note": "댓글 3건 = 운영 계정 첫 댓글 1 + 바깥 1(다음 주 일정 질문에 「젠슨 황 청문회」로 답함) + 운영 계정 답글 1"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 AI",
+     "channel": "네이버 블로그",
+     "title": "[주간 AI] 젠슨 황 11일 만의 복귀와 AI 신용 경색",
+     "views": 21,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://blog.naver.com/sureview26/224495435563",
+     "note": "댓글 1건은 운영 계정 첫 댓글(목록 확인)"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 15. 감리수행결과보고서와 지적사항, 감리사는 무엇을 남기나",
+     "views": 22,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://blog.naver.com/sureview26/224485739188",
+     "note": "지난 점검 16"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "주간 시황",
+     "channel": "네이버 블로그",
+     "title": "[주간 시황] 코스피 주간 -7.95%, AI 투자 붕괴에 외국인 4.6조 이탈 - 개인이 미수로 받는 구조",
+     "views": 7,
+     "likes": 0,
+     "comments": 2,
+     "url": "https://blog.naver.com/sureview26/224485738463",
+     "note": "지난 점검 6"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "주간 AI",
+     "channel": "네이버 블로그",
+     "title": "[주간 AI] 엔비디아 1,158억 달러 실적과 앤트로픽 사상 최대 IPO, AI 인프라주 급락",
+     "views": 12,
+     "likes": 0,
+     "comments": 2,
+     "url": "https://blog.naver.com/sureview26/224485737538",
+     "note": "지난 점검 11"
+    },
+    {
+     "date": "2026-11-14",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 14. 감리는 어떻게 진행되는가",
+     "views": 48,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://blog.naver.com/sureview26/224476804928",
+     "note": "지난 점검 43"
+    },
+    {
+     "date": "2026-11-14",
+     "series": "주간 시황",
+     "channel": "네이버 블로그",
+     "title": "[주간 시황] 코스피 +4.56% 반등의 매수 주체는 외국인도 연기금도 아닌 기타법인 ...",
+     "views": 13,
+     "likes": 2,
+     "comments": 4,
+     "url": "https://blog.naver.com/sureview26/224476768684",
+     "note": "지난 점검 13"
+    },
+    {
+     "date": "2026-11-14",
+     "series": "주간 AI",
+     "channel": "네이버 블로그",
+     "title": "[주간 AI] 모델 역할분업·피지컬 AI 가속, 인프라 선투자 재무 부담 수면 위로",
+     "views": 10,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://blog.naver.com/sureview26/224476752278",
+     "note": "지난 점검 7"
+    },
+    {
+     "date": "2026-11-07",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 13. 왜 감리사인가",
+     "views": 101,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://blog.naver.com/sureview26/224468215600",
+     "note": "지난 점검 80"
+    },
+    {
+     "date": "2026-11-07",
+     "series": "주간 시황",
+     "channel": "네이버 블로그",
+     "title": "[주간 시황] AI 데이터센터 규제 공포가 메모리 밸류에이션을 직격, 코스피 주간 -11.71%",
+     "views": 7,
+     "likes": 0,
+     "comments": 2,
+     "url": "https://blog.naver.com/sureview26/224468197534",
+     "note": "지난 점검 7"
+    },
+    {
+     "date": "2026-11-07",
+     "series": "주간 AI",
+     "channel": "네이버 블로그",
+     "title": "[주간 AI] 사상 최대 AI 주가 조정 속 인프라 자본 재편 가속",
+     "views": 3,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://blog.naver.com/sureview26/224468175978",
+     "note": "지난 점검 3"
+    },
+    {
+     "date": "2026-10-30",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 12. 숫자로 보는 감리 업계, 그리고 AI가 바꾸는 판",
+     "views": 63,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://blog.naver.com/sureview26/224458818328",
+     "note": "4주 창 밖(추적용). 지난 점검 58"
+    },
+    {
+     "date": "2026-10-30",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 11. 누가 이 일을 하는가",
+     "views": 103,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://blog.naver.com/sureview26/224458775386",
+     "note": "4주 창 밖(추적용). 지난 점검 86"
+    }
+   ]
+  },
+  {
    "checkedAt": "2026-11-28 10:33 KST",
    "window": "11-21 발행 숏츠 3편 x 4채널",
    "source": "uplika get_insights (누적값, 숏츠 제작 회차가 읽음)",
