@@ -1275,7 +1275,12 @@
    "clipUrl": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=E2BC00A0AB96A012183647613EF5C6E1CFAC",
    "shortsPublishedAt": "2026-12-01 05:40~05:42 (글 05:42)",
    "playlist": "",
-   "playlistTodo": "인물 명반 - 자미두수로 읽는 사람 (PC 대화에서 넣는다)"
+   "playlistTodo": "인물 명반 - 자미두수로 읽는 사람 (PC 대화에서 넣는다)",
+   "views24h": {
+    "youtube": 2,
+    "measuredAt": "2026-12-02T06:20+09:00",
+    "note": "발행 24시간 40분 뒤. 영화형 47초"
+   }
   },
   {
    "date": "2026-12-02",
@@ -1283,7 +1288,7 @@
    "title": "마인드루미 사주 무료 명반 보는 법 - 원반과 제2명반을 나란히",
    "categoryId": "22",
    "naverPostId": "post_52906bcdc599d4b8",
-   "status": "scheduled",
+   "status": "published",
    "scheduledAt": "2026-12-02T05:40+09:00",
    "keyword": "마인드루미",
    "volume": "미측정(11-30 1페이지: 마인드루미 · 마인드루미 사주 우리 0건 / 마인드루미 자미두수 · mindlumi 우리 1·2위)",
@@ -1296,7 +1301,9 @@
     "mindlumi/w49/g1-2.png",
     "mindlumi/jensen-4-cta.png"
    ],
-   "mediaNote": "12-01 06:18 그림 6장 다시 올림, 만료 12-03 06:18"
+   "mediaNote": "12-01 06:18 그림 6장 다시 올림, 만료 12-03 06:18",
+   "url": "https://blog.naver.com/sweetspring978/224500647344",
+   "publishedAt": "2026-12-02T05:41+09:00"
   },
   {
    "date": "2026-12-05",
