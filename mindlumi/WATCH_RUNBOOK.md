@@ -64,6 +64,7 @@
       ⚠️ 본문에 감명 예시 그림(`mindlumi/examples/...`)이 들어간 글이 있다(2026-11-18~). index.json 의 images 에 본문 순서대로 적혀 있다. imagesNote 가 있으면 그 순서를 따른다.
       본문의 media 개수와 images + CTA 개수가 다르면 원고 파일로 되돌리지 말고, alt 글자로 짝을 맞춰 id 만 바꾼다. ⛔ 본문 글자는 건드리지 않는다
       ⚠️ options 를 같이 보낼 때는 title·categoryId·layout·openType·tags·seoKeywords 를 전부 다시 보낸다(빼면 지워진다). 본문만 바꿀 때는 options 를 보내지 않는다
+    ⚠️ 금 06:15 회차는 36시간이 아니라 토 21:30 발행분까지 본다(2026-12-03). 토요일에는 22:25 회차 전까지 미디어를 바꾸는 회차가 없다
     글 원고는 mindlumi/w<주차>/a1.md · a2.md · a3.md 에 있다({{IMG1}}~{{IMG4}} · {{CTA}} 자리 표시)
 영상 · 글을 다시 만들어 예약할 때 (2026-11-28)
     → 새로 걸기 전에 옛 예약을 먼저 처리한다. update_post 로 mediaIds · 본문만 갈아 끼우는 것이 먼저고, 새 publish 를 걸었으면 옛 post id 를 그 자리에서 취소한다
