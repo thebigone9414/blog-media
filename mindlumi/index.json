@@ -1335,8 +1335,8 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=29_WSGlnNoc",
    "instagramUrl": "https://www.instagram.com/reel/DgdbyR9By44/",
    "clipUrl": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=52526940695A0AB02E10F167B565AD4A5870",
-   "tiktokUrl": "",
-   "tiktokNote": "12-03 05:40 tiktok_creator_cap 으로 failed. uplika 가 17:40 까지 매시간 다시 올린다. 금 06:15 에 채널 목록에 없으면 틱톡만 새 예약 1회(WATCH_RUNBOOK [2])",
+   "tiktokUrl": "https://www.tiktok.com/@mindlumi_ai/video/7714855624537902357",
+   "tiktokNote": "12-03 05:40 tiktok_creator_cap 으로 failed → uplika 자동 재시도로 12-03 08:40 발행(12-04 06:17 채널 목록으로 확인). 새 예약 걸지 않음",
    "playlist": "",
    "playlistTodo": "자미두수로 운 보는 법 - 재물 · 직업 · 결혼 (PC 대화에서 넣는다)"
   },
@@ -1362,7 +1362,8 @@
     "mindlumi/w49/a3-3.png",
     "mindlumi/jensen-4-cta.png"
    ],
-   "mp4": "mindlumi/shorts/20261205-legend-tara-cine.mp4"
+   "mp4": "mindlumi/shorts/20261205-legend-tara-cine.mp4",
+   "mediaNote": "12-04 06:17 글 그림 4장 · 영상 1개(숏츠 3건) 다시 올림, 만료 12-06 06:17"
   }
  ]
 }
