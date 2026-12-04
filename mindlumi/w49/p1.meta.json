@@ -60,7 +60,7 @@
   "224477055499"
  ],
  "ratingSentence": "이 시각은 세계 점성가들이 쓰는 출생 자료 모음인 Astro-Databank(astro.com)에 AA 등급으로 올라 있다. AA는 출생증명서나 출생등록부로 확인된 시각에만 붙는 등급이다.",
- "ratingStatus": "astrotheme 기준 AA 전제. astro.com 직접 확인 전 - 본 작업이 확인해 고치거나 내린다",
+ "ratingStatus": "2026-12-04 astro.com 직접 확인: AA · Quoted BC/BR · PDT(daylight saving) · 11:48 San Mateo",
  "dst": {
   "applied": "11:48 → 10:48 사시",
   "basis": "1977년 미국 서머타임 4월 24일~10월 30일",
@@ -107,10 +107,7 @@
    ]
   }
  ],
- "factsNotConfirmed": [
-  "출처 주소는 검색 결과로 확인했으나 이 갈래는 본문을 열 수 없어 날짜를 본문과 한 줄씩 대조하지 못함",
-  "astro.com 등급 · Data source · 서머타임 표기 직접 확인 전"
- ],
+ "factsNotConfirmed": [],
  "verdict": "약함 - 2015 상반 3/3, 2015 하반 1/3, 2016 0/3, 대조 해 6개 모두 1 이하. 소한은 한 문단만. 기록 mindlumi/people/brady-geomun-hwagi.md",
  "chart": "금4국 · 명궁 인궁 태양 거문(화기) · 신궁 부처궁 · 제2명반 명궁 공궁, 거문(화기) 록존 재백궁, 태양 관록궁",
  "check": {
@@ -131,5 +128,6 @@
   "maxLen": 132,
   "chars": 2187,
   "chartCaptures": 3
- }
+ },
+ "postId": "post_b6390491ef4dd24c"
 }
