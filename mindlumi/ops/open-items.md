@@ -60,6 +60,8 @@
 | 무인 예약 회차에서는 바깥 웹 페이지(astro.com · ctext 등)를 열 수 없다 | 웹 열기가 승인 창을 띄우고 답이 없어 5분 뒤 failure 로 끝난다(11-30 ~ 12-03 네 번) | 사실 확인이 필요한 문장은 PC 가 붙은 대화에서 본다. 확인 못 한 문장은 지어 쓰지 않고, 줄거리 단위로만 쓴 글은 그대로 내보낸다(MAIN_RUNBOOK [3-10]) |
 
 ## 최근에 닫은 것
+- 12-04 14:50 크몽 승인(https://kmong.com/gig/875308, 19,000원 - 탈잉과 같음). 출간 글(224502091374)에 「크몽에서도 판다」 대목 추가 · 사이트 책 링크 3곳(Star-Chart PR #151) · 12-10 재백궁 숏츠 유튜브 설명란 · BOOK.md 와 WEEKLY_RUNBOOK 문구 갱신. 배포 success(42c832d)
+- 12-04 14:45 배포가 화면 검사 단계의 apt 내려받기에서 10분 넘게 멈춤(e1e1114, 취소). 고침: 러너에 깔린 Chrome 으로 검사하고 내려받기 제거 + 단계 상한 8분(Star-Chart PR #152). 검사 시간 약 70초. ★사이트 PR 을 머지한 뒤에는 배포 run 의 다섯 단계(test · deno-check · build · deploy-edge-function · deploy)가 success 인지까지 본다
 - 12-04 11:55 유료 총론 근거 줄 누락 + 판정 오탐 - Star-Chart PR #150 머지 · 배포 success(test · deno-check · edge · pages, 0b0c810). 누락만 있으면 1회 다시 만들고 누락이 가장 적은 본문을 쓴다. 판정은 가려진 이름(흉격 · 약지)을 그 궁의 근거 줄로 본다. 가지 `claude/diag-evidence-masked-fp` 는 원격에 없어 이 PR 에 같이 넣음. ★확인 방법: 다음 유료 consulting 보고서에서 ⟨근거⟩ 줄 수 = marker_echo_rate 분모, overall PASS, marker_retry 0 또는 1. 메인이 그 건이 생긴 다음 회차에 한 줄로 보고. 이미 나간 6건은 재생성하지 않는다(운영자 12-04)
 - 12-04 11:45 브래디 인물 글(옛 45번) - astro.com 을 PC 대화의 브라우저로 직접 확인: 3 August 1977 11:48 · San Mateo · PDT(daylight saving) · Quoted BC/BR · Rodden Rating AA. 초안 문장과 일치. 화 12-08 05:40 예약 `post_b6390491ef4dd24c`(그림 4장 med_9dcc3d89eedb9148 · med_f0ca21f9e2041c93 · med_cbf1c78760374406 · med_cc1037199d454633, 만료 12-06 11:39 - 22:25 회차가 교체). ⛔ 주간 제작(12-07 03:40)은 화 인물 글을 다시 만들지 않는다. 화 숏츠(브래디 인물형)는 주간 제작이 만든다
 - 12-04 06:22 틱톡 부처궁편(48번) - uplika 자동 재시도로 12-03 08:40 발행 https://www.tiktok.com/@mindlumi_ai/video/7714855624537902357 (list_channel_posts 로 확인). 새 예약 걸지 않음. index.json 12-03 항목 tiktokUrl 채움. 재발 방지: WATCH_RUNBOOK [2] 틱톡 한도 줄(12시간 전에는 손대지 않는다, 11-22 반영됨)
