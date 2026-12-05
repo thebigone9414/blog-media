@@ -1351,7 +1351,7 @@
    "snsPostId": "post_c938572983333499",
    "clipPostId": "post_9f0a65e5b259a4b5",
    "youtubeTitle": "쓰러진 자리에 다시 선 장수가 끈기의 별이 됐다 | 자미두수 타라 #Shorts",
-   "status": "scheduled",
+   "status": "published",
    "scheduledAt": "글 2026-12-05T21:00 · 숏츠 21:30 +09:00",
    "hookType": "이야기 · 영화형(cine) 46.5초",
    "factCheck": "11-30 08:50 메인: 원문은 이 회차에서도 열지 못함. factsNotConfirmed 8줄을 줄거리 지식으로만 대조 - 어긋난 곳 0. 원문 대조는 미완 그대로",
@@ -1363,7 +1363,17 @@
     "mindlumi/jensen-4-cta.png"
    ],
    "mp4": "mindlumi/shorts/20261205-legend-tara-cine.mp4",
-   "mediaNote": "12-04 06:17 글 그림 4장 · 영상 1개(숏츠 3건) 다시 올림, 만료 12-06 06:17"
+   "mediaNote": "12-04 06:17 글 그림 4장 · 영상 1개(숏츠 3건) 다시 올림, 만료 12-06 06:17",
+   "url": "https://blog.naver.com/sweetspring978/224505392754",
+   "logNo": "224505392754",
+   "publishedAt": "2026-12-05T21:01+09:00",
+   "youtubeUrl": "https://www.youtube.com/watch?v=GPW6BzyR04A",
+   "instagramUrl": "https://www.instagram.com/reel/DgkSPvEIrsh/",
+   "clipUrl": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=685CAAAFA2D4A8BC5AF3C4CB9586EEDD572E",
+   "shortsPublishedAt": "2026-12-05 21:30~21:32 (유튜브 · 인스타 · 클립)",
+   "tiktokNote": "12-05 21:30 tiktok_creator_cap 으로 failed. uplika 자동 재시도는 12-06 09:30 까지 - 그 전에는 손대지 않는다. 12-06 10:25 회차가 틱톡 채널 목록으로 확인",
+   "playlist": "",
+   "playlistTodo": "자미두수 전설 (PC 대화에서 넣는다)"
   }
  ]
 }
