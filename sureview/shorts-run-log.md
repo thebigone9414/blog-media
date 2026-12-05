@@ -14,6 +14,8 @@
 - S6 유튜브 실패 원문: "This didn't go out to YouTube: Uplika's daily YouTube upload limit has run out. Everyone who uses Uplika shares it, and it refills at 2026-12-05 08:00 UTC (midnight Pacific time); uploading a new video before then gives the same result." (uplika 전체가 나눠 쓰는 하루 업로드 한도. 계정 문제 아님)
 - S6 유튜브 돌아간 길: 한도가 채워지는 17:00 KST 뒤로 유튜브만 따로 예약 - gamli post_f23cc911e971811a 17:10 / ai post_25a1a8881c98a5f0 17:15 / market post_44256a0b0dec5239 17:20 (셋 다 scheduled, public). ★뒤 회차 주의: 위 1차 글 3건(post_b20e.. / post_9a9a.. / post_f210..)에 retry_post 를 쓰지 않는다(예약분과 겹쳐 두 번 올라간다). 예약분이 17:20 뒤에도 published 가 아니면 그 예약 글을 publish_now 로 다시 보낸다
 - S7 index 3건 추가(유튜브·틱톡은 예약 postId), playbook 관찰 1줄
+- S8 성과 읽음(11-28 3편, 정보시스템감리 / 주간 AI / 주간 시황): 유튜브 32 / 317 / 7 (합 356, 12-01 대비 +9 는 정보시스템감리 편), 틱톡 62 / 61 / 57 (합 180), 클립 2 / 0 / 14, 릴스 0 / 0 / 0. 좋아요는 틱톡 1건뿐. 시청자 댓글 0(유튜브·릴스의 1건씩은 운영 계정 첫 댓글, 주간 AI 유튜브는 목록으로 확인). 11-21 유튜브 27 / 17 / 8 그대로. 클립 댓글 수는 못 읽음(도구가 주지 않음). history.json 에 추가
+- S9 끝 (유튜브 3편 17:10~17:20 예약, 틱톡 3편 10:36~10:46 예약 상태로 끝남 - 다음 회차가 발행 여부 확인하고 index 의 youtubeUrl · tiktokUrl 을 실제 주소로 바꾼다)
 
 ## 2026-11-29 15:13 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 865f560 동기화. add_repo 도구는 이 세션에 없음)

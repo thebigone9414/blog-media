@@ -2,6 +2,172 @@
  "note": "매주 전략 점검이 누적한다. 최신 실행이 runs 맨 앞. 숫자는 도구가 준 값 그대로, 못 읽은 것은 unread 에 적는다.",
  "runs": [
   {
+   "checkedAt": "2026-12-05 10:27 KST",
+   "window": "2026-11-21 ~ 2026-12-05",
+   "source": "uplika get_insights (누적값, 토요일 숏츠 제작 회차가 읽음)",
+   "totals": {
+    "유튜브 쇼츠": {
+     "11-28 3편": 356,
+     "11-21 3편": 52
+    },
+    "틱톡": {
+     "11-28 3편": 180
+    },
+    "네이버 클립": {
+     "11-28 3편": 16
+    },
+    "인스타 릴스": {
+     "11-28 3편": 0
+    }
+   },
+   "unread": [
+    "네이버 클립 댓글: 도구가 댓글 수를 주지 않음",
+    "11-21 편의 틱톡·클립·릴스: 이번 회차에서는 읽지 않음",
+    "12-05 편: 유튜브·틱톡이 예약 상태라 아직 수치 없음"
+   ],
+   "items": [
+    {
+     "date": "2026-11-28",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "views": 32,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.youtube.com/watch?v=iWyR-LpGAw0",
+     "note": "날짜별 11-29 12 / 11-30 14 / 12-01 23 / 12-05 32. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 AI",
+     "channel": "유튜브 쇼츠",
+     "views": 317,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.youtube.com/watch?v=eKNJp1nx8Xs",
+     "note": "12-01 317 그대로. 댓글 목록 확인 - 운영 계정 첫 댓글 1건뿐"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 시황",
+     "channel": "유튜브 쇼츠",
+     "views": 7,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.youtube.com/watch?v=JMYb9BiOrFE",
+     "note": "11-29 부터 7 그대로"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "정보시스템감리",
+     "channel": "틱톡",
+     "views": 62,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7713032286588980488"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 AI",
+     "channel": "틱톡",
+     "views": 61,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7713033203652627764"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 시황",
+     "channel": "틱톡",
+     "views": 57,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7713034462669327668"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "정보시스템감리",
+     "channel": "네이버 클립",
+     "views": 2,
+     "likes": 0,
+     "comments": null,
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 AI",
+     "channel": "네이버 클립",
+     "views": 0,
+     "likes": 0,
+     "comments": null,
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 시황",
+     "channel": "네이버 클립",
+     "views": 14,
+     "likes": 0,
+     "comments": null,
+     "note": "12-01 9 → 12-05 14. 댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "정보시스템감리",
+     "channel": "인스타 릴스",
+     "views": 0,
+     "likes": 0,
+     "comments": 1,
+     "note": "보관용. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 AI",
+     "channel": "인스타 릴스",
+     "views": 0,
+     "likes": 0,
+     "comments": 1,
+     "note": "보관용"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 시황",
+     "channel": "인스타 릴스",
+     "views": 0,
+     "likes": 0,
+     "comments": 1,
+     "note": "보관용"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "views": 27,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.youtube.com/watch?v=64VUavbBsKg",
+     "note": "12-01 27 그대로"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "주간 AI",
+     "channel": "유튜브 쇼츠",
+     "views": 17,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.youtube.com/watch?v=-gD2cQ5zEtk"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "주간 시황",
+     "channel": "유튜브 쇼츠",
+     "views": 8,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.youtube.com/watch?v=Oc1ffQPygyQ"
+    }
+   ]
+  },
+  {
    "checkedAt": "2026-12-02 04:51 KST",
    "window": "2026-11-04 ~ 2026-12-02",
    "source": "uplika get_insights (누적값. 도구가 표시한 값의 기준일은 2026-12-01, 날짜는 한국 시간 발행일)",
