@@ -7,6 +7,13 @@
 - S2 설치 성공 (sherpa-onnx, npm rc=0)
 - S3 gamli 렌더 성공(19.33초) / ai 렌더 성공(19.69초) / market 렌더 성공(19.56초)
 - S4 gamli · ai · market 검증 통과(고친 것 없음) - 세 편 모두 1080x1920 + 오디오, 3장면(0.8초 훅 · 9초 표 · 끝 1초 전 블로그 안내) 직접 확인: 잘림·겹침·줄 넘침 없음, 「정보시스템감리사」 8자 1장 첫 줄 안 잘림, 3장에 blog.naver.com/sureview26 보임, MindLumi 문구 없음. 표·음성·blog.sub 를 원문과 한 줄씩 직접 대조(불일치 0건). 주간 AI 는 보도 기준 수치라 표와 note 에 「공식 미확인」 표기
+- S5 저장 성공 - 커밋 7e70899, shorts/{gamli,ai,market}/20261205.mp4 + _cover.jpg. media_from_url 6건 등록
+- S6 gamli 유튜브/릴스/클립 = failed(youtube_daily_cap)·published·published (post_b20e1afd513f9037), 틱톡 = scheduled 10:36 (post_8e7f59e54c14bbfa)
+- S6 ai 유튜브/릴스/클립 = failed(youtube_daily_cap)·published·published (post_9a9a4ce759d3ef03), 틱톡 = scheduled 10:41 (post_cfcf3e53db242d6a)
+- S6 market 유튜브/릴스/클립 = failed(youtube_daily_cap)·published·published (post_f210c027dc7a96b9), 틱톡 = scheduled 10:46 (post_81eb975e4d51f92d)
+- S6 유튜브 실패 원문: "This didn't go out to YouTube: Uplika's daily YouTube upload limit has run out. Everyone who uses Uplika shares it, and it refills at 2026-12-05 08:00 UTC (midnight Pacific time); uploading a new video before then gives the same result." (uplika 전체가 나눠 쓰는 하루 업로드 한도. 계정 문제 아님)
+- S6 유튜브 돌아간 길: 한도가 채워지는 17:00 KST 뒤로 유튜브만 따로 예약 - gamli post_f23cc911e971811a 17:10 / ai post_25a1a8881c98a5f0 17:15 / market post_44256a0b0dec5239 17:20 (셋 다 scheduled, public). ★뒤 회차 주의: 위 1차 글 3건(post_b20e.. / post_9a9a.. / post_f210..)에 retry_post 를 쓰지 않는다(예약분과 겹쳐 두 번 올라간다). 예약분이 17:20 뒤에도 published 가 아니면 그 예약 글을 publish_now 로 다시 보낸다
+- S7 index 3건 추가(유튜브·틱톡은 예약 postId), playbook 관찰 1줄
 
 ## 2026-11-29 15:13 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 865f560 동기화. add_repo 도구는 이 세션에 없음)
