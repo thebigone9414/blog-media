@@ -1,5 +1,9 @@
 # SureView 숏츠 실행 기록
 
+## 2026-12-05 10:12 KST 회차
+- S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main b65c4a2 동기화. add_repo 도구는 이 세션에 없음)
+- S1 대상 3건 - [감리사로 가는 길] 17. 정보시스템감리사 시험, 감리사가 되는 법과 수험 로드맵 (post_2763b85e58a488fb) / [주간 AI] OpenAI 매출 정체 보도와 엔비디아 청문회에 흔들린 AI 투자, AWS는 오픈웨이트 Ergo 공개 (post_a574b9c5fb0ebb1c) / [주간 시황] 코스피 주간 +6.63% - 증안펀드 반등 뒤 AI 수익성 충격에 금요일 -5.01% (post_11ccf09c5471636e). 셋 다 네이버 published, index 에 없음
+
 ## 2026-11-29 15:13 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 865f560 동기화. add_repo 도구는 이 세션에 없음)
 - S1 대상 없음(이미 제작됨) - list_posts(since 11-26, 9건) 시리즈별 최신 글 3건([감리사로 가는 길] 16 post_89873856fc35f5ad, [주간 AI] post_6501f866a3f6394e, [주간 시황] post_b58bf23b7153882b) 모두 shorts/index.json 에 있음. 11-27 22:51Z 이후 새 블로그 글 없음
