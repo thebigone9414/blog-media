@@ -1,0 +1,19 @@
+{
+ "episode": "인물 - 브래디 거문화기",
+ "style": "Cinematic digital painting, square 1:1 composition with the main subject centered, modern setting, realistic painterly detail, dramatic film lighting, deep indigo and violet tones with warm gold light. Full-bleed image that fills the whole canvas, no border, no frame, no vignette edge. No people, no faces, no text, no letters, no numbers, no logos, no brand marks, no flags, no watermark.",
+ "scenes": [
+  {
+   "id": "01-field",
+   "prompt": "An empty American football stadium at night seen from field level, a single plain brown leather football resting on the grass in the center, plain white yard lines without any numbers, stadium floodlights cutting through haze, empty stands fading into darkness."
+  },
+  {
+   "id": "02-ball",
+   "prompt": "A single plain brown leather football resting on a wooden bench in a dim empty locker room, a small round analog air pressure gauge with a blank unmarked dial lying beside it, one cold spotlight from above, the rest of the room in deep shadow."
+  },
+  {
+   "id": "03-rings",
+   "prompt": "Seven plain gold rings standing in a row on dark violet velvet, softly lit by warm golden light from above, the background fading into deep indigo darkness, dust motes floating in the light."
+  }
+ ],
+ "requested": "2026-12-07 09:00 KST"
+}
