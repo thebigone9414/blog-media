@@ -1373,6 +1373,8 @@
    "shortsPublishedAt": "2026-12-05 21:30~21:32 (유튜브 · 인스타 · 클립)",
    "tiktokNote": "12-05 21:30 tiktok_creator_cap 으로 failed. uplika 자동 재시도는 12-06 09:30 까지 - 그 전에는 손대지 않는다. 12-06 10:25 회차가 틱톡 채널 목록으로 확인. 12-06 10:45: 채널 목록에 없음 → 틱톡만 새 예약 post_59569f24a4e3ce52(10:42), 첫 시도 failed(tiktok_creator_cap), 자동 재시도 22:42 까지. 새 예약을 더 걸지 않는다",
    "tiktokRetryPostId": "post_59569f24a4e3ce52",
+   "tiktokUrl": "https://www.tiktok.com/@mindlumi_ai/video/7716124249374657813",
+   "tiktokPublishedAt": "2026-12-06T18:42+09:00",
    "playlist": "",
    "playlistTodo": "자미두수 전설 (PC 대화에서 넣는다)"
   }
