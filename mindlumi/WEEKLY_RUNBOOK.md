@@ -290,6 +290,12 @@ publish  accountIds ["conn_1454e4b39c72db9a"]  workspaceId "ws_f7979700dc84fc70"
    글자 잘림·겹침 없음 / 줄이 오른쪽 끝을 넘지 않음 / 이모지·캐릭터 얼굴이 전부 뜸 / 맨 아래 버튼이 y 1650 위
 ③ 표의 모든 줄이 [3] 계산과 일치하는가 (한 줄씩 대조)
 ④ 금지선 위반 없음
+⑤ ★2026-12-07 메인: 프레임 몇 장이 아니라 전체를 훑는다 - `ffmpeg -i <mp4> -vf "fps=4,scale=108:-1,tile=20x10" -frames:v 1 sheet.png` 을 Read 로 본다.
+   12-07 클라우드 회차에서 make_remotion.py 기본 렌더(--concurrency=2)가 화면이 가로 띠로 여러 번 겹친 깨진 프레임을 전체의 3분의 1쯤 냈다(--gl=swangle 만으로는 그대로).
+   깨진 칸이 보이면 엔진은 고치지 않고 같은 props 로 한 번 더 렌더한다(약 13분):
+   `cd _shorts/remotion && node_modules/.bin/remotion render src/index.ts Short <out.mp4> --props=props.json --concurrency=1 --gl=swangle --log=error --browser-executable=<chrome>` → 깨진 프레임 0 확인
+   10분 넘게 걸리므로 nohup 으로 뒤에서 돌리고 로그의 「Stitched N/N」 을 본 뒤에 파일을 쓴다(끝나기 전의 mp4 는 앞 렌더의 것이다)
+⑥ 자막의 {보이는 글|읽는 말} 은 읽는 말에 띄어쓰기를 넣지 않는다({4경기|네경기}). 띄우면 중괄호가 화면에 그대로 찍힌다(12-07)
 ```
 
 ## [9] 유튜브 예약
