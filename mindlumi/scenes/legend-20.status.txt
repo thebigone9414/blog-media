@@ -1,0 +1,11 @@
+2026-12-07 00:41 UTC
+model=gemini-3.1-flash-image
+variant=v1beta-imageConfig
+success 01-hook 1024x1024
+success 02-ford 1024x1024
+success 03-oath 1024x1024
+success 04-plain 1024x1024
+success 05-tower 1024x1024
+success 06-gate 1024x1024
+success 07-hall 1024x1024
+success 08-chart 1024x1024
