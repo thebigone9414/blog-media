@@ -1,0 +1,75 @@
+{
+ "series": "MindLumi",
+ "layout": "cine",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 무료로 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "cards": [
+  {
+   "title": "<b>톰 브래디</b>가 타고난<br><b>구설의 별</b>",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/fea625c104c99fa60376343086e622351e41540e/_shorts/assets/mindlumi/char/square/거문.jpg",
+   "narration": "톰 브래디가 타고난 구설의 별, 거문화기입니다. 끝자리 {7년생은|칠년생은} 모두 타고납니다.",
+   "dur": 3,
+   "kicker": "사주로 읽는 사람 · 톰 브래디",
+   "tag": "인물 명반",
+   "sub": "생시 확인 · Astro-Databank AA 등급"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/fea625c104c99fa60376343086e622351e41540e/_shorts/assets/mindlumi/scene/people-brady/01-field.jpg",
+   "narration": "{1977년생|천구백칠십칠년생} 미식축구 쿼터백 톰 브래디. 생시는 출생 기록으로 확인된 등급입니다.",
+   "dur": 3,
+   "kicker": "사주로 읽는 사람 · 톰 브래디",
+   "tag": "인물 명반"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/fea625c104c99fa60376343086e622351e41540e/mindlumi/people/assets/brady-cine-wonban.png",
+   "narration": "나 자신의 자리, 명궁에 태양과 거문화기가 함께 있습니다.",
+   "dur": 3,
+   "kicker": "사주로 읽는 사람 · 톰 브래디",
+   "tag": "인물 명반"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/fea625c104c99fa60376343086e622351e41540e/mindlumi/people/assets/brady-cine-secondary.png",
+   "narration": "{제2명반을|제이명반을} 겹치면 재백궁으로 갑니다. 일하는 수단과 몫의 자리입니다.",
+   "dur": 3,
+   "kicker": "사주로 읽는 사람 · 톰 브래디",
+   "tag": "인물 명반"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/fea625c104c99fa60376343086e622351e41540e/_shorts/assets/mindlumi/scene/people-brady/02-ball.jpg",
+   "narration": "{2015년|이천십오년} 경기 공의 공기압 의혹. 본인은 부인했고, {4경기|네경기} 출장 정지는 법원까지 갔습니다.",
+   "dur": 3,
+   "kicker": "사주로 읽는 사람 · 톰 브래디",
+   "tag": "인물 명반"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/fea625c104c99fa60376343086e622351e41540e/_shorts/assets/mindlumi/scene/people-brady/03-rings.jpg",
+   "narration": "다만 한 사람의 사례입니다. 슈퍼볼 일곱 번 우승도 같은 명반입니다.",
+   "dur": 3,
+   "kicker": "사주로 읽는 사람 · 톰 브래디",
+   "tag": "인물 명반"
+  },
+  {
+   "title": "네이버에서<br><b>마인드루미</b>",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/fea625c104c99fa60376343086e622351e41540e/_shorts/assets/mindlumi/scene/legend-18/07-chart.jpg",
+   "narration": "{2027년은|이천이십칠년은} 모두에게 거문화기의 해입니다. 내 거문은 어느 궁일까요? 네이버에서 마인드루미를 검색하세요.",
+   "dur": 3,
+   "kicker": "사주로 읽는 사람 · 톰 브래디",
+   "tag": "인물 명반",
+   "cta": true
+  }
+ ]
+}
