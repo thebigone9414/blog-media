@@ -1,0 +1,39 @@
+{
+ "episode": "20화 무곡 - 주 무왕 (완결)",
+ "style": "Cinematic dark fantasy digital painting, square 1:1 composition with the main subject centered, ancient Chinese Shang dynasty mythic era, realistic painterly detail, dramatic film lighting, deep indigo and violet tones with warm gold firelight. Full-bleed image that fills the whole canvas, no border, no frame, no vignette edge. No text, no letters, no captions, no watermark, no blood, no gore.",
+ "scenes": [
+  {
+   "id": "01-hook",
+   "prompt": "A young king in dark bronze armor standing on a war chariot at dawn on a hilltop, seen from behind in three-quarter view, looking out over a vast army with thousands of plain banners filling the plain below, golden sunrise breaking through violet clouds."
+  },
+  {
+   "id": "02-ford",
+   "prompt": "A wide misty river crossing at dawn where many separate armies with differently shaped plain banners are gathering on the near bank, hundreds of wooden boats and rafts on the water, campfires along the shore, seen from a high vantage point."
+  },
+  {
+   "id": "03-oath",
+   "prompt": "A king in bronze armor seen from behind on a raised earthen platform at first light, holding a large golden-bronze battle axe upright in his left hand and a long white yak-tail standard in his right, a silent sea of soldiers below listening, mist over an open plain."
+  },
+  {
+   "id": "04-plain",
+   "prompt": "Two enormous ancient armies facing each other across a wide open plain under a stormy violet sky, a long empty strip of grass between them, chariots and spears in dense ranks, dust rising, seen from far above, no fighting yet."
+  },
+  {
+   "id": "05-tower",
+   "prompt": "A tall many-tiered palace terrace tower at night seen from far away across dark rooftops, warm orange firelight glowing from its top tiers into the night sky, a tiny lone silhouette on the highest balcony, smoke drifting, solemn and quiet."
+  },
+  {
+   "id": "06-gate",
+   "prompt": "The great gates of an ancient walled capital standing wide open at sunrise, common people lining both sides of the road, an orderly army walking in calmly on foot with lowered spears, soft golden light, dust motes."
+  },
+  {
+   "id": "07-hall",
+   "prompt": "A vast empty bronze-age palace hall in morning light, an empty carved throne at the far end, tall pillars, a single shaft of golden sunlight falling across the floor, a plain new banner hanging still beside the throne."
+  },
+  {
+   "id": "08-chart",
+   "prompt": "A vast starry night sky above a sacred mountain peak silhouette, twelve softly glowing golden lights arranged in a large square ring in the sky like an ancient star chart, one light shining a brighter white-gold than the others, drifting mist, calm and solemn."
+  }
+ ],
+ "requested": "2026-12-07 09:45 KST"
+}
