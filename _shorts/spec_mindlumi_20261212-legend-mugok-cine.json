@@ -1,0 +1,82 @@
+{
+ "series": "MindLumi",
+ "layout": "cine",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 무료로 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "cards": [
+  {
+   "title": "창고를 열어 나눈 왕이<br><b>재물의 별</b>이 됐다",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/e583e63c2f9107c75b765011eb97973353e15fdc/_shorts/assets/mindlumi/scene/legend-20/01-hook.jpg",
+   "narration": "이긴 뒤에 창고를 열어 나눈 왕이 재물의 별이 됐습니다. 봉신연의의 주 무왕입니다.",
+   "dur": 5.5,
+   "ep": "20화 무곡 · 완결",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/e583e63c2f9107c75b765011eb97973353e15fdc/_shorts/assets/mindlumi/scene/legend-20/02-ford.jpg",
+   "narration": "강가 나루에 {800|팔백} 제후가 모였습니다. 미리 약속한 적도 없었습니다.",
+   "dur": 5,
+   "ep": "20화 무곡 · 완결",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/e583e63c2f9107c75b765011eb97973353e15fdc/_shorts/assets/mindlumi/scene/legend-20/03-oath.jpg",
+   "narration": "무왕은 싸움에 앞서 군사들 앞에서 맹세했습니다.",
+   "dur": 4,
+   "ep": "20화 무곡 · 완결",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/e583e63c2f9107c75b765011eb97973353e15fdc/_shorts/assets/mindlumi/scene/legend-20/04-plain.jpg",
+   "narration": "두 군대는 도성 앞 들판에서 마주 섰습니다.",
+   "dur": 4,
+   "ep": "20화 무곡 · 완결",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/e583e63c2f9107c75b765011eb97973353e15fdc/_shorts/assets/mindlumi/scene/legend-20/05-tower.jpg",
+   "narration": "싸움에 진 은나라 왕은 높은 누각에 올라 스스로 끝을 맺었습니다.",
+   "dur": 5,
+   "ep": "20화 무곡 · 완결",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/e583e63c2f9107c75b765011eb97973353e15fdc/_shorts/assets/mindlumi/scene/legend-20/06-gate.jpg",
+   "narration": "도성에 들어간 무왕은 왕의 창고를 열었습니다. 재물과 곡식을 백성에게 돌려주었습니다.",
+   "dur": 6.5,
+   "ep": "20화 무곡 · 완결",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/e583e63c2f9107c75b765011eb97973353e15fdc/_shorts/assets/mindlumi/scene/legend-20/07-hall.jpg",
+   "narration": "그래서 무곡은 결단의 별이고 재물의 별입니다.",
+   "dur": 4.5,
+   "ep": "20화 무곡 · 완결",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "네이버에서<br><b>마인드루미 자미두수</b>",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/e583e63c2f9107c75b765011eb97973353e15fdc/_shorts/assets/mindlumi/scene/legend-20/08-chart.jpg",
+   "narration": "내 무곡은 어느 궁에 있을까요? 네이버에서 마인드루미 자미두수를 검색하세요.",
+   "dur": 5,
+   "ep": "20화 무곡 · 완결",
+   "tag": "자미두수 전설",
+   "cta": true
+  }
+ ]
+}
