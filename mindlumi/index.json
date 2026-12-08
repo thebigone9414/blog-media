@@ -1386,7 +1386,7 @@
    "youtubePostId": "post_c7711349bdfa26bc",
    "snsPostId": "post_8adf42dac0654aca",
    "clipPostId": "post_43d83a584b72e38f",
-   "status": "published (클립 05:41 · 유튜브 06:45) · 인스타그램 publishing · 틱톡 failed(tiktok_creator_cap, 자동 재시도 18:45 까지)",
+   "status": "published (클립 05:41 · 유튜브 06:45 · 인스타그램 06:47 · 틱톡 자동 재시도로 published)",
    "scheduledAt": "2026-12-08T05:40+09:00 (클립) · 06:45 (유튜브 · 인스타+틱톡)",
    "hookType": "인물 · 영화형(cine) 50초",
    "mp4": "mindlumi/shorts/20261208-people-brady.mp4",
@@ -1396,7 +1396,9 @@
    "playlist": "",
    "playlistTodo": "인물 명반 - 자미두수로 읽는 사람 (PC 대화에서 넣는다)",
    "youtubeUrl": "https://www.youtube.com/watch?v=gFs3D3ZUkgA",
-   "clipUrl": "https://clip.naver.com/contents?seedMediaId=AA39EEDD809BBDB8C35643901CD701C569E4"
+   "clipUrl": "https://clip.naver.com/contents?seedMediaId=AA39EEDD809BBDB8C35643901CD701C569E4",
+   "instagramUrl": "https://www.instagram.com/reel/DgqbWDCy9rv/",
+   "tiktokUrl": "https://www.tiktok.com/@mindlumi_ai/video/7716689267505777928"
   },
   {
    "date": "2026-12-08",
@@ -1429,7 +1431,7 @@
     "mindlumi/w50/g1-chart-overlay.png",
     "mindlumi/jensen-4-cta.png"
    ],
-   "mediaNote": "12-08 06:24 그림 5장 올림, 만료 12-10 06:24 (발행 44분 뒤) - 12-09 06:15 회차가 다시 올린다",
+   "mediaNote": "12-09 06:17 그림 5장 다시 올림(bytes 5/5 저장소와 같음), 만료 12-11 06:16 - 발행 24시간 36분 뒤",
    "sample": "지어낸 표본 1993-06-08 양력 남 술시. 화6국, 명궁 미궁(천동 · 거문 화권 · 좌보 · 우필). 재백궁 묘궁 원반 천괴 · 천허 · 화성(정성 없음, 신궁) → 제2명반 무곡 · 칠살. 복덕궁 유궁 태양 · 천량. 전택궁 술궁 칠살. Star-Chart origin/main 888e402",
    "stat": "지어낸 생년월일시 2,304개(1960~2005 3년 간격 × 1 · 4 · 7 · 10월 × 5 · 17 · 26일 × 남녀 × 6시진) 중 재백궁에 19정성 0개 298, 그중 제2명반에서 정성이 들어온 것 235",
    "check": {
@@ -1451,6 +1453,32 @@
     "chars": 2451,
     "crossCheck": "하위 작업자 지적 16건 중 14건 반영"
    }
+  },
+  {
+   "date": "2026-12-12",
+   "type": "legend",
+   "episode": 20,
+   "title": "[자미두수 전설] 20화 - 무곡(武曲), 주 무왕",
+   "categoryId": "20",
+   "naverPostId": "post_19c60f0ea291b425",
+   "status": "scheduled",
+   "scheduledAt": "글 2026-12-12T21:00 · 숏츠 21:30 +09:00",
+   "hookType": "이야기 · 영화형(cine) 46.7초",
+   "draft": "mindlumi/w50/a3.md",
+   "images": [
+    "_shorts/assets/mindlumi/char/wide/무곡.jpg",
+    "mindlumi/w50/a3-2.png",
+    "mindlumi/w50/a3-3.png",
+    "mindlumi/jensen-4-cta.png",
+    "mindlumi/w50/a3-4.png"
+   ],
+   "imagesNote": "본문 순서 = 무곡 캐릭터(aiGenerated) · a3-2 · a3-3 · CTA · a3-4(대조표). CTA 가 넷째다",
+   "spec": "_shorts/spec_mindlumi_20261212-legend-mugok-cine.json",
+   "mp4": "mindlumi/shorts/20261212-legend-mugok-cine.mp4",
+   "mediaNote": "12-09 06:25 글 그림 5장 올림, 만료 12-11 06:25 - 금 12-11 06:15 회차가 글 그림 5장과 영상을 다시 올린다",
+   "factCheck": "12-09 메인 직접 제작. 무인 회차라 원문 대조 없음, 줄거리 단위로만 씀(w50/a3.meta.json factsNotConfirmed). 표본 명반의 무곡 자리는 기록된 덤프에서 안성 규칙으로 되짚음 - 엔진 덤프 대조는 PC 대화에서",
+   "playlist": "",
+   "playlistTodo": "자미두수 전설 (PC 대화에서 넣는다)"
   }
  ]
 }
