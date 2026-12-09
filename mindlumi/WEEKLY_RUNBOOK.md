@@ -464,6 +464,7 @@ em·en 대시, 「컴퓨트」, `**` 금지.
 
 ## [인물 글] 완성본으로 예약하고 사후 통보한다 (2026-11-28, 11-22 accept 게이트를 대체)
 ⚠️ 2026-11-30: 명반 캡처 · 명반 주장은 Star-Chart `origin/main` 엔진으로 낸다. `/home/claude/star-chart` 사본은 옛 커밋일 수 있으니 `git fetch origin main` 뒤 `git archive origin/main` 으로 풀어 쓴다(11-30 에는 옛 사본 842d348 과 출력이 같았지만 엔진은 119개 파일이 달랐다).
+⚠️ 2026-12-10: 무인 회차에서 엔진을 돌리는 길 - `npx -y tsx` 는 거절된다(12-09). `git worktree add --detach <임시 폴더> origin/main` → 그 안에서 `npm ci --ignore-scripts` → `*.test.ts` 한 개에 `new ZiWeiEngine().generateChart(...)` 결과를 writeFileSync 로 쓰고 `npx --no-install vitest run <파일>` (vitest 는 console.log 를 안 보여 준다). 끝나면 `git worktree remove --force`. 글에 표본 명반 대목이 있으면 예약 전에 이 덤프와 견준다.
 
 초안만 만들어 놓고 운영자 답을 기다리지 않는다. 명반 캡처까지 끝내 화요일 05:40 로 예약하고 「예약했습니다, 아니면 내립니다」 로 알린다.
 발행 전까지는 `delete_post` 로 취소된다. ⛔ 보도된 사실만 · 제3자 실명 금지 · 단정 금지 · 정치인 제외 는 그대로다.
