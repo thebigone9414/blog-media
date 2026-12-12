@@ -7,6 +7,12 @@
 - S2 설치 성공 (sherpa-onnx, npm rc=0)
 - S3 gamli 렌더 성공(20.71초) / ai 렌더 성공(19.16초, 첫 렌더 23.3초라 음성 줄여 다시) / market 렌더 성공(18.45초, 첫 렌더 23.0초라 음성 줄여 다시)
 - S4 gamli · ai · market 검증 통과 - 세 편 모두 1080x1920 + 오디오, 3장면(0.8초 훅 · 9초 표 · 끝 1초 전 블로그 안내) 직접 확인: 잘림·겹침·줄 넘침 없음, 3장에 blog.naver.com/sureview26 보임, MindLumi 문구 없음. 표·음성·blog.sub 를 원문과 직접 대조 + 서브에이전트 교차 점검. 고친 것: gamli blog.sub 「조건마다 근거 조문까지」 → 「조건별 뜻과 근거 정리」(조문 근거는 세 조건뿐), 6행 「필요한 것만」 → 「필요한 것을 골라」. ai · market 불일치 0건
+- S5 저장 성공 - 커밋 3b4174d, shorts/{gamli,ai,market}/20261212.mp4 + _cover.jpg. media_from_url 6건 등록
+- S6 gamli 유튜브/릴스/클립 = published·published·published (post_05558d6533407aa6, 유튜브 E_W_pNgKmeo), 틱톡 = scheduled 10:39 (post_83227a3d431bd453)
+- S6 ai 유튜브/릴스/클립 = published·published·published (post_253ef04337111b04, 유튜브 lSc8GBiTTg0), 틱톡 = scheduled 10:44 (post_3681dbb4d1530a8f)
+- S6 market 유튜브/릴스/클립 = published·published·published (post_86e6eabdd0aad7f1, 유튜브 dbjJff6s3W4), 틱톡 = scheduled 10:49 (post_ca41f6653d26e525)
+- S6 유튜브는 세 편 모두 10:25~10:27 KST 에 바로 발행됨(youtube_daily_cap 없음, 예약 발행 아님 - 수요일 판정 때 12-05 예약분과 가른다)
+- S7 index 3건 추가(틱톡은 예약 postId), playbook 관찰 1줄
 
 ## 2026-12-06 15:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 21e57cb 동기화. add_repo 도구는 이 세션에 없음)
