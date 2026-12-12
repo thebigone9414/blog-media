@@ -2138,6 +2138,174 @@
      "text": "지표·수급 정리에 감사, 다음 일정을 참고하겠다는 의견"
     }
    ]
+  },
+  {
+   "checkedAt": "2026-12-12 10:31 KST",
+   "window": "2026-11-28 ~ 2026-12-12",
+   "source": "uplika get_insights (누적값) · list_replies(유튜브 12-05 정보시스템감리 1편만 읽음)",
+   "notRead": "11-28 틱톡·클립·릴스, 11-21 편, 네이버 블로그, 12-12 새 3편(발행 직후)",
+   "items": [
+    {
+     "date": "2026-12-05",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "title": "정보시스템감리사 시험, 40명만?",
+     "views": 47,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=ZkDPeWU2B6c",
+     "note": "날짜별 13(12-07) → 20 → 20 → 28 → 39 → 47(12-12). 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 AI",
+     "channel": "유튜브 쇼츠",
+     "title": "OpenAI 매출, 목표 20% 미달?",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=yXGRPZSFBTQ",
+     "note": "이레째 0회(배포 이상으로 따로 적음). 댓글 1건은 운영 계정"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 시황",
+     "channel": "유튜브 쇼츠",
+     "title": "코스피 +6.63%, 누가 샀나?",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=nqG8o14mHtI",
+     "note": "이레째 0회(배포 이상으로 따로 적음). 댓글 1건은 운영 계정"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "정보시스템감리",
+     "channel": "틱톡",
+     "title": "정보시스템감리사 시험, 40명만?",
+     "views": 46,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7715657467459308807"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 AI",
+     "channel": "틱톡",
+     "title": "OpenAI 매출, 목표 20% 미달?",
+     "views": 39,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7715659829280247041"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 시황",
+     "channel": "틱톡",
+     "title": "코스피 +6.63%, 누가 샀나?",
+     "views": 67,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7715661253032676626"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "정보시스템감리",
+     "channel": "네이버 클립",
+     "title": "정보시스템감리사 시험, 40명만?",
+     "views": 4,
+     "likes": 0,
+     "comments": null,
+     "url": "post_b20e1afd513f9037",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 AI",
+     "channel": "네이버 클립",
+     "title": "OpenAI 매출, 목표 20% 미달?",
+     "views": 5,
+     "likes": 0,
+     "comments": null,
+     "url": "post_9a9a4ce759d3ef03",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 시황",
+     "channel": "네이버 클립",
+     "title": "코스피 +6.63%, 누가 샀나?",
+     "views": 2,
+     "likes": 0,
+     "comments": null,
+     "url": "post_f210c027dc7a96b9",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "정보시스템감리",
+     "channel": "인스타 릴스",
+     "title": "정보시스템감리사 시험, 40명만?",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_b20e1afd513f9037",
+     "note": "보관용. 댓글 1건은 운영 계정"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 AI",
+     "channel": "인스타 릴스",
+     "title": "OpenAI 매출, 목표 20% 미달?",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_9a9a4ce759d3ef03",
+     "note": "보관용. 댓글 1건은 운영 계정"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 시황",
+     "channel": "인스타 릴스",
+     "title": "코스피 +6.63%, 누가 샀나?",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_f210c027dc7a96b9",
+     "note": "보관용. 댓글 1건은 운영 계정"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "title": "11-28 정보시스템감리 16편",
+     "views": 41,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=iWyR-LpGAw0",
+     "note": "12-08 이후 그대로"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 AI",
+     "channel": "유튜브 쇼츠",
+     "title": "젠슨 황 복귀, 11일간 무슨 일?",
+     "views": 317,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=eKNJp1nx8Xs"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 시황",
+     "channel": "유튜브 쇼츠",
+     "title": "11-28 주간 시황",
+     "views": 7,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=JMYb9BiOrFE"
+    }
+   ]
   }
  ]
 }
