@@ -14,9 +14,9 @@
  "layout": "cine",
  "cards": [
   {
-   "title": "내 사주의 별마다<br><b>사람이 한 명씩</b> 있다",
+   "title": "내 사주의 별에는<br><b>사람의 이야기</b>가 있다",
    "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-20/01-hook.jpg",
-   "narration": "내 사주 명반의 별마다 사람이 한 명씩 있습니다. 봉신연의의 인물들입니다.",
+   "narration": "내 사주 명반의 별에는 사람의 이야기가 붙어 있습니다. 봉신연의의 인물들입니다.",
    "dur": 5.5,
    "ep": "1~20화 한눈에",
    "tag": "자미두수 전설"
@@ -64,7 +64,7 @@
   {
    "title": "",
    "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-18/06-star.jpg",
-   "narration": "별 스무 개에 사람 스무 명. 이야기를 알면 별이 쉽게 읽힙니다.",
+   "narration": "스무 화에 별 스무 개. 이야기를 알면 별이 쉽게 읽힙니다.",
    "dur": 5,
    "ep": "1~20화 한눈에",
    "tag": "자미두수 전설"
