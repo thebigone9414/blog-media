@@ -2,6 +2,14 @@
 
 최신 회차가 맨 위. 예약 작업의 success 표시가 아니라 결과물로 확인한 것만 적는다.
 
+## 2026-12-13 10:28
+확인    지나간 칸 0개 - 나간 것 0 / 안 나간 것 0. 보고함 새 파일 0건 · 그 사이 돌았어야 할 에이전트 0건 · mindlumi/ 커밋 0건
+        틱톡 20화 post_a9e471e12a1ac43c 는 자동 재시도(09:30 까지)가 끝난 뒤에도 failed(tiktok_creator_cap). 틱톡 채널 목록 10건에 그 영상 없음(맨 위가 12-08 브래디편)
+        예약 · publishing 0건, 초안 1건(post_1e06edfe5f08a30d) 그대로
+연결    네이버 확장 online(블로그 · 클립, 0.7.83, 대기 0건) · holds 1건 그대로 · 틱톡 canPost true
+조치    틱톡만 새 예약 1회: 저장소 영상을 다시 올려(med_3546521d0f808c0f, 31,462,042 bytes 같음) post_aed641542af90e7f 10:39 scheduled. 본문 · options 는 원래 글 그대로
+미해결  틱톡 20화 새 예약 1건 - 15:25 · 22:25 회차가 get_post 로 본다. published 면 index.json 에 tiktokUrl, 22:39 뒤에도 failed 면 알려진 한계로 닫고 더 걸지 않는다
+
 ## 2026-12-13 08:28
 확인    지나간 칸 0개(일 08:00 숏츠는 주 3편 편성이라 없음) - 나간 것 0 / 안 나간 것 0. 보고함 새 파일 0건 · 그 사이 돌았어야 할 에이전트 0건 · mindlumi/ 커밋 0건
         예약 0건(scheduled · publishing · draft 0). 틱톡 20화 post_a9e471e12a1ac43c failed(tiktok_creator_cap) 그대로 - 자동 재시도 09:30 까지라 손대지 않음. 12-12 22:45 와 달라진 것 0
