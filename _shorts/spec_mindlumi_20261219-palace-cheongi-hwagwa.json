@@ -1,0 +1,70 @@
+{
+ "series": "MindLumi",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "cards": [
+  {
+   "dur": 20,
+   "pop": true,
+   "motion": true,
+   "theme": "violet",
+   "tag": "2027 정미년",
+   "title": "🏅 내년엔 <b>인정</b>받고<br>싶은가요?",
+   "pill": "✨ 2027년엔 천기에 화과가 붙는다",
+   "rows": [
+    [
+     "🙍",
+     "명궁",
+     "이름이 난다",
+     "생각과 재주가 알려진다"
+    ],
+    [
+     "💼",
+     "관록궁",
+     "일로 인정",
+     "기획과 아이디어가 평가받는다"
+    ],
+    [
+     "💰",
+     "재백궁",
+     "신용이 쌓인다",
+     "돈 다루는 솜씨를 알아준다"
+    ],
+    [
+     "🚗",
+     "천이궁",
+     "밖에서 이름",
+     "나가서 만난 곳에서 알려진다"
+    ],
+    [
+     "💑",
+     "부처궁",
+     "짝의 인정",
+     "짝이 내 생각을 알아준다"
+    ]
+   ],
+   "col2W": 170,
+   "note": "내 명반을 모르면 마인드루미에서 무료",
+   "narration": "내년엔 인정받고 싶은가요? 내 명반을 모르면 마인드루미에서 무료입니다. 내 천기가 어느 궁에 있는지 찾아보세요.",
+   "narration2": "내 명반에서는 어떻게 나올까요? 네이버에서 마인드루미 자미두수를 검색해 무료로 확인하세요.",
+   "narration2_at": 12.3,
+   "ask": "👉 내 천기 자리, 무료 명반에서 확인",
+   "ask2": "💬 내 천기는 어느 궁? 댓글로",
+   "hero": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/char/square/천기.jpg",
+   "example": {
+    "src": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/mindlumi/examples/sohan-01.png",
+    "label": "올해 흐름 보고서",
+    "h": 654
+   }
+  }
+ ]
+}

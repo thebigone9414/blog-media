@@ -1,0 +1,68 @@
+{
+ "series": "MindLumi",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "cards": [
+  {
+   "dur": 20,
+   "pop": true,
+   "motion": true,
+   "theme": "violet",
+   "tag": "열두 궁 책",
+   "kicker": "자미두수로 보는 내 사주",
+   "title": "💼 이직 고민?<br>내 <b>관록궁</b> 별부터",
+   "pill": "👇 열네 별 가운데 다섯 별만",
+   "rows": [
+    [
+     "자미",
+     "자미",
+     "꼭대기에 서는 리더형"
+    ],
+    [
+     "천기",
+     "천기",
+     "머리 쓰는 전문가",
+     "한곳에 오래 안 머문다"
+    ],
+    [
+     "태양",
+     "태양",
+     "대중 앞에서 빛나는 일"
+    ],
+    [
+     "무곡",
+     "무곡",
+     "부와 권한을 쥐는 실력파"
+    ],
+    [
+     "천상",
+     "천상",
+     "믿고 맡기는 2인자"
+    ]
+   ],
+   "col2W": 150,
+   "faceBase": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/face/",
+   "note": "나머지 아홉 별은 무료 요약본에",
+   "narration": "이직을 고민하고 있나요? 내 사주 관록궁의 별이 일하는 방식을 말해 줍니다. 내 명반을 모르면 마인드루미에서 무료입니다.",
+   "narration2": "내 명반에서는 어떻게 나올까요? 네이버에서 마인드루미 자미두수를 검색해 무료로 확인하세요.",
+   "narration2_at": 12.3,
+   "ask": "👉 내 명반 확인 · mindlumi.ai",
+   "ask2": "💬 내 관록궁 별은? 댓글로",
+   "hero": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/book/cover-square.jpg",
+   "example": {
+    "src": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/mindlumi/examples/iljik-02.png",
+    "label": "일과 직장 보고서",
+    "h": 850
+   }
+  }
+ ]
+}

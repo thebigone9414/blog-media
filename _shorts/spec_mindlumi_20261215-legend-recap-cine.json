@@ -1,0 +1,82 @@
+{
+ "series": "MindLumi",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 무료로 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "layout": "cine",
+ "cards": [
+  {
+   "title": "내 사주의 별마다<br><b>사람이 한 명씩</b> 있다",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-20/01-hook.jpg",
+   "narration": "내 사주 명반의 별마다 사람이 한 명씩 있습니다. 봉신연의의 인물들입니다.",
+   "dur": 5.5,
+   "ep": "1~20화 한눈에",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-20/05-tower.jpg",
+   "narration": "나라를 기울게 한 마지막 왕은 파군이 됐습니다.",
+   "dur": 4.5,
+   "ep": "1~20화 한눈에",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-18/04-mourning.jpg",
+   "narration": "때를 기다린 책사 강태공은 천기가 됐습니다.",
+   "dur": 4.5,
+   "ep": "1~20화 한눈에",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-18/01-hook.jpg",
+   "narration": "{72가지로|일흔두가지로} 몸을 바꾼 장수는 경양이 됐습니다.",
+   "dur": 4.5,
+   "ep": "1~20화 한눈에",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-19/05-vanguard.jpg",
+   "narration": "대군의 맨 앞에 선 젊은 선봉장은 타라가 됐습니다.",
+   "dur": 4.5,
+   "ep": "1~20화 한눈에",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-20/06-gate.jpg",
+   "narration": "창고를 열어 나눈 왕은 재물의 별 무곡이 됐습니다.",
+   "dur": 4.5,
+   "ep": "1~20화 한눈에",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-18/06-star.jpg",
+   "narration": "별 스무 개에 사람 스무 명. 이야기를 알면 별이 쉽게 읽힙니다.",
+   "dur": 5,
+   "ep": "1~20화 한눈에",
+   "tag": "자미두수 전설"
+  },
+  {
+   "title": "네이버에서<br><b>마인드루미 자미두수</b>",
+   "image": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/scene/legend-20/08-chart.jpg",
+   "narration": "내 명반에는 어느 별이 앉아 있을까요? 네이버에서 마인드루미 자미두수를 검색하세요.",
+   "dur": 5,
+   "cta": true,
+   "ep": "1~20화 한눈에",
+   "tag": "자미두수 전설"
+  }
+ ]
+}
