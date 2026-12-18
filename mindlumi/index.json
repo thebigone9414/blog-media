@@ -1528,7 +1528,8 @@
    "instagramUrl": "https://www.instagram.com/reel/Dg8VYJfRlep/",
    "clipUrl": "https://clip.naver.com/contents?seedMediaId=20091ABC616E985D936B1DE9A5F6BCFEC52D",
    "tiktokNote": "12-15 05:40 failed(tiktok_creator_cap), 자동 재시도 17:40 까지. 수 06:15 회차가 본다",
-   "playlist": ""
+   "playlist": "",
+   "tiktokRetryPostId": "post_56dcf932259c1cef (12-19 08:48 틱톡만 새 예약, med_03744c98d4dc2207 28,476,514 bytes 저장소와 같음)"
   },
   {
    "date": "2026-12-17",
@@ -1536,7 +1537,7 @@
    "title": "이직운 보는 법 - 사주에서 이직은 어느 궁으로 보나, 관록궁과 천이궁",
    "categoryId": "20",
    "naverPostId": "post_3e851fedd9f776bf",
-   "status": "scheduled",
+   "status": "published (글 05:41 · 인스타그램 05:42 · 클립 05:42 / 유튜브 failed youtube_daily_cap → 12-19 17:10 새 예약 post_27af0ecd49990f1f / 틱톡 failed tiktok_creator_cap → 12-19 12:30 틱톡만 새 예약 post_ba12acbb54a7d25b)",
    "scheduledAt": "2026-12-17T05:40+09:00",
    "keyword": "이직운",
    "volume": "1,220(wall, 문서 44,590). 12-14 측정 50개 전부 wall · hot · phantom(이직 사주 210 · 직장운 360 · 관록궁 100 · 천이궁 40). 형식은 [소재 선정] 4번 「○○은 어느 궁으로 보나」",
@@ -1552,7 +1553,7 @@
     "mindlumi/examples/iljik-02.png",
     "mindlumi/jensen-4-cta.png"
    ],
-   "mediaNote": "★그림 6장 만료 2026-12-16 03:56 KST - 목 05:40 발행 전에 만료. 다시 올려 교체 필요(mindlumi/w51/media-ids.json)",
+   "mediaNote": "★그림 6장 만료 2026-12-16 03:56 KST - 목 05:40 발행 전에 만료. 다시 올려 교체 필요(mindlumi/w51/media-ids.json) / 12-19 08:30 확인: 교체 없이(만료 표시 25시간 뒤) 글 · 클립 · 인스타그램 3건 published. 글 그림 6장 표시 여부는 아직 안 봄. 영상은 12-19 다시 올림 med_1cde52dbb0f768e1(9,405,290 bytes 저장소와 같음, 만료 12-21 08:28)",
    "sample": "지어낸 표본 1993-06-08 양력 남 술시(w50 g1 과 같음). 관록궁 해궁 원반 천기 · 타라 · 천마 → 제2명반 염정 · 탐랑(화기). 천이궁 축궁 원반 경양 · 천공(정성 없음) → 제2명반 천상. Star-Chart origin/main 920025b 엔진 덤프와 대조, 캡처는 w50 것 재사용",
    "check": {
     "honorific": 0,
@@ -1575,7 +1576,15 @@
    "youtubePostId": "post_b8260bf41d2d5cbd",
    "snsPostId": "post_9da5f30861063732",
    "clipPostId": "post_788799527dc8441c",
-   "mediaId": "★med_8f2e5558932c95b7 (만료 12-16 04:08 KST - 발행 전 만료, 교체 필요)"
+   "mediaId": "★med_8f2e5558932c95b7 (만료 12-16 04:08 KST - 발행 전 만료, 교체 필요)",
+   "publishedAt": "2026-12-17T05:41+09:00",
+   "url": "https://blog.naver.com/sweetspring978/224519694162",
+   "instagramUrl": "https://www.instagram.com/reel/DhBfAuUt232/",
+   "clipUrl": "https://clip.naver.com/contents?seedMediaId=555318A36DD4057D464C2F4AAD340AFFFBA0",
+   "youtubeRetryPostId": "post_27af0ecd49990f1f",
+   "tiktokRetryPostId": "post_ba12acbb54a7d25b",
+   "playlist": "",
+   "playlistTodo": "자미두수로 운 보는 법 (유튜브가 나간 뒤 PC 대화에서 넣는다)"
   },
   {
    "date": "2026-12-19",
@@ -1592,7 +1601,7 @@
    "youtubePostId": "post_445dd1994cce28fb",
    "snsPostId": "post_53cefb71408e141d",
    "clipPostId": "post_77b5750739a6d08d",
-   "mediaId": "★med_6fe5bebdcd0c0fd0 (만료 12-16 04:08 KST - 발행 전 만료, 교체 필요)"
+   "mediaId": "med_0ecbc1d1c81c6a35 (12-19 08:28 다시 올려 3건 교체, 9,466,178 bytes 저장소와 같음, 만료 12-21 08:28 - 토 21:30 발행 35시간 뒤)"
   }
  ]
 }

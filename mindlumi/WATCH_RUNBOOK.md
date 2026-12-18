@@ -73,6 +73,10 @@
     → 새로 걸기 전에 옛 예약을 먼저 처리한다. update_post 로 mediaIds · 본문만 갈아 끼우는 것이 먼저고, 새 publish 를 걸었으면 옛 post id 를 그 자리에서 취소한다
 발행 실패(failed)
     → get_help 로 원인 확인 후 retry_post 1회. 또 실패하면 같은 내용을 새 publish 로 한 번. 그래도 안 되면 미해결로 적는다
+유튜브가 youtube_daily_cap 으로 failed (업리카 공용 하루 올리기 한도, 2026-12-19)
+    → 한도는 매일 17:00 KST(UTC 08:00)에 다시 찬다. 그 전의 retry_post 는 youtube_quota_exhausted 로 거절된다(12-19 08:28).
+      17:00 전이면 retry_post 를 하지 말고, 저장소 mp4 를 다시 올려 같은 제목 · 설명 · options 로 유튜브만 17:10 새 예약을 1회 건다. 17:00 뒤면 retry_post 1회.
+      새 예약도 failed 면 더 걸지 않고 다음 날 22:25 회차에 retry_post 1회. 장부에 올린다
 틱톡이 tiktok_creator_cap 으로 failed 이고 예약 시각에서 12시간이 지남 (자동 재시도 끝, 2026-11-22)
     → 틱톡 채널 목록(list_channel_posts accountId 틱톡, limit 10)에 그 영상이 없는지 먼저 본다. 없으면 저장소 `-m.mp4` 를 media_from_url 로 다시 올려
       틱톡 계정만 넣은 새 publish 를 10여 분 뒤 scheduledAt 으로 건다(예약 글이어야 12시간 자동 재시도가 다시 붙는다). 본문 · options 는 원래 글 그대로.

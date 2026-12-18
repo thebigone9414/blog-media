@@ -2,6 +2,19 @@
 
 최신 회차가 맨 위. 예약 작업의 success 표시가 아니라 결과물로 확인한 것만 적는다.
 
+## 2026-12-19 08:30
+확인    지나간 칸 1개(목 12-17 05:40) - 나갔어야 할 5건 중 나간 것 3 / 안 나간 것 2. 보고함 새 파일 0건 · mindlumi/ 커밋 0건(12-15 06:29 뒤)
+        ★메인 회차가 12-15 06:32 뒤 3일(수 · 목 · 금 06:15) 돌지 않았다. list_triggers: 「메인 화~금 06:15」 enabled false · suspension_reason device_absent(12-16 06:15 에 멈춤), 「뉴스 인물 속보」 도 같은 사유로 12-16 05:05 에 멈춤. 둘 다 운영자 PC 에 묶인 작업(bound_device). 주간 제작(월 03:40) · 사이트 점검(일 20:20)도 같은 PC 에 묶여 있고 아직 enabled true
+        목 12-17: 글 「이직운 보는 법」 05:41 published https://blog.naver.com/sweetspring978/224519694162 · 클립 published · 인스타그램 DhBfAuUt232 published. 유튜브 failed(youtube_daily_cap - 업리카 공용 하루 올리기 한도, post_b8260bf41d2d5cbd) · 틱톡 failed(tiktok_creator_cap, post_9da5f30861063732 의 틱톡 칸)
+        화 12-15 틱톡(장부 54)도 failed 그대로. 틱톡 채널 목록 10건에 두 영상 없음
+        남은 예약 3건 scheduled(토 12-19 21:30 유튜브 · 인스타그램+틱톡 · 클립), 중복 0
+연결    네이버 확장 online(블로그 · 클립, 0.7.87, 대기 0건) · holds 1건 그대로 · 유튜브 · 틱톡 · 클립 · 블로그 health ok · 인스타그램 ok(32일)
+조치    유튜브 12-17: retry_post 1회 → 거절(youtube_quota_exhausted, 한도는 12-19 17:00 KST 에 다시 참) → 같은 내용 새 예약 1회 post_27af0ecd49990f1f 17:10(영상 다시 올림 med_1cde52dbb0f768e1, 9,405,290 bytes 저장소와 같음)
+        틱톡 2건 틱톡만 새 예약 1회씩: 12-15 한눈에 보기 post_56dcf932259c1cef 08:48(med_03744c98d4dc2207, 28,476,514 bytes 같음) · 12-17 관록궁 post_ba12acbb54a7d25b 12:30
+        미디어 만료 대비(금 06:15 가 못 한 몫): 토 21:30 예약 3건의 영상을 다시 올려 교체 success 3/3(med_0ecbc1d1c81c6a35, 9,466,178 bytes 같음, 만료 12-21 08:28)
+        index.json 12-17 항목에 주소 3개 · published, 12-15 · 12-19 항목에 새 id. 첫 댓글 2(블로그 · 인스타그램, 달기 전 0건 확인) · 답글 0 · 넘긴 것 0
+        MAIN_RUNBOOK [3-11](묶인 작업이 멈췄는지 보기) · WATCH_RUNBOOK [2](유튜브 하루 한도) 줄 추가. 운영자 알림 1회
+미해결  새로 생긴 것 2 - 장부 55(주중 메인 · 속보 멈춤, 운영자) · 56(유튜브 12-17 새 예약 17:10 결과). 15:25 몫: 틱톡 08:48 · 12:30 결과 · 댓글 전체 훑기(12-15 뒤 4일) · 주간 판정 [3-2] · 12-17 글 그림 6장 표시 확인 · 열린 항목 48시간 처리. 22:25 몫: 유튜브 17:10 · 토 21:30 분 4건 확인
 ## 2026-12-15 06:32
 확인    지나간 칸 1개(화 05:40) - 나갔어야 할 5건 중 나간 것 4 / 안 나간 것 1. 보고함 새 파일 0건 · 그 사이 돌았어야 할 에이전트 0건 · mindlumi/ 커밋 0건(3건은 sureview/)
         글 「전설 한눈에 보기」 05:41 published https://blog.naver.com/sweetspring978/224516491888 · 유튜브 WX8NOXx85kY · 인스타그램 Dg8VYJfRlep · 클립 published. 틱톡 1건 failed(tiktok_creator_cap, post_40a01e86bcec5536 의 틱톡 칸)
