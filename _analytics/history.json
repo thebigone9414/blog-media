@@ -2,6 +2,135 @@
  "note": "매주 전략 점검이 누적한다. 최신 실행이 runs 맨 앞. 숫자는 도구가 준 값 그대로, 못 읽은 것은 unread 에 적는다.",
  "runs": [
   {
+   "checkedAt": "2026-12-19 10:31 KST",
+   "window": "2026-12-05 ~ 2026-12-19",
+   "source": "uplika get_insights (누적값) · list_replies(유튜브 12-12 정보시스템감리 1편만 읽음)",
+   "notRead": "12-12 릴스 주간 AI · 주간 시황, 12-05 유튜브 주간 2편 · 틱톡 · 클립 · 릴스, 11-28 이전 편, 네이버 블로그, 12-19 새 3편(발행 직후), 틱톡 · 클립 댓글(도구 미지원)",
+   "items": [
+    {
+     "date": "2026-12-12",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "title": "정보시스템감리사 조건, 몇 가지?",
+     "views": 165,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=E_W_pNgKmeo",
+     "note": "날짜별 83(12-12) → 138 → 148 → 152 → 154 → 163 → 165(12-18) → 165. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 AI",
+     "channel": "유튜브 쇼츠",
+     "title": "엔스케일 중단, 450억달러 약정은?",
+     "views": 7,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=lSc8GBiTTg0",
+     "note": "12-13 부터 7회 그대로. 댓글 1건은 운영 계정"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 시황",
+     "channel": "유튜브 쇼츠",
+     "title": "연준 +0.25%p, 코스피 한 주는?",
+     "views": 4,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=dbjJff6s3W4",
+     "note": "12-13 부터 4회 그대로. 댓글 1건은 운영 계정"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "정보시스템감리",
+     "channel": "틱톡",
+     "title": "정보시스템감리사 조건, 몇 가지?",
+     "views": 76,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_83227a3d431bd453",
+     "note": "12-15 74 → 76"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 AI",
+     "channel": "틱톡",
+     "title": "엔스케일 중단, 450억달러 약정은?",
+     "views": 63,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_3681dbb4d1530a8f",
+     "note": "12-15 62 → 63"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 시황",
+     "channel": "틱톡",
+     "title": "연준 +0.25%p, 코스피 한 주는?",
+     "views": 307,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_ca41f6653d26e525",
+     "note": "12-15 178 → 307. 틱톡 최고값"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "정보시스템감리",
+     "channel": "네이버 클립",
+     "title": "정보시스템감리사 조건, 몇 가지?",
+     "views": 4,
+     "likes": 0,
+     "comments": null,
+     "url": "post_05558d6533407aa6",
+     "note": "12-15 0 → 4. 댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 AI",
+     "channel": "네이버 클립",
+     "title": "엔스케일 중단, 450억달러 약정은?",
+     "views": 4,
+     "likes": 0,
+     "comments": null,
+     "url": "post_253ef04337111b04",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 시황",
+     "channel": "네이버 클립",
+     "title": "연준 +0.25%p, 코스피 한 주는?",
+     "views": 12,
+     "likes": 0,
+     "comments": null,
+     "url": "post_86e6eabdd0aad7f1",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "정보시스템감리",
+     "channel": "인스타 릴스",
+     "title": "정보시스템감리사 조건, 몇 가지?",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_05558d6533407aa6",
+     "note": "보관용. 댓글 1건은 운영 계정"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "title": "정보시스템감리사 시험, 40명만?",
+     "views": 113,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=ZkDPeWU2B6c",
+     "note": "47(12-12) → 87(12-15) → 113(12-19). 2주째 늘고 있다"
+    }
+   ]
+  },
+  {
    "checkedAt": "2026-12-16 04:50 KST",
    "window": "2026-11-18 ~ 2026-12-16",
    "source": "uplika get_insights (누적값. 도구가 표시한 기준일 2026-12-15, 날짜는 한국 시간 발행일). 댓글은 sureview/engage-log.md 12-12 ~ 12-15 기록",
