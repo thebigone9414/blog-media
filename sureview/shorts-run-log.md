@@ -2,6 +2,12 @@
 
 ## 2026-12-19 15:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 9950cdc 동기화. add_repo 도구는 이 세션에 없음)
+- S1 대상 없음(이미 제작됨) - list_posts(since 12-16, 12건) 시리즈별 최신 글 3건([감리사로 가는 길] 19 post_27a35d84d91a58a7, [주간 AI] post_00ee722515d5c120, [주간 시황] post_5a6eb242428b4268) 모두 shorts/index.json 에 있음. 12-18 22:44Z 이후 새 블로그 글 없음
+- 참고: 10:12 회차가 넘긴 확인 - 틱톡 예약 3편 모두 published (ai post_6189b8a96da61f15 11:13 / market post_880a7b4c8aace318 11:18 / gamli post_c562c1b12a870722 11:38 KST - 예약 시각보다 30분~1시간 늦게 나감). index 의 tiktokUrl 3건을 실제 주소로 바꿈
+- 참고: 유튜브 예약 3편(post_1b311f0bc773e1f7 17:10 / post_43365e8ad6ebb6e8 17:15 / post_fa999a81b2115670 17:20 KST)은 아직 scheduled(예약 시각 전). 릴스·클립 3편은 published 그대로
+- S2~S8 건너뜀(대상 없음. 성과는 10:12 회차에 읽음)
+- ★뒤 회차가 볼 것: (12-20 회차) 유튜브 예약 3편의 발행 여부를 get_post 로 확인하고 index 의 youtubeUrl 을 실제 주소로 바꾼다. youtube_daily_cap 으로 실패했으면 그 편만 유튜브로 다시 예약한다. 세 글 모두 index 에 있으므로 다시 만들지 않는다
+- S9 끝
 
 ## 2026-12-19 10:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main a7983ea 동기화. add_repo 도구는 이 세션에 없음)
