@@ -7,6 +7,12 @@
 - S2 설치 성공 (sherpa-onnx, npm rc=0)
 - S3 gamli 렌더 성공(18.69초) / market 렌더 성공(18.05초) / ai 렌더 성공(19.41초)
 - S4 gamli · market · ai 검증 통과 - 세 편 모두 1080x1920 + 오디오, 3장면(0.8초 훅 · 9초 표 · 끝 1초 전 블로그 안내) 직접 확인: 잘림·겹침·줄 넘침 없음, 3장에 blog.naver.com/sureview26 보임, MindLumi 문구 없음. 표·음성·blog.sub 를 원문과 직접 대조 + 서브에이전트 교차 점검. 고친 것: gamli note 「출처: NIA 정보화사업 감리 발주·관리 가이드」 → 「출처: NIA 가이드 · 정보시스템 감리기준 · 현장 일반」(감리팀 회의 줄은 글이 가이드 문장이 아니라고 밝힌 부분), ai 5행 「엔비디아에 증언 요구」 → 「엔비디아 이사회 등에 요구」. 고친 뒤 두 편 다시 렌더해 9초 장면 확인. market 불일치 0건
+- S5 저장 성공 - 커밋 31ade07, shorts/{gamli,ai,market}/20261219.mp4 + _cover.jpg. media_from_url 6건 등록
+- S6 gamli 릴스/클립 = published·published (post_c6f63ba32b530dec), 유튜브 = failed(youtube_daily_cap: "Uplika's daily YouTube upload limit has run out ... refills at 2026-12-19 08:00 UTC") → 유튜브만 17:10 KST 예약(post_1b311f0bc773e1f7), 틱톡 = scheduled 10:38 (post_c562c1b12a870722)
+- S6 ai 릴스/클립 = published·published (post_8dfaf98ad20a5e1b), 유튜브 = scheduled 17:15 KST (post_43365e8ad6ebb6e8), 틱톡 = scheduled 10:43 (post_6189b8a96da61f15)
+- S6 market 릴스/클립 = published·published (post_6f16d091c104e389), 유튜브 = scheduled 17:20 KST (post_fa999a81b2115670), 틱톡 = scheduled 10:48 (post_880a7b4c8aace318)
+- S6 유튜브는 uplika 공용 하루 업로드 한도(youtube_daily_cap, 17:00 KST 에 다시 참)로 세 편 모두 예약 발행이다. 순서 gamli 17:10 → ai 17:15 → market 17:20. 수요일 판정 때 12-12 즉시 발행분과 가른다. 영상 파일은 uplika 에 12-21 10:22 KST 까지 보관
+- S7 index 3건 추가(유튜브·틱톡은 예약 postId), playbook 관찰 1줄
 
 ## 2026-12-13 15:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 0180f8c 동기화. add_repo 도구는 이 세션에 없음)
