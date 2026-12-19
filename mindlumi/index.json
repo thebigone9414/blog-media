@@ -1527,9 +1527,10 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=WX8NOXx85kY",
    "instagramUrl": "https://www.instagram.com/reel/Dg8VYJfRlep/",
    "clipUrl": "https://clip.naver.com/contents?seedMediaId=20091ABC616E985D936B1DE9A5F6BCFEC52D",
-   "tiktokNote": "12-15 05:40 failed(tiktok_creator_cap), 자동 재시도 17:40 까지. 수 06:15 회차가 본다",
+   "tiktokNote": "12-15 05:40 failed(tiktok_creator_cap) → 12-19 08:48 틱톡만 새 예약 post_56dcf932259c1cef 가 12-19 16:48 published",
    "playlist": "",
-   "tiktokRetryPostId": "post_56dcf932259c1cef (12-19 08:48 틱톡만 새 예약, med_03744c98d4dc2207 28,476,514 bytes 저장소와 같음)"
+   "tiktokRetryPostId": "post_56dcf932259c1cef (12-19 08:48 틱톡만 새 예약, med_03744c98d4dc2207 28,476,514 bytes 저장소와 같음)",
+   "tiktokUrl": "https://www.tiktok.com/@mindlumi_ai/video/7720918895904787732"
   },
   {
    "date": "2026-12-17",
@@ -1537,7 +1538,7 @@
    "title": "이직운 보는 법 - 사주에서 이직은 어느 궁으로 보나, 관록궁과 천이궁",
    "categoryId": "20",
    "naverPostId": "post_3e851fedd9f776bf",
-   "status": "published (글 05:41 · 인스타그램 05:42 · 클립 05:42 / 유튜브 failed youtube_daily_cap → 12-19 17:10 새 예약 post_27af0ecd49990f1f / 틱톡 failed tiktok_creator_cap → 12-19 12:30 틱톡만 새 예약 post_ba12acbb54a7d25b)",
+   "status": "published (글 05:41 · 인스타그램 05:42 · 클립 05:42 / 유튜브는 youtube_daily_cap 뒤 새 예약 post_27af0ecd49990f1f 가 12-19 17:10 published / 틱톡은 tiktok_creator_cap 뒤 새 예약 post_ba12acbb54a7d25b 가 12-19 16:31 published)",
    "scheduledAt": "2026-12-17T05:40+09:00",
    "keyword": "이직운",
    "volume": "1,220(wall, 문서 44,590). 12-14 측정 50개 전부 wall · hot · phantom(이직 사주 210 · 직장운 360 · 관록궁 100 · 천이궁 40). 형식은 [소재 선정] 4번 「○○은 어느 궁으로 보나」",
@@ -1584,13 +1585,15 @@
    "youtubeRetryPostId": "post_27af0ecd49990f1f",
    "tiktokRetryPostId": "post_ba12acbb54a7d25b",
    "playlist": "",
-   "playlistTodo": "자미두수로 운 보는 법 (유튜브가 나간 뒤 PC 대화에서 넣는다)"
+   "playlistTodo": "자미두수로 운 보는 법 (PC 대화에서 넣는다)",
+   "youtubeUrl": "https://www.youtube.com/watch?v=KdInBxetDp4",
+   "tiktokUrl": "https://www.tiktok.com/@mindlumi_ai/video/7720914253451906356"
   },
   {
    "date": "2026-12-19",
    "type": "shorts",
    "title": "(숏츠만) 2027 정미년 천기 화과 - 다섯 궁",
-   "status": "scheduled",
+   "status": "published (유튜브 21:42 · 인스타그램 21:31 · 틱톡 21:31 · 클립 21:32)",
    "scheduledAt": "2026-12-19T21:30+09:00",
    "event": "신년운세",
    "angle": "A",
@@ -1601,7 +1604,14 @@
    "youtubePostId": "post_445dd1994cce28fb",
    "snsPostId": "post_53cefb71408e141d",
    "clipPostId": "post_77b5750739a6d08d",
-   "mediaId": "med_0ecbc1d1c81c6a35 (12-19 08:28 다시 올려 3건 교체, 9,466,178 bytes 저장소와 같음, 만료 12-21 08:28 - 토 21:30 발행 35시간 뒤)"
+   "mediaId": "med_0ecbc1d1c81c6a35 (12-19 08:28 다시 올려 3건 교체, 9,466,178 bytes 저장소와 같음, 만료 12-21 08:28 - 토 21:30 발행 35시간 뒤)",
+   "publishedAt": "2026-12-19T21:31+09:00",
+   "youtubeUrl": "https://www.youtube.com/watch?v=nveN98jmQXY",
+   "instagramUrl": "https://www.instagram.com/reel/DhIVTdbQqEE/",
+   "tiktokUrl": "https://www.tiktok.com/@mindlumi_ai/video/7720991591564840213",
+   "clipUrl": "https://clip.naver.com/contents?seedMediaId=2C744D38646E754CDC8A7CB2723ABA2F4200",
+   "playlist": "",
+   "playlistTodo": "2027 신년운세 (PC 대화에서 넣는다)"
   }
  ]
 }
