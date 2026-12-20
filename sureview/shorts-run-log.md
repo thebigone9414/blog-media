@@ -1,5 +1,12 @@
 # SureView 숏츠 실행 기록
 
+## 2026-12-20 10:12 KST 회차
+- S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 1725c75. add_repo 도구는 이 세션에 없음)
+- S1 대상 없음(이미 제작됨) - list_posts(since 12-17, 12건) 시리즈별 최신 글 3건([감리사로 가는 길] 19 post_27a35d84d91a58a7, [주간 AI] post_00ee722515d5c120, [주간 시황] post_5a6eb242428b4268) 모두 shorts/index.json 에 있음. 12-18 22:44Z 이후 새 블로그 글 없음
+- 참고: 12-19 회차가 넘긴 확인 - 유튜브 예약 3편 모두 published (gamli post_1b311f0bc773e1f7 watch?v=wDmpZrNAjvc / ai post_43365e8ad6ebb6e8 watch?v=IEHXhuxvCyQ / market post_fa999a81b2115670 watch?v=it1uiXhJ5HU). index 의 youtubeUrl 3건은 이미 실제 주소로 들어가 있어 고칠 것 없음. 12-19 편은 네 채널 모두 published
+- S2~S8 건너뜀(대상 없음)
+- S9 끝
+
 ## 2026-12-19 15:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 9950cdc 동기화. add_repo 도구는 이 세션에 없음)
 - S1 대상 없음(이미 제작됨) - list_posts(since 12-16, 12건) 시리즈별 최신 글 3건([감리사로 가는 길] 19 post_27a35d84d91a58a7, [주간 AI] post_00ee722515d5c120, [주간 시황] post_5a6eb242428b4268) 모두 shorts/index.json 에 있음. 12-18 22:44Z 이후 새 블로그 글 없음
