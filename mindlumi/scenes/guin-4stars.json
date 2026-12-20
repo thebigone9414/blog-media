@@ -1,0 +1,35 @@
+{
+ "episode": "귀인의 별 넷 - 천괴 천월 좌보 우필 (12-22 화 숏츠)",
+ "style": "Cinematic dark fantasy digital painting, square 1:1 composition with the main subject centered, ancient Chinese Shang dynasty mythic era, realistic painterly detail, dramatic film lighting, deep indigo and violet tones with warm gold firelight. Full-bleed image that fills the whole canvas, no border, no frame, no vignette edge. No text, no letters, no captions, no watermark, no blood, no gore.",
+ "scenes": [
+  {
+   "id": "01-hook",
+   "prompt": "A lone traveler in a long cloak standing at a mountain crossroads at night, seen from behind, holding a small lantern, looking up at four bright stars shining in a vast starry sky above him."
+  },
+  {
+   "id": "02-elder",
+   "prompt": "On wide palace stone steps at dusk, an elderly noble in fine dark robes leans down and extends an open hand to a young official in plain robes standing a few steps below, warm lantern light between them, pillars and banners behind."
+  },
+  {
+   "id": "03-quiet",
+   "prompt": "Inside a quiet study at night, a young scholar asleep at a low desk beside an oil lamp, while behind a paper screen the dim silhouette of a robed figure quietly leaves a rolled silk scroll on the edge of the desk, soft moonlight through a round window."
+  },
+  {
+   "id": "04-aides",
+   "prompt": "A calm leader in robes seated at a low wooden table in a candlelit tent, two loyal aides in robes standing close on his left and right, one unrolling a large map, the other holding a lamp, all three looking at the map together."
+  },
+  {
+   "id": "05-roll",
+   "prompt": "A tall stone altar terrace on a misty mountain at night, a long ancient bamboo-slip roll hanging open from a wooden frame on the terrace and glowing faintly gold, the slips blank with no writing, torches on both sides, stars above."
+  },
+  {
+   "id": "06-dawn",
+   "prompt": "At sunrise, a group of ministers in formal court robes standing together on a wide terrace in front of a newly built wooden palace, seen from behind, golden morning light, new banners moving in the wind, peaceful valley below."
+  },
+  {
+   "id": "07-chart",
+   "prompt": "A vast starry night sky above a quiet palace roof silhouette, twelve softly glowing golden lights arranged in a large square ring in the sky like an ancient star chart, four of the lights brighter than the others, drifting mist, calm and mysterious."
+  }
+ ],
+ "requested": "2026-12-21 09:05 KST 메인(주간 제작이 멈춰 메인이 직접 제작)"
+}
