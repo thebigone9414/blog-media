@@ -47,6 +47,7 @@
 중복        같은 채널 · 같은 날에 제목(또는 본문 첫 줄)이 같은 예약이 2건이면 중복이다(2026-11-28 책 숏츠가 두 벌 걸려 있었다). 기록(index.json · BOOK.md · 보고함)에 id 가 없는 쪽을
             delete_post 로 취소하고 본문 · 옵션을 ops/removed-<날짜>.md 에 남긴다. 취소가 거절되면 다시 시도하지 않고 장부 「운영자 요청 중」 에 한 줄
 연결        uplika bridge_status · list_accounts
+제목 검색   check_naver_visibility 로 글 제목을 찾을 때는 괄호 · 물결표 · 하이픈을 뺀 제목을 넣는다(2026-12-20: 「… (1~20화 차례)」 를 그대로 넣으면 organicRead false 가 3회, 빼면 읽혔다). 블로그 탭이 shape_changed 면 통합검색 결과만으로 적는다
 사이트(월 08:25)  mindlumi/site-log.md 맨 위가 어제인가 · Star-Chart Deploy 가 success 인가
 ```
 
