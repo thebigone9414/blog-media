@@ -4,7 +4,7 @@
  "scenes": [
   {
    "id": "01-hook",
-   "prompt": "A lone traveler in a long cloak standing at a mountain crossroads at night, seen from behind, holding a small lantern, looking up at four bright stars shining in a vast starry sky above him."
+   "prompt": "A lone traveler in a long cloak standing on an empty mountain path at night, seen from behind, holding a small lantern, looking up at four bright stars shining in a vast starry sky above him. Only rocks, pine trees and mist around him. No signposts, no stone markers, no signs, no writing anywhere."
   },
   {
    "id": "02-elder",
@@ -12,7 +12,7 @@
   },
   {
    "id": "03-quiet",
-   "prompt": "Inside a quiet study at night, a young scholar asleep at a low desk beside an oil lamp, while behind a paper screen the dim silhouette of a robed figure quietly leaves a rolled silk scroll on the edge of the desk, soft moonlight through a round window."
+   "prompt": "Inside a quiet bare study at night, a young scholar asleep with his head on his arms at a low empty wooden desk beside an oil lamp, while behind a plain blank paper screen the dim silhouette of a robed figure quietly leaves one rolled silk scroll tied with a ribbon on the edge of the desk, soft moonlight through a round window. Plain walls, no hanging scrolls, no books open, no paper with writing, no calligraphy anywhere."
   },
   {
    "id": "04-aides",
@@ -31,5 +31,5 @@
    "prompt": "A vast starry night sky above a quiet palace roof silhouette, twelve softly glowing golden lights arranged in a large square ring in the sky like an ancient star chart, four of the lights brighter than the others, drifting mist, calm and mysterious."
   }
  ],
- "requested": "2026-12-21 09:05 KST 메인(주간 제작이 멈춰 메인이 직접 제작)"
+ "requested": "2026-12-21 09:20 KST 01 03 다시(글자가 박힘)"
 }
