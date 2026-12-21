@@ -1,0 +1,70 @@
+{
+ "series": "MindLumi",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 무료로 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "cards": [
+  {
+   "dur": 20,
+   "pop": true,
+   "motion": true,
+   "theme": "violet",
+   "narration2": "그 자리가 내 명반의 무슨 궁일까요? 네이버에서 마인드루미 자미두수를 검색해 무료로 확인하세요.",
+   "narration2_at": 12.3,
+   "tag": "귀인의 별",
+   "title": "🙏 내 귀인은<br><b>어디에</b> 있을까?",
+   "sub": "출생연도 끝자리로 찾기 · 예) 1985년생이면 5",
+   "rows": [
+    [
+     "천괴",
+     "4·8·0",
+     "천괴 축 · 천월 미",
+     "끝자리 4 · 8 · 0 년생"
+    ],
+    [
+     "천월",
+     "5·9",
+     "천괴 자 · 천월 신",
+     "끝자리 5 · 9 년생"
+    ],
+    [
+     "천괴",
+     "6·7",
+     "천괴 해 · 천월 유",
+     "끝자리 6 · 7 년생"
+    ],
+    [
+     "천월",
+     "1",
+     "천괴 오 · 천월 인",
+     "끝자리 1 년생"
+    ],
+    [
+     "천괴",
+     "2·3",
+     "천괴 묘 · 천월 사",
+     "끝자리 2 · 3 년생"
+    ]
+   ],
+   "note": "설 전 출생은 전년도 줄",
+   "narration": "도와주는 사람이 없다고 느끼나요? 사주의 천을귀인, 내 귀인의 별이 앉은 자리를 출생연도 끝자리로 찾아보세요.",
+   "pill": "👇 내 출생연도 끝자리 찾기",
+   "ask": "👉 그 자리가 무슨 궁인지 · mindlumi.ai",
+   "ask2": "💬 내 끝자리, 댓글로 남기기",
+   "faceBase": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/face/",
+   "example": {
+    "src": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/mindlumi/examples/iljik-03.png",
+    "label": "일과 직장 보고서",
+    "h": 748
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "series": "MindLumi",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "cards": [
+  {
+   "dur": 20,
+   "pop": true,
+   "motion": true,
+   "theme": "violet",
+   "tag": "열두 궁 책",
+   "kicker": "자미두수로 보는 내 사주",
+   "title": "🏠 새해 이사 고민?<br>내 <b>전택궁</b> 별부터",
+   "pill": "👇 열네 별 가운데 다섯 별만",
+   "rows": [
+    [
+     "천기",
+     "천기",
+     "자주 옮겨 다니는 거처"
+    ],
+    [
+     "천동",
+     "천동",
+     "갈수록 늘어나는 집"
+    ],
+    [
+     "천부",
+     "천부",
+     "전택궁의 최강자"
+    ],
+    [
+     "천상",
+     "천상",
+     "깨끗하게 정돈된 집"
+    ],
+    [
+     "파군",
+     "파군",
+     "허물고 새로 짓는 집"
+    ]
+   ],
+   "col2W": 150,
+   "faceBase": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/face/",
+   "note": "나머지 아홉 별은 블로그 글에",
+   "narration": "새해에 이사를 고민하고 있나요? 내 사주 전택궁의 별이 집과의 인연을 말해 줍니다. 내 명반을 모르면 마인드루미에서 무료입니다.",
+   "narration2": "내 명반에서는 어떻게 나올까요? 네이버에서 마인드루미 자미두수를 검색해 무료로 확인하세요.",
+   "narration2_at": 12.3,
+   "ask": "👉 내 명반 확인 · mindlumi.ai",
+   "ask2": "💬 내 전택궁 별은? 댓글로",
+   "hero": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/book/cover-square.jpg",
+   "example": {
+    "src": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/mindlumi/examples/sohan-02.png",
+    "label": "올해 흐름 보고서",
+    "h": 654
+   }
+  }
+ ]
+}
