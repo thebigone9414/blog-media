@@ -1654,7 +1654,16 @@
     "singleSentenceParas": 2,
     "chars": 2138,
     "crossCheck": "하위 작업자 대조 57항목 불일치 0 · 지적 9건 중 9건 반영"
-   }
+   },
+   "spec": "_shorts/spec_mindlumi_20261222-guin-cine.json",
+   "mp4": "mindlumi/shorts/20261222-guin-cine.mp4",
+   "hookType": "이야기 · 영화형(cine) 45.5초, 새 장면 그림 7장(guin-4stars)",
+   "youtubePostId": "post_cac05863e0ce63c7",
+   "snsPostId": "post_1d89d9a67043576e",
+   "clipPostId": "post_58223dc4db2ac5a1",
+   "mediaId": "med_782d1382500871bf (31,280,909 bytes 저장소와 같음, 만료 12-23 09:20)",
+   "playlist": "",
+   "playlistTodo": "자미두수로 운 보는 법 (PC 대화에서 넣는다)"
   },
   {
    "date": "2026-12-24",
