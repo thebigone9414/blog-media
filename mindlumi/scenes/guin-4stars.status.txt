@@ -1,10 +1,10 @@
-2026-12-20 23:57 UTC
+2026-12-21 00:00 UTC
 model=gemini-3.1-flash-image
 variant=v1beta-imageConfig
 success 01-hook 1024x1024
-success 02-elder 1024x1024
+skip 02-elder (있음)
 success 03-quiet 1024x1024
-success 04-aides 1024x1024
-success 05-roll 1024x1024
-success 06-dawn 1024x1024
-success 07-chart 1024x1024
+skip 04-aides (있음)
+skip 05-roll (있음)
+skip 06-dawn (있음)
+skip 07-chart (있음)
