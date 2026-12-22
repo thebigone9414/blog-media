@@ -2,6 +2,779 @@
  "note": "매주 전략 점검이 누적한다. 최신 실행이 runs 맨 앞. 숫자는 도구가 준 값 그대로, 못 읽은 것은 unread 에 적는다.",
  "runs": [
   {
+   "checkedAt": "2026-12-23 04:51 KST",
+   "window": "2026-11-25 ~ 2026-12-23 (11-28 · 12-05 · 12-12 · 12-19 발행분)",
+   "source": "uplika get_insights (누적값, 도구 표시 기준일 12-22) · check_naver_visibility · search_youtube_videos · 댓글은 sureview/engage-log.md 12-22 21:40 회차 기록(유튜브 19 · 인스타 15 · 블로그 31편 확인)을 따름",
+   "totals": {
+    "유튜브 쇼츠": {
+     "videos": 12,
+     "views": 880,
+     "likes": 0,
+     "viewerComments": 0,
+     "byWeek": {
+      "12-19": [
+       160,
+       0,
+       0
+      ],
+      "12-12": [
+       187,
+       7,
+       4
+      ],
+      "12-05": [
+       148,
+       0,
+       0
+      ],
+      "11-28": [
+       50,
+       317,
+       7
+      ]
+     }
+    },
+    "틱톡": {
+     "videos": 12,
+     "views": 1066,
+     "likes": 2,
+     "viewerComments": 0,
+     "byWeek": {
+      "12-19": [
+       73,
+       73,
+       79
+      ],
+      "12-12": [
+       80,
+       63,
+       346
+      ],
+      "12-05": [
+       52,
+       40,
+       67
+      ],
+      "11-28": [
+       74,
+       62,
+       57
+      ]
+     }
+    },
+    "네이버 클립": {
+     "videos": 12,
+     "views": 72,
+     "likes": 0,
+     "byWeek": {
+      "12-19": [
+       0,
+       0,
+       0
+      ],
+      "12-12": [
+       4,
+       4,
+       12
+      ],
+      "12-05": [
+       10,
+       5,
+       10
+      ],
+      "11-28": [
+       8,
+       0,
+       19
+      ]
+     }
+    },
+    "인스타 릴스": {
+     "videos": 3,
+     "views": 0,
+     "note": "12-19 3편만 읽음. 보관용"
+    },
+    "네이버 블로그": {
+     "posts": 12,
+     "views": 148,
+     "likes": 2,
+     "bySeries": {
+      "정보시스템감리": 56,
+      "주간 AI": 59,
+      "주간 시황": 33
+     }
+    }
+   },
+   "unread": [
+    "인스타 릴스 11-28 ~ 12-12 9편(읽지 않음, 보관용)",
+    "틱톡 · 네이버 클립 댓글 내용(도구 미지원)",
+    "유튜브 12-05 · 12-19 주간 4편의 0회 원인",
+    "네이버 통합검색의 6위 아래 순위(도구가 3 ~ 8건만 돌려줌)",
+    "웹 검색 2회는 결과 제목만 봄(이번 주 것으로 확인되는 기사가 거의 없었음)"
+   ],
+   "comments": {
+    "viewer": 0,
+    "note": "engage-log 12-22 21:40: 12-12 16:56 뒤로 새 바깥 댓글 0건. 유튜브 · 인스타에 달린 것은 모두 운영 계정 첫 댓글. 틱톡 좋아요 1건(12-19 정보시스템감리 편)"
+   },
+   "naverSearch": {
+    "checkedAt": "2026-12-23 04:53 KST",
+    "tool": "check_naver_visibility (통합검색, 블로그 sureview26)",
+    "results": [
+     {
+      "keyword": "정보시스템감리사 응시자격",
+      "organicRank": null,
+      "post": null,
+      "note": "읽힌 6건 안에 없음(12-16 에는 11편 6위). AI 브리핑 인용 없음"
+     },
+     {
+      "keyword": "정보시스템감리사 시험",
+      "organicRank": null,
+      "post": null,
+      "note": "읽힌 5건 안에 없음"
+     },
+     {
+      "keyword": "정보시스템감리사",
+      "organicRank": null,
+      "post": null,
+      "note": "읽힌 3건 안에 없음"
+     },
+     {
+      "keyword": "정보시스템감리사 하루",
+      "organicRank": 1,
+      "post": "19편 감리 현장의 하루",
+      "note": "읽힌 8건 가운데 1위. AI 브리핑에는 인용되지 않음"
+     }
+    ]
+   },
+   "outside": {
+    "youtubeSearches": 4,
+    "notes": [
+     "「정보시스템감리사」(1개월, 쇼츠 20건): SureView 3편이 목록에 있음 - 12-12 조건 187회, 12-05 시험 149회, 11-28 지적사항 50회(구독 1명). 퀴즈형 한 채널(구독 297명) 14편은 63 ~ 949회, 기출풀이 앱 소개 276 · 140회",
+     "「코스피 이번 주」(7일, 14건): 1,009 ~ 5,010회, 31 ~ 60초. 구독 10 ~ 50명 채널 6편이 1,059 ~ 1,736회. 제목은 수급 주체(「외국인 11일째 매도」「코스피는 누가 받쳤나」「외국인이 판 만큼 회사가 샀다」) 5편",
+     "「AI 뉴스」(7일, 7건): 224,201 ~ 978,783회. 「모두의 AI」가 제목에 든 것 2편(686,168 · 224,201회, 구독 49,700 · 299,000명), 16 ~ 42초",
+     "「IT 자격증 시험일정 2027」(1개월, 19건): 「2027년에 따면 이득인 자격증 TOP 5」 851,245회(구독 773명, 37초), 「2027 시험 접수 1월에 다 몰려 있음」 1,271회(구독 27명), 「2027 기능사 시험 일정 총정리」 2,688회(구독 21명, 15초)"
+    ]
+   },
+   "items": [
+    {
+     "date": "2026-12-19",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "title": "정보시스템감리사 하루, 뭘 할까?",
+     "views": 160,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=wDmpZrNAjvc",
+     "note": "예약 발행(17:10 KST). 160(12-20) → 159 → 160(12-22). 사흘째 값 160. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 AI",
+     "channel": "유튜브 쇼츠",
+     "title": "칩 수출 완화? 반도체지수 +11.2%",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=IEHXhuxvCyQ",
+     "note": "예약 발행(17:15 KST). 사흘째 0회 - 배포 이상으로 따로 적음(실험 F 유튜브 판정 못 함). 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 시황",
+     "channel": "유튜브 쇼츠",
+     "title": "반도체 +15.2%, 코스피 한 주는?",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=it1uiXhJ5HU",
+     "note": "예약 발행(17:20 KST). 사흘째 0회 - 배포 이상으로 따로 적음. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "title": "정보시스템감리사 조건, 몇 가지?",
+     "views": 187,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=E_W_pNgKmeo",
+     "note": "즉시 발행. 152(12-15) → 165(12-19) → 187(12-22, 열흘째). 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 AI",
+     "channel": "유튜브 쇼츠",
+     "title": "엔스케일 중단, 450억달러 약정은?",
+     "views": 7,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=lSc8GBiTTg0",
+     "note": "12-13 부터 그대로. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 시황",
+     "channel": "유튜브 쇼츠",
+     "title": "연준 +0.25%p, 코스피 한 주는?",
+     "views": 4,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=dbjJff6s3W4",
+     "note": "12-13 부터 그대로. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "title": "정보시스템감리사 시험, 40명만?",
+     "views": 148,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=ZkDPeWU2B6c",
+     "note": "예약 발행. 20(사흘째) → 87(12-15) → 113(12-19) → 148(12-22, 17일째). 계속 는다. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 AI",
+     "channel": "유튜브 쇼츠",
+     "title": "OpenAI 매출, 목표 20% 미달?",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=yXGRPZSFBTQ",
+     "note": "예약 발행(17:15). 17일째 0회. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 시황",
+     "channel": "유튜브 쇼츠",
+     "title": "코스피 +6.63%, 누가 샀나?",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=nqG8o14mHtI",
+     "note": "예약 발행(17:20). 17일째 0회. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "title": "정보시스템감리 자주 잡는 결함?",
+     "views": 50,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=iWyR-LpGAw0",
+     "note": "46(12-15) → 50. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 AI",
+     "channel": "유튜브 쇼츠",
+     "title": "젠슨 황 복귀, 11일간 무슨 일?",
+     "views": 317,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=eKNJp1nx8Xs",
+     "note": "12-01 부터 그대로. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 시황",
+     "channel": "유튜브 쇼츠",
+     "title": "코스피 +0.94%, 다음 주 볼 3가지",
+     "views": 7,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=JMYb9BiOrFE",
+     "note": "그대로. 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "정보시스템감리",
+     "channel": "틱톡",
+     "title": "정보시스템감리사 하루, 뭘 할까?",
+     "views": 73,
+     "likes": 1,
+     "comments": 0,
+     "url": "post_c562c1b12a870722",
+     "note": "사흘째. 댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 AI",
+     "channel": "틱톡",
+     "title": "칩 수출 완화? 반도체지수 +11.2%",
+     "views": 73,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_6189b8a96da61f15",
+     "note": "사흘째. 실험 F 틱톡 값. 댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 시황",
+     "channel": "틱톡",
+     "title": "반도체 +15.2%, 코스피 한 주는?",
+     "views": 79,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_880a7b4c8aace318",
+     "note": "사흘째. 실험 D 두 번째 틱톡 값. 댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "정보시스템감리",
+     "channel": "틱톡",
+     "title": "정보시스템감리사 조건, 몇 가지?",
+     "views": 80,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_83227a3d431bd453",
+     "note": "76 → 80. 댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 AI",
+     "channel": "틱톡",
+     "title": "엔스케일 중단, 450억달러 약정은?",
+     "views": 63,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_3681dbb4d1530a8f",
+     "note": "그대로. 댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 시황",
+     "channel": "틱톡",
+     "title": "연준 +0.25%p, 코스피 한 주는?",
+     "views": 346,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_ca41f6653d26e525",
+     "note": "178(12-15) → 307(12-19) → 346. 틱톡 최고값. 댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "정보시스템감리",
+     "channel": "틱톡",
+     "title": "정보시스템감리사 시험, 40명만?",
+     "views": 52,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_8e7f59e54c14bbfa",
+     "note": "46 → 52. 댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 AI",
+     "channel": "틱톡",
+     "title": "OpenAI 매출, 목표 20% 미달?",
+     "views": 40,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_cfcf3e53db242d6a",
+     "note": "그대로. 댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 시황",
+     "channel": "틱톡",
+     "title": "코스피 +6.63%, 누가 샀나?",
+     "views": 67,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_81eb975e4d51f92d",
+     "note": "그대로. 댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "정보시스템감리",
+     "channel": "틱톡",
+     "title": "정보시스템감리 자주 잡는 결함?",
+     "views": 74,
+     "likes": 1,
+     "comments": 0,
+     "url": "post_97eaec637b3830be",
+     "note": "67 → 74. 댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 AI",
+     "channel": "틱톡",
+     "title": "젠슨 황 복귀, 11일간 무슨 일?",
+     "views": 62,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_118af81b2d76227a",
+     "note": "그대로. 댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 시황",
+     "channel": "틱톡",
+     "title": "코스피 +0.94%, 다음 주 볼 3가지",
+     "views": 57,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_df9ee9dc51b12a46",
+     "note": "그대로. 댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "정보시스템감리",
+     "channel": "네이버 클립",
+     "title": "정보시스템감리사 하루, 뭘 할까?",
+     "views": 0,
+     "likes": 0,
+     "comments": null,
+     "url": "post_c6f63ba32b530dec",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 AI",
+     "channel": "네이버 클립",
+     "title": "칩 수출 완화? 반도체지수 +11.2%",
+     "views": 0,
+     "likes": 0,
+     "comments": null,
+     "url": "post_8dfaf98ad20a5e1b",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 시황",
+     "channel": "네이버 클립",
+     "title": "반도체 +15.2%, 코스피 한 주는?",
+     "views": 0,
+     "likes": 0,
+     "comments": null,
+     "url": "post_6f16d091c104e389",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "정보시스템감리",
+     "channel": "네이버 클립",
+     "title": "정보시스템감리사 조건, 몇 가지?",
+     "views": 4,
+     "likes": 0,
+     "comments": null,
+     "url": "post_05558d6533407aa6",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 AI",
+     "channel": "네이버 클립",
+     "title": "엔스케일 중단, 450억달러 약정은?",
+     "views": 4,
+     "likes": 0,
+     "comments": null,
+     "url": "post_253ef04337111b04",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 시황",
+     "channel": "네이버 클립",
+     "title": "연준 +0.25%p, 코스피 한 주는?",
+     "views": 12,
+     "likes": 0,
+     "comments": null,
+     "url": "post_86e6eabdd0aad7f1",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "정보시스템감리",
+     "channel": "네이버 클립",
+     "title": "정보시스템감리사 시험, 40명만?",
+     "views": 10,
+     "likes": 0,
+     "comments": null,
+     "url": "post_b20e1afd513f9037",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 AI",
+     "channel": "네이버 클립",
+     "title": "OpenAI 매출, 목표 20% 미달?",
+     "views": 5,
+     "likes": 0,
+     "comments": null,
+     "url": "post_9a9a4ce759d3ef03",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 시황",
+     "channel": "네이버 클립",
+     "title": "코스피 +6.63%, 누가 샀나?",
+     "views": 10,
+     "likes": 0,
+     "comments": null,
+     "url": "post_f210c027dc7a96b9",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "정보시스템감리",
+     "channel": "네이버 클립",
+     "title": "정보시스템감리 자주 잡는 결함?",
+     "views": 8,
+     "likes": 0,
+     "comments": null,
+     "url": "post_a0a0a8c7f75affea",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 AI",
+     "channel": "네이버 클립",
+     "title": "젠슨 황 복귀, 11일간 무슨 일?",
+     "views": 0,
+     "likes": 0,
+     "comments": null,
+     "url": "post_9d332a10cd4146d3",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 시황",
+     "channel": "네이버 클립",
+     "title": "코스피 +0.94%, 다음 주 볼 3가지",
+     "views": 19,
+     "likes": 0,
+     "comments": null,
+     "url": "post_76a42a00a1d7adeb",
+     "note": "댓글 수는 도구가 주지 않음"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "정보시스템감리",
+     "channel": "인스타 릴스",
+     "title": "정보시스템감리사 하루, 뭘 할까?",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_c6f63ba32b530dec",
+     "note": "보관용. 댓글 1건은 운영 계정"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 AI",
+     "channel": "인스타 릴스",
+     "title": "칩 수출 완화? 반도체지수 +11.2%",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_8dfaf98ad20a5e1b",
+     "note": "보관용. 댓글 1건은 운영 계정"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 시황",
+     "channel": "인스타 릴스",
+     "title": "반도체 +15.2%, 코스피 한 주는?",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_6f16d091c104e389",
+     "note": "보관용. 댓글 1건은 운영 계정"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 19. 감리 현장의 하루, 현장감리는 착수회의부터 종료회의까지 어떻게 흘러가나",
+     "views": 7,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://blog.naver.com/sureview26/224522424221",
+     "note": "12-21 6 / 12-22 7. 댓글 1건은 운영 계정 첫 댓글 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 AI",
+     "channel": "네이버 블로그",
+     "title": "[주간 AI] 수출통제와 AI 부채 논쟁 속 마이크론 사상 최대 실적, 국내는 '모두의 AI' 출시",
+     "views": 15,
+     "likes": 1,
+     "comments": 1,
+     "url": "https://blog.naver.com/sureview26/224522401520",
+     "note": "12-21 15 / 12-22 15. 댓글 1건은 운영 계정 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 시황",
+     "channel": "네이버 블로그",
+     "title": "[주간 시황] 코스피 +1.7% 반등, 외국인은 11거래일째 반도체 매도 - 받은 쪽은 기관·자사주",
+     "views": 4,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://blog.naver.com/sureview26/224522422502",
+     "note": "12-21 4 / 12-22 4. 댓글 1건은 운영 계정 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 18. 좋은 감리사의 조건, 독립성과 증거로 말하는 감리원 윤리",
+     "views": 13,
+     "likes": 0,
+     "comments": 2,
+     "url": "https://blog.naver.com/sureview26/224513199297",
+     "note": "지난 점검 8 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 AI",
+     "channel": "네이버 블로그",
+     "title": "[주간 AI] AI 금융 불안에 흔들린 한 주 - 엔비디아 지연 공시, Nscale 공사 중단, 브로드컴 AI 매출 223억 달러",
+     "views": 13,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://blog.naver.com/sureview26/224513162910",
+     "note": "지난 점검 12 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 시황",
+     "channel": "네이버 블로그",
+     "title": "[주간 시황] 연준 추가 인상과 AI 자금 조달 불안에 반도체 급락 - 코스피 5,064(-3.38%)",
+     "views": 12,
+     "likes": 1,
+     "comments": 3,
+     "url": "https://blog.naver.com/sureview26/224513191329",
+     "note": "지난 점검 12 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-12-04",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 17. 정보시스템감리사 시험, 감리사가 되는 법과 수험 로드맵",
+     "views": 7,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://blog.naver.com/sureview26/224504753229",
+     "note": "지난 점검 5 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-12-04",
+     "series": "주간 AI",
+     "channel": "네이버 블로그",
+     "title": "[주간 AI] OpenAI 매출 정체 보도와 엔비디아 청문회에 흔들린 AI 투자, AWS는 오픈웨이트 Ergo 공개",
+     "views": 3,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://blog.naver.com/sureview26/224504719110",
+     "note": "지난 점검 3 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-12-04",
+     "series": "주간 시황",
+     "channel": "네이버 블로그",
+     "title": "[주간 시황] 코스피 주간 +6.63% - 증안펀드 반등 뒤 AI 수익성 충격에 금요일 -5.01%",
+     "views": 3,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://blog.naver.com/sureview26/224504743390",
+     "note": "지난 점검 3 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 16. 감리 지적사항 사례, 감리사가 자주 잡아내는 결함들",
+     "views": 29,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://blog.naver.com/sureview26/224495488165",
+     "note": "지난 점검 26 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 AI",
+     "channel": "네이버 블로그",
+     "title": "[주간 AI] 젠슨 황 11일 만의 복귀와 AI 신용 경색",
+     "views": 28,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://blog.naver.com/sureview26/224495435563",
+     "note": "지난 점검 25 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-11-28",
+     "series": "주간 시황",
+     "channel": "네이버 블로그",
+     "title": "[주간 시황] 코스피 +0.94% 제자리, 코스닥 +9.81% 급반등",
+     "views": 14,
+     "likes": 0,
+     "comments": 3,
+     "url": "https://blog.naver.com/sureview26/224495477019",
+     "note": "지난 점검 14 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-11-21",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 15. 감리수행결과보고서와 지적사항, 감리사는 무엇을 남기나",
+     "views": 48,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://blog.naver.com/sureview26/224485739188",
+     "note": "4주 창 밖(추적용). 지난 점검 41 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-11-14",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 14. 감리는 어떻게 진행되는가",
+     "views": 63,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://blog.naver.com/sureview26/224476804928",
+     "note": "4주 창 밖(추적용). 지난 점검 62 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-11-07",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 13. 왜 감리사인가",
+     "views": 127,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://blog.naver.com/sureview26/224468215600",
+     "note": "4주 창 밖(추적용). 지난 점검 125 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-10-30",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 12. 숫자로 보는 감리 업계, 그리고 AI가 바꾸는 판",
+     "views": 78,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://blog.naver.com/sureview26/224458818328",
+     "note": "4주 창 밖(추적용). 지난 점검 77 (댓글 수는 운영 계정 것 포함)"
+    },
+    {
+     "date": "2026-10-30",
+     "series": "정보시스템감리",
+     "channel": "네이버 블로그",
+     "title": "[감리사로 가는 길] 11. 누가 이 일을 하는가",
+     "views": 122,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://blog.naver.com/sureview26/224458775386",
+     "note": "4주 창 밖(추적용). 지난 점검 120 (댓글 수는 운영 계정 것 포함)"
+    }
+   ]
+  },
+  {
    "checkedAt": "2026-12-19 10:31 KST",
    "window": "2026-12-05 ~ 2026-12-19",
    "source": "uplika get_insights (누적값) · list_replies(유튜브 12-12 정보시스템감리 1편만 읽음)",
