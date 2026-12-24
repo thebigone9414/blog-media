@@ -1619,7 +1619,7 @@
    "title": "귀인운 보는 법 - 사주 천을귀인은 내 명반 어느 궁에 있나, 천괴 천월과 좌보 우필",
    "categoryId": "20",
    "naverPostId": "post_998cccb45fe82a78",
-   "status": "published (글 05:46 · 인스타그램 05:41 · 클립 05:45 / 유튜브 failed youtube_daily_cap - 새 예약 post_1cfe2886a9a20b95 12-23 17:10 / 틱톡 failed tiktok_creator_cap - 새 예약 post_c61142cd2a5f643e 12-23 06:34)",
+   "status": "published (글 05:46 · 인스타그램 05:41 · 클립 05:45 / 유튜브는 새 예약 post_1cfe2886a9a20b95 가 12-23 17:10 published / 틱톡은 failed tiktok_creator_cap - 새 예약 post_c61142cd2a5f643e 도 failed, 더 걸지 않음)",
    "scheduledAt": "2026-12-22T05:40+09:00",
    "keyword": "귀인운",
    "volume": "12-21 측정 30개: 천을귀인 10,930(wall) · 사주 귀인 300(wall) · 귀인운 30(wall) · 좌보 우필 30(hard) · 천괴 천월 20(phantom). 1페이지: 「천괴 천월」 우리 옛 글 6위 1건, 「귀인운 보는 법」 우리 0건",
@@ -1669,7 +1669,8 @@
    "instagramUrl": "https://www.instagram.com/reel/DhOW5KNBMIc/",
    "clipUrl": "https://clip.naver.com/contents?seedMediaId=39C0A3686BD14967FB2A994D9E29BBA102C3",
    "youtubeRetryPostId": "post_1cfe2886a9a20b95",
-   "tiktokRetryPostId": "post_c61142cd2a5f643e"
+   "tiktokRetryPostId": "post_c61142cd2a5f643e",
+   "youtubeUrl": "https://www.youtube.com/watch?v=Tq1DUO_NIvU"
   },
   {
    "date": "2026-12-24",
@@ -1677,7 +1678,7 @@
    "title": "이사운 보는 법 - 사주에서 이사는 어느 궁으로 보나, 전택궁과 2027년 이사운",
    "categoryId": "20",
    "naverPostId": "post_96cd89dc7bcfd87c",
-   "status": "scheduled",
+   "status": "published (글 · 인스타그램 · 틱톡 · 클립 / 유튜브 failed youtube_daily_cap - 새 예약 post_7e80901db7f17cac 12-25 17:10)",
    "scheduledAt": "2026-12-24T05:40+09:00",
    "keyword": "이사운",
    "volume": "820(wall, 문서 27,254) · 2027년 이사운 30(possible, 문서 288) · 전택궁 450(wall). 1페이지: 「2027년 이사운」 블로그 7건 모두 남의 글 · 「전택궁」 우리 0건",
@@ -1719,9 +1720,14 @@
    "youtubePostId": "post_e9819f2590dcd667",
    "snsPostId": "post_7e319f1d9e1e63a9",
    "clipPostId": "post_2fe2d2fff1e7146d",
-   "mediaId": "med_6a206f06d92c70ee (12-23 06:21 다시 올려 3건 교체, 9,057,147 bytes 저장소와 같음, 만료 12-25 06:21)",
+   "mediaId": "med_ad304adeacf23c4e (12-25 06:21 다시 올림, 9,057,147 bytes 저장소와 같음)",
    "playlist": "",
-   "playlistTodo": "자미두수로 운 보는 법 (PC 대화에서 넣는다)"
+   "playlistTodo": "자미두수로 운 보는 법 (PC 대화에서 넣는다)",
+   "url": "https://blog.naver.com/sweetspring978/224528771273",
+   "instagramUrl": "https://www.instagram.com/reel/DhTgf4thywC/",
+   "tiktokUrl": "https://www.tiktok.com/@mindlumi_ai/video/7722609728894881045",
+   "clipUrl": "https://clip.naver.com/contents?seedMediaId=20E78ABDEA91602426F4B4C106642C42DDD6",
+   "youtubeRetryPostId": "post_7e80901db7f17cac"
   },
   {
    "date": "2026-12-26",
@@ -1738,7 +1744,7 @@
    "youtubePostId": "post_6579f3246b6a0bb2",
    "snsPostId": "post_1d9f6ad8ce1f9d10",
    "clipPostId": "post_f1642aa83b499038",
-   "mediaId": "med_4b611d026e59a63b (만료 12-23 09:05 - 토 발행 전 만료, 금 12-25 에 다시 올려 교체)",
+   "mediaId": "med_a587253a22e8c87b (12-25 06:20 다시 올려 3건 교체, 9,684,095 bytes 저장소와 같음, 만료 12-27 06:20 - 토 21:30 발행 9시간 뒤)",
    "playlist": "",
    "playlistTodo": "출생연도 · 띠로 찾는 내 별 (PC 대화에서 넣는다)"
   }

@@ -2,6 +2,14 @@
 
 최신 회차가 맨 위. 예약 작업의 success 표시가 아니라 결과물로 확인한 것만 적는다.
 
+## 2026-12-25 06:21
+확인    (월 메인이 걸어 둔 금 06:20 확인. 화~금 메인은 12-24 · 12-25 에도 돌지 않음 - watch-log 맨 위가 12-23 그대로였다)
+        지나간 칸 1개 = 목 12-24 05:40, 5건 중 4건 나감: 글 https://blog.naver.com/sweetspring978/224528771273 · 인스타그램 DhTgf4thywC · 틱톡 7722609728894881045 · 클립 published / 유튜브 failed(youtube_daily_cap)
+        12-23 새 예약 2건: 유튜브 귀인편 post_1cfe2886a9a20b95 17:10 published https://www.youtube.com/watch?v=Tq1DUO_NIvU / 틱톡 귀인편 post_c61142cd2a5f643e failed(tiktok_creator_cap) - 새 예약 1회를 이미 써서 더 걸지 않음
+조치    유튜브 전택궁편: 17:00 전이라 retry 하지 않고 영상 다시 올려 유튜브만 새 예약 1회 post_7e80901db7f17cac 12-25 17:10
+        미디어 만료 대비: 토 12-26 21:30 숏츠 3건 영상 교체 success 3/3(med_a587253a22e8c87b, bytes 저장소와 같음, 만료 12-27 06:20)
+        index.json 화 · 목 항목에 주소 5개
+미해결  틱톡 귀인 영화형편은 못 나감(장부에 올림). 유튜브 전택궁편 17:10 결과와 화 · 목 발행분 첫 댓글은 토 08:25 메인 몫. 주중 05:40 유튜브가 12-17 · 12-22 · 12-24 세 번 연속 하루 한도에 걸림(장부에 올림)
 ## 2026-12-23 06:22
 확인    (월 메인이 걸어 둔 수 06:20 확인. 화~금 메인은 12-22 · 12-23 에도 돌지 않음 - watch-log 맨 위가 12-21 09:22 그대로였다)
         지나간 칸 1개 = 화 12-22 05:40, 5건 중 3건 나감: 글 05:46 https://blog.naver.com/sweetspring978/224525940614 · 인스타그램 DhOW5KNBMIc · 클립 published / 유튜브 failed(youtube_daily_cap) · 틱톡 failed(tiktok_creator_cap, 자동 재시도 12시간 끝)
