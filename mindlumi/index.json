@@ -1734,7 +1734,7 @@
    "date": "2026-12-26",
    "type": "shorts",
    "title": "(숏츠만) 출생연도 끝자리로 찾는 귀인 자리 - 천괴 천월",
-   "status": "scheduled",
+   "status": "published",
    "scheduledAt": "2026-12-26T21:30+09:00",
    "event": "신년운세",
    "angle": "B",
@@ -1747,7 +1747,11 @@
    "clipPostId": "post_f1642aa83b499038",
    "mediaId": "med_a587253a22e8c87b (12-25 06:20 다시 올려 3건 교체, 9,684,095 bytes 저장소와 같음, 만료 12-27 06:20 - 토 21:30 발행 9시간 뒤)",
    "playlist": "",
-   "playlistTodo": "출생연도 · 띠로 찾는 내 별 (PC 대화에서 넣는다)"
+   "playlistTodo": "출생연도 · 띠로 찾는 내 별 (PC 대화에서 넣는다)",
+   "youtubeUrl": "https://www.youtube.com/watch?v=TG4cX7p-CUY",
+   "instagramUrl": "https://www.instagram.com/reel/DhaWztXhFNj/",
+   "clipUrl": "https://clip.naver.com/contents?seedMediaId=384FBF2C04CC46BE398118D00D22679809A4",
+   "tiktokNote": "12-26 21:30 failed(tiktok_creator_cap) - 자동 재시도 12-27 09:30 까지"
   }
  ]
 }
