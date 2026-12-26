@@ -3,6 +3,8 @@
 ## 2026-12-26 10:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 34b1d91 동기화. add_repo 도구는 이 세션에 없음)
 - S1 대상 3건 - [감리사로 가는 길] 20. AI 감리 실전, AI 사업 감리에서 확인하는 다섯 가지 (post_66d08412ef92ec7d) / [주간 AI] 미 의회 AI칩 수출통제법 통과, 엔비디아 등급 강등 - Claude 5.6·GPT-Ada 공개 (post_34d9a92d445bc64a) / [주간 시황] 코스피 +1.86% 5,246 회복 - 기관이 4조 받아낸 한 주, 주도는 자동차·방산 (post_b84f08462a706ef0). 셋 다 네이버 published, index 에 없음
+- S2 설치 성공 (sherpa-onnx, npm rc=0)
+- S3 ai 렌더 성공(18.26초) / market 렌더 성공(18.05초) / gamli 렌더 성공(19.41초)
 
 ## 2026-12-20 15:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main a75dc0c 동기화. add_repo 도구는 이 세션에 없음)
