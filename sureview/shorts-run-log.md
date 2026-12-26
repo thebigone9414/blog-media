@@ -7,6 +7,12 @@
 - S3 ai 렌더 성공(18.26초) / market 렌더 성공(18.05초) / gamli 렌더 성공(19.41초)
 - 적용: strategy 맨 위(12-23 여섯째 점검) 실험 G(주간 AI 소재를 직접 써 볼 수 있는 것으로 - 카카오 「하츠」. 국내 서비스이고 글이 공개일·베타 시작일을 적음) · 실험 H(유튜브 순서 주간 AI → 주간 시황 → 정보시스템감리) · 주간 시황 기본 꼴(수급 주체 「팔린 4조원, 누가 받았나?」) · 정보시스템감리 규칙(정보시스템감리사 + 검색어 「AI」). ask 번호 고르기 꼴, 캡션 첫 줄 훅 + 커버 계속
 - S4 ai · market · gamli 검증 통과 - 세 편 모두 1080x1920 + 오디오, 3장면(0.8초 훅 · 9초 표 · 끝 1초 전 블로그 안내) 직접 확인: 잘림·겹침·줄 넘침 없음, 3장에 blog.naver.com/sureview26 보임, MindLumi 문구 없음. 표·음성·blog.sub 를 원문과 직접 대조 + 서브에이전트 교차 점검 불일치 0건. 고친 것 없음
+- S5 저장 성공 - 커밋 a088c2c, shorts/{gamli,ai,market}/20261226.mp4 + _cover.jpg. media_from_url 6건 등록
+- S6 ai 릴스/클립 = published·published (post_d35fa581cda14112), 유튜브 = failed(youtube_daily_cap: "Uplika's daily YouTube upload limit has run out ... refills at 2026-12-26 08:00 UTC") → 유튜브만 17:10 KST 예약(post_24c4db1ba364b857), 틱톡 = scheduled 10:43 (post_c469cdefc80a2fb9)
+- S6 market 릴스/클립 = published·published (post_275a038fffd780d9), 유튜브 = scheduled 17:15 KST (post_29cd91d5c43ea432), 틱톡 = scheduled 10:48 (post_c80a75e5cc806bbd)
+- S6 gamli 클립 = published, 릴스 = publishing(응답 시점) (post_581732d3e7f63bf6), 유튜브 = scheduled 17:20 KST (post_6d9f64aae90d7078), 틱톡 = scheduled 10:38 (post_1560d4535e2d05e8)
+- S6 실험 H: 유튜브는 예약 발행, 순서 주간 AI 17:10 → 주간 시황 17:15 → 정보시스템감리 17:20 KST. 틱톡 · 릴스 · 클립 순서는 지난주 그대로. ai 첫 발행(post_d35fa581cda14112)의 유튜브 failed 는 retry 하지 않는다(예약분과 중복된다). 영상 파일은 uplika 에 12-28 10:19 KST 까지 보관
+- S7 index 3건 추가(유튜브·틱톡은 예약 postId), playbook 관찰 1줄
 
 ## 2026-12-20 15:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main a75dc0c 동기화. add_repo 도구는 이 세션에 없음)
