@@ -1,5 +1,14 @@
 # SureView 숏츠 실행 기록
 
+## 2026-12-26 15:12 KST 회차
+- S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main ae1c0fb 동기화. add_repo 도구는 이 세션에 없음)
+- S1 대상 없음(이미 제작됨) - list_posts(since 12-23, 12건) 시리즈별 최신 글 3건([감리사로 가는 길] 20 post_66d08412ef92ec7d, [주간 AI] post_34d9a92d445bc64a, [주간 시황] post_b84f08462a706ef0) 모두 shorts/index.json 에 있음. 12-25 22:46Z 이후 새 블로그 글 없음
+- 참고: 10:12 회차가 넘긴 확인 - 틱톡 예약 3편 모두 published (post_1560d4535e2d05e8 / post_c469cdefc80a2fb9 / post_c80a75e5cc806bbd). index 의 tiktokUrl 3건은 이미 실제 주소로 들어가 있어(ops 12:05 커밋 c17cc60) 고칠 것 없음
+- 참고: 유튜브 예약 3편(post_24c4db1ba364b857 17:10 / post_29cd91d5c43ea432 17:15 / post_6d9f64aae90d7078 17:20 KST)은 아직 scheduled(예약 시각 전). 릴스·클립 3편은 published 그대로. ai 첫 발행(post_d35fa581cda14112)의 유튜브 failed(youtube_daily_cap)는 예약분이 대신하므로 그대로 둠
+- S2~S8 건너뜀(대상 없음. 성과는 10:12 회차에 읽음)
+- ★뒤 회차가 볼 것: (12-27 회차) 유튜브 예약 3편의 발행 여부를 get_post 로 확인하고 index 의 youtubeUrl 을 실제 주소로 바꾼다. youtube_daily_cap 으로 실패했으면 그 편만 유튜브로 다시 예약한다. 세 글 모두 index 에 있으므로 다시 만들지 않는다
+- S9 끝
+
 ## 2026-12-26 10:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 34b1d91 동기화. add_repo 도구는 이 세션에 없음)
 - S1 대상 3건 - [감리사로 가는 길] 20. AI 감리 실전, AI 사업 감리에서 확인하는 다섯 가지 (post_66d08412ef92ec7d) / [주간 AI] 미 의회 AI칩 수출통제법 통과, 엔비디아 등급 강등 - Claude 5.6·GPT-Ada 공개 (post_34d9a92d445bc64a) / [주간 시황] 코스피 +1.86% 5,246 회복 - 기관이 4조 받아낸 한 주, 주도는 자동차·방산 (post_b84f08462a706ef0). 셋 다 네이버 published, index 에 없음
