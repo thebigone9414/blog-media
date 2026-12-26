@@ -10,9 +10,12 @@
 - S5 저장 성공 - 커밋 a088c2c, shorts/{gamli,ai,market}/20261226.mp4 + _cover.jpg. media_from_url 6건 등록
 - S6 ai 릴스/클립 = published·published (post_d35fa581cda14112), 유튜브 = failed(youtube_daily_cap: "Uplika's daily YouTube upload limit has run out ... refills at 2026-12-26 08:00 UTC") → 유튜브만 17:10 KST 예약(post_24c4db1ba364b857), 틱톡 = scheduled 10:43 (post_c469cdefc80a2fb9)
 - S6 market 릴스/클립 = published·published (post_275a038fffd780d9), 유튜브 = scheduled 17:15 KST (post_29cd91d5c43ea432), 틱톡 = scheduled 10:48 (post_c80a75e5cc806bbd)
-- S6 gamli 클립 = published, 릴스 = publishing(응답 시점) (post_581732d3e7f63bf6), 유튜브 = scheduled 17:20 KST (post_6d9f64aae90d7078), 틱톡 = scheduled 10:38 (post_1560d4535e2d05e8)
+- S6 gamli 릴스/클립 = published·published (post_581732d3e7f63bf6), 유튜브 = scheduled 17:20 KST (post_6d9f64aae90d7078), 틱톡 = scheduled 10:38 (post_1560d4535e2d05e8)
 - S6 실험 H: 유튜브는 예약 발행, 순서 주간 AI 17:10 → 주간 시황 17:15 → 정보시스템감리 17:20 KST. 틱톡 · 릴스 · 클립 순서는 지난주 그대로. ai 첫 발행(post_d35fa581cda14112)의 유튜브 failed 는 retry 하지 않는다(예약분과 중복된다). 영상 파일은 uplika 에 12-28 10:19 KST 까지 보관
 - S7 index 3건 추가(유튜브·틱톡은 예약 postId), playbook 관찰 1줄
+- S8 성과 읽음(12-26 10:25) - 12-19 편 유튜브 168 / 0 / 0 (정보시스템감리 편 160 → 168, 주간 두 편은 이레째 0회), 틱톡 77 / 73 / 79, 클립 0 / 0 / 0, 릴스 정보시스템감리 0. 12-12 편 유튜브 192 / 7 / 4, 틱톡 82 / 63 / 389 (주간 시황 편 346 → 389). 시청자 댓글 0건(유튜브 댓글 수 1은 운영 계정 첫 댓글). 못 읽음: 12-19 릴스 주간 2편, 12-12 릴스·클립, 12-05 이전 편, 블로그, 틱톡·클립 댓글(도구 미지원). `_analytics/history.json` 에 누적
+- ★뒤 회차가 볼 것: (15:12) 틱톡 예약 3편(post_1560d4535e2d05e8 10:38 / post_c469cdefc80a2fb9 10:43 / post_c80a75e5cc806bbd 10:48)의 발행 여부를 get_post 로 확인하고 index 의 tiktokUrl 을 실제 주소로 바꾼다. (12-27 회차) 유튜브 예약 3편(post_24c4db1ba364b857 17:10 / post_29cd91d5c43ea432 17:15 / post_6d9f64aae90d7078 17:20)의 발행 여부를 확인하고 index 의 youtubeUrl 을 실제 주소로 바꾼다. youtube_daily_cap 으로 실패했으면 그 편만 유튜브로 다시 예약한다. 세 글 모두 index 에 있으므로 다시 만들지 않는다. ai 첫 발행(post_d35fa581cda14112)의 유튜브 failed 는 retry 하지 않는다
+- S9 끝
 
 ## 2026-12-20 15:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main a75dc0c 동기화. add_repo 도구는 이 세션에 없음)
