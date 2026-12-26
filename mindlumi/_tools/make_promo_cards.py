@@ -47,5 +47,57 @@ def book(out):
     center(d, 730, '전체 책', font(M, 38), GOLD); center(d, 790, '19,000원', font(B, 84), WHITE); center(d, 905, '탈잉 · 크몽', font(M, 32), SOFT)
     center(d, 1050, '먼저 내 명반부터 무료로 열어 보세요', font(M, 36), WHITE)
     center(d, 1110, '프로필 링크  mindlumi.ai', font(B, 40), GOLD); footer(d, 5, T); im.save(f'{out}/5.jpg', quality=92)
+FACE = '_shorts/assets/mindlumi/face/'
+def faces_row(im, d, names, y, size=150):
+    """별 캐릭터 얼굴을 금테 동그라미로 한 줄 놓는다."""
+    gap = 36; total = len(names) * size + (len(names) - 1) * gap; x = (W - total) // 2
+    for nm in names:
+        f = Image.open(FACE + nm + '.png').convert('RGB').resize((size, size), Image.LANCZOS)
+        m = Image.new('L', (size * 4, size * 4), 0); ImageDraw.Draw(m).ellipse([0, 0, size * 4 - 1, size * 4 - 1], fill=255); m = m.resize((size, size), Image.LANCZOS)
+        d.ellipse([x - 5, y - 5, x + size + 5, y + size + 5], fill=GOLD); im.paste(f, (x, y), m)
+        w = d.textlength(nm, font=font(M, 26)); d.text((x + (size - w) / 2, y + size + 12), nm, font=font(M, 26), fill=SOFT); x += size + gap
+def text_slide(out, n, total, kicker, title, body, faces=None):
+    """글 카드 한 장. title · body 는 줄 목록(낱말 중간에서 끊기지 않게 줄을 직접 나눈다). 글 덩어리는 위아래 가운데에 둔다."""
+    im, d = canvas()
+    h = (80 if kicker else 0) + 104 * len(title) + 110 + sum(34 if t == '' else 70 for t in body)
+    bottom = H - 130 - (250 if faces else 0); y = max(90, (bottom - h) // 2 + 20)
+    if kicker: center(d, y, kicker, font(M, 36), GOLD); y += 80
+    for t in title: center(d, y, t, font(B, 76), WHITE); y += 104
+    y += 30; d.line([(W // 2 - 60, y), (W // 2 + 60, y)], fill=GOLD, width=3); y += 80
+    for t in body:
+        if t == '': y += 34; continue
+        center(d, y, t.lstrip('★ '), font(B if t.startswith('★') else M, 42), WHITE if t.startswith('★') else SOFT); y += 70
+    if faces: faces_row(im, d, faces, H - 360)
+    footer(d, n, total); im.save(f'{out}/{n}.jpg', quality=92)
+def rows_slide(out, n, total, kicker, title, rows, note=None):
+    """왼쪽 이름 · 오른쪽 값 표 카드. 상품명과 값은 항상 보이게."""
+    im, d = canvas(); center(d, 120, kicker, font(M, 34), GOLD); center(d, 180, title, font(B, 60), WHITE); y = 330
+    for name, sub, val in rows:
+        d.rounded_rectangle([90, y, 990, y + 150], 24, outline=GOLD, width=2)
+        d.text((130, y + 28), name, font=font(B, 44), fill=WHITE); d.text((130, y + 92), sub, font=font(M, 28), fill=SOFT)
+        w = d.textlength(val, font=font(B, 48)); d.text((950 - w, y + 48), val, font=font(B, 48), fill=GOLD); y += 180
+    if note: center(d, y + 20, note, font(M, 34), SOFT)
+    center(d, H - 190, '프로필 링크  mindlumi.ai', font(B, 42), GOLD); footer(d, n, total); im.save(f'{out}/{n}.jpg', quality=92)
+STEPS = ['① 생년월일과 태어난 시각 입력', '② 내 특성 무료로 확인', '③ 궁금한 칸만 골라 보기']
+PRICES = [('올해 흐름', '선택한 해 한 해를 달별로', '3,000원'), ('10년 흐름', '지금 들어와 있는 10년', '3,000원'),
+          ('인생 전체 흐름', '타고난 결과 평생의 큰 그림', '5,000원'), ('돈 · 일 · 사랑 · 자녀', '궁금한 영역만, 올해부터 4년의 흐름', '각 3,000원')]
+def sohan2027(out):
+    T = 5
+    text_slide(out, 1, T, '2027년 정미년', ['새해 운세,', '띠가 아니라', '내 명반에 있습니다'], ['사주를 보는 방법 가운데 하나,', '자미두수로 읽는 2027년'], ['자미', '태양', '무곡', '태음', '천기'])
+    text_slide(out, 2, T, '왜 띠로는 부족할까', ['같은 양띠라도', '명반은 다릅니다'], ['태어난 해가 같아도', '달 · 날 · 시각이 다르면', '열두 궁에 앉는 별이 달라집니다', '', '★ 그래서 한 해의 흐름도 사람마다 다릅니다'], ['천동', '염정', '천부', '탐랑', '거문'])
+    text_slide(out, 3, T, '올해 흐름 보고서', ['2027년 한 해를', '달별로 읽어 드립니다'], ['연도를 2027년으로 고르면', '그 해에 들어오는 별과 자리를 풀어 드립니다', '', '★ 왜 그렇게 읽는지 근거를 함께 보여드립니다'], ['천상', '천량', '칠살', '파군', '록존'])
+    text_slide(out, 4, T, '보는 순서', ['세 걸음이면 됩니다'], STEPS + ['', '★ 명반과 내 특성은 결제 없이 볼 수 있습니다'])
+    rows_slide(out, 5, T, 'mindlumi.ai', '값은 이렇습니다', PRICES, '내 명반 보기는 무료')
+def site(out):
+    T = 4
+    text_slide(out, 1, T, 'MindLumi 마인드루미', ['지금 그 고민,', '내 사주 어디에', '있을까요'], ['생년월일시를 넣으면', '내 명반을 무료로 펴 드립니다'], ['자미', '천부', '태양', '태음', '무곡'])
+    text_slide(out, 2, T, '보는 순서', ['세 걸음이면 됩니다'], STEPS + ['', '★ 결제 없이 내 특성부터 확인합니다'])
+    text_slide(out, 3, T, 'MindLumi가 읽는 법', ['근거를 함께', '보여드립니다'], ['어느 궁의 어느 별을 보고 읽었는지', '보고서에 같이 적습니다', '', '시기마다 명반을 다시 세워', '그 해의 흐름을 읽습니다'], ['천기', '천량', '문창', '문곡', '좌보'])
+    rows_slide(out, 4, T, 'mindlumi.ai', '값은 이렇습니다', PRICES, '내 명반 보기는 무료')
+def newyear(out):
+    T = 3
+    text_slide(out, 1, T, '2027년 정미년', ['새해 복 많이', '받으세요'], ['올 한 해도 평안하시기를 바랍니다', '', 'MindLumi 드림'], ['자미', '천기', '태양', '무곡', '천동'])
+    text_slide(out, 2, T, '새해 첫날', ['올해의 나를', '먼저 읽어 보세요'], STEPS + ['', '★ 명반과 내 특성은 무료입니다'])
+    rows_slide(out, 3, T, 'mindlumi.ai', '2027년 한 해를 보려면', PRICES[:1] + PRICES[2:3], '연도에서 2027년을 고르면 됩니다')
 if __name__ == '__main__':
-    {'book': book}[sys.argv[1]](sys.argv[2])
+    {'book': book, 'sohan2027': sohan2027, 'site': site, 'newyear': newyear}[sys.argv[1]](sys.argv[2])
