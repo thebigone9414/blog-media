@@ -1,5 +1,9 @@
 # SureView 숏츠 실행 기록
 
+## 2026-12-26 10:12 KST 회차
+- S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 34b1d91 동기화. add_repo 도구는 이 세션에 없음)
+- S1 대상 3건 - [감리사로 가는 길] 20. AI 감리 실전, AI 사업 감리에서 확인하는 다섯 가지 (post_66d08412ef92ec7d) / [주간 AI] 미 의회 AI칩 수출통제법 통과, 엔비디아 등급 강등 - Claude 5.6·GPT-Ada 공개 (post_34d9a92d445bc64a) / [주간 시황] 코스피 +1.86% 5,246 회복 - 기관이 4조 받아낸 한 주, 주도는 자동차·방산 (post_b84f08462a706ef0). 셋 다 네이버 published, index 에 없음
+
 ## 2026-12-20 15:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main a75dc0c 동기화. add_repo 도구는 이 세션에 없음)
 - S1 대상 없음(이미 제작됨) - list_posts(since 12-17, 12건) 시리즈별 최신 글 3건([감리사로 가는 길] 19 post_27a35d84d91a58a7, [주간 AI] post_00ee722515d5c120, [주간 시황] post_5a6eb242428b4268) 모두 shorts/index.json 에 있음. 12-18 22:44Z 이후 새 블로그 글 없음
