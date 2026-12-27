@@ -2,6 +2,10 @@
 
 ## 2026-12-27 15:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 동기화. add_repo 도구는 이 세션에 없음)
+- S1 대상 없음(이미 제작됨) - list_posts(since 12-24, 12건) 시리즈별 최신 글 3건([감리사로 가는 길] 20 post_66d08412ef92ec7d, [주간 AI] post_34d9a92d445bc64a, [주간 시황] post_b84f08462a706ef0) 모두 shorts/index.json 에 있음. 12-25 22:46Z 이후 새 블로그 글 없음
+- 참고: 12-26 숏츠 3편은 유튜브·릴스·클립·틱톡 모두 published 그대로. 대기·실패로 남은 채널 없음(ai 첫 발행 post_d35fa581cda14112 의 유튜브 failed 는 예약분 post_24c4db1ba364b857 로 이미 나감)
+- S2~S8 건너뜀(대상 없음)
+- S9 끝
 
 ## 2026-12-27 10:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 동기화. add_repo 도구는 이 세션에 없음)
