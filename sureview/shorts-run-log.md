@@ -2,6 +2,10 @@
 
 ## 2026-12-27 10:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 동기화. add_repo 도구는 이 세션에 없음)
+- S1 대상 없음(이미 제작됨) - list_posts(since 12-24, 12건) 시리즈별 최신 글 3건([감리사로 가는 길] 20 post_66d08412ef92ec7d, [주간 AI] post_34d9a92d445bc64a, [주간 시황] post_b84f08462a706ef0) 모두 shorts/index.json 에 있음. 12-25 22:46Z 이후 새 블로그 글 없음
+- 참고: 12-26 회차가 넘긴 확인 - 유튜브 예약 3편 모두 published (ai post_24c4db1ba364b857 watch?v=xoRla7l-k28 / market post_29cd91d5c43ea432 watch?v=j9TFqE3S27k / gamli post_6d9f64aae90d7078 watch?v=39CnBpIOAk8). index 의 youtubeUrl 3건은 이미 실제 주소로 들어가 있어 고칠 것 없음. 12-26 편은 네 채널 모두 published (ai 첫 발행 post_d35fa581cda14112 의 유튜브 failed 는 예약분으로 이미 나감)
+- S2~S8 건너뜀(대상 없음)
+- S9 끝
 
 ## 2026-12-26 15:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main ae1c0fb 동기화. add_repo 도구는 이 세션에 없음)
