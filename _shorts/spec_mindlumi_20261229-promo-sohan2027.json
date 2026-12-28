@@ -1,0 +1,65 @@
+{
+ "series": "MindLumi",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 무료로 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "cards": [
+  {
+   "dur": 20,
+   "pop": true,
+   "motion": true,
+   "theme": "violet",
+   "narration2_at": 12.3,
+   "tag": "2027 신년운세",
+   "title": "🌅 새해 운세,<br><b>띠로만</b> 보셨나요?",
+   "sub": "같은 양띠라도 명반은 사람마다 다릅니다",
+   "pill": "👇 올해 흐름 보고서에 담기는 것",
+   "col2W": 340,
+   "rows": [
+    [
+     "🌏",
+     "환경",
+     "올해의 환경 변화"
+    ],
+    [
+     "🙋",
+     "나",
+     "올해 나에게 나타나는 변화"
+    ],
+    [
+     "🌱",
+     "좋은 흐름",
+     "긍정적인 흐름"
+    ],
+    [
+     "⚠️",
+     "조심할 곳",
+     "부정적인 흐름과 실천 가이드"
+    ],
+    [
+     "🔎",
+     "영역별",
+     "나 · 자녀 · 일 · 집 영역별 특이사항"
+    ]
+   ],
+   "note": "사주를 보는 방법 가운데 하나, 자미두수",
+   "narration": "새해 운세, 띠로만 보셨나요? 같은 띠라도 태어난 달과 날, 시각이 다르면 명반이 다릅니다. 새해는 내 명반으로 읽어 보세요.",
+   "narration2": "내 명반 보기는 무료, 올해 흐름 보고서는 삼천 원입니다. 네이버에서 마인드루미를 검색하세요.",
+   "ask": "👉 올해 흐름 3,000원 · 명반 무료",
+   "ask2": "💬 2027년 가장 궁금한 것은? 댓글로",
+   "example": {
+    "src": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/mindlumi/examples/sohan-03.png",
+    "label": "올해 흐름 보고서",
+    "h": 746
+   }
+  }
+ ]
+}

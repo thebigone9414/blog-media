@@ -1,0 +1,75 @@
+{
+ "series": "MindLumi",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 무료로 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "cards": [
+  {
+   "dur": 20,
+   "pop": true,
+   "motion": true,
+   "theme": "violet",
+   "narration2_at": 12.3,
+   "tag": "마인드루미",
+   "title": "🤔 지금 그 고민,<br>내 <b>사주 어디에</b>?",
+   "sub": "생년월일시를 넣으면 내 명반을 무료로 폅니다",
+   "pill": "👇 보는 순서 세 걸음과 값",
+   "col2W": 300,
+   "rows": [
+    [
+     "✍️",
+     "입력",
+     "생년월일과 태어난 시각"
+    ],
+    [
+     "🎁",
+     "무료",
+     "내 명반과 내 특성 확인"
+    ],
+    [
+     "🔎",
+     "골라 보기",
+     "궁금한 칸만 고른다"
+    ],
+    [
+     "📅",
+     "올해 흐름",
+     "3,000원"
+    ],
+    [
+     "🧭",
+     "10년 흐름",
+     "3,000원"
+    ],
+    [
+     "🌌",
+     "인생 전체",
+     "인생 전체 흐름 5,000원"
+    ],
+    [
+     "💰",
+     "영역 넷",
+     "돈 · 일 · 사랑 · 자녀 각 3,000원"
+    ]
+   ],
+   "note": "내 명반 보기는 무료",
+   "narration": "지금 그 고민, 내 사주 어디에 있을까요? 생년월일과 태어난 시각을 넣으면 내 명반과 내 특성을 무료로 봅니다.",
+   "narration2": "궁금한 칸만 골라 보세요. 보고서는 삼천 원부터입니다. 네이버에서 마인드루미를 검색하세요.",
+   "ask": "👉 내 명반 무료 · mindlumi.ai",
+   "ask2": "💬 지금 가장 큰 고민은? 댓글로",
+   "example": {
+    "src": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/mindlumi/examples/consulting-01.png",
+    "label": "인생 전체 흐름 보고서",
+    "h": 744
+   }
+  }
+ ]
+}

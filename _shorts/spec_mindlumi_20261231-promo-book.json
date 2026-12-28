@@ -1,0 +1,69 @@
+{
+ "series": "MindLumi",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 무료로 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "cards": [
+  {
+   "dur": 20,
+   "pop": true,
+   "motion": true,
+   "theme": "violet",
+   "narration2_at": 12.3,
+   "tag": "열두 궁 책",
+   "title": "📖 내 명반,<br><b>혼자</b> 읽을 수 있을까?",
+   "sub": "책 「열두 궁으로 읽는 나의 삶」",
+   "pill": "👇 책 읽는 법 세 걸음",
+   "col2W": 300,
+   "rows": [
+    [
+     "🗝️",
+     "명반 열기",
+     "mindlumi.ai 에 생년월일시 입력"
+    ],
+    [
+     "🔍",
+     "궁 찾기",
+     "배우자는 부처궁 · 돈은 재백궁"
+    ],
+    [
+     "🃏",
+     "별 카드",
+     "그 칸에 앉은 별의 카드 한 장"
+    ],
+    [
+     "🎁",
+     "요약본",
+     "21쪽 무료 · mindlumi.ai"
+    ],
+    [
+     "📘",
+     "전체 책",
+     "PDF 165쪽 19,000원 · 탈잉 크몽"
+    ]
+   ],
+   "note": "전체 책 19,000원 · 요약본 무료",
+   "narration": "명반을 받았는데 무슨 말인지 모르겠나요? 내 명반을 펴 놓고, 궁금한 궁에 앉은 별의 카드 한 장만 읽으면 됩니다.",
+   "narration2": "요약본은 마인드루미에서 무료로 받고, 전체 책은 탈잉과 크몽에 있습니다.",
+   "ask": "👉 요약본 무료 · mindlumi.ai",
+   "ask2": "💬 가장 궁금한 궁은? 댓글로",
+   "hero": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/book/cover-square.jpg",
+   "example": {
+    "src": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/book/card-sample.jpg",
+    "h": 1331,
+    "heading": "에는 별마다 한 장씩",
+    "headingHl": "책",
+    "pill": "📖 열두 궁으로 읽는 나의 삶",
+    "foot": "👉 요약본 무료 · 전체 19,000원"
+   }
+  }
+ ]
+}
