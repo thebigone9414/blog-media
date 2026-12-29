@@ -1759,7 +1759,7 @@
    "title": "2027년 신년운세 사주로 보기 - 마인드루미 올해 흐름 보고서는 이렇게 나온다",
    "categoryId": "22",
    "naverPostId": "post_a77c12816692c66b",
-   "status": "scheduled",
+   "status": "published (12-29 05:40 칸, 12-30 06:20 확인)",
    "scheduledAt": "2026-12-29T05:40+09:00",
    "keyword": "2027년 신년운세",
    "event": "새해 홍보 주간",
@@ -1792,13 +1792,14 @@
     "maxLen": 179,
     "singleSentenceParas": 0
    },
-   "crossCheck": "하위 작업자 31항목 대조 - 지적 4건 반영"
+   "crossCheck": "하위 작업자 31항목 대조 - 지적 4건 반영",
+   "url": "https://blog.naver.com/sweetspring978/224534762607"
   },
   {
    "date": "2026-12-29",
    "type": "shorts",
    "title": "(홍보형) 새해 운세, 띠로만 보셨나요? - 올해 흐름 보고서 다섯 칸",
-   "status": "scheduled",
+   "status": "published (인스타그램 · 클립 05:40 칸, 유튜브 17:10 칸 - 12-30 06:20 확인 3/3)",
    "scheduledAt": "2026-12-29T05:40+09:00 (유튜브 17:10)",
    "event": "새해 홍보 주간",
    "example": "sohan 03",
@@ -1810,7 +1811,10 @@
    "clipPostId": "post_9ef49cc5f2808387",
    "mediaId": "med_68bcf2c311f258e3 (8,795,596 bytes, 만료 12-30 09:02)",
    "playlist": "",
-   "playlistTodo": "2027 신년운세 (PC 대화에서 넣는다)"
+   "playlistTodo": "2027 신년운세 (PC 대화에서 넣는다)",
+   "youtubeUrl": "https://www.youtube.com/watch?v=UIxkuSJcNb0",
+   "instagramUrl": "https://www.instagram.com/reel/DhgYggNTfAm/",
+   "clipUrl": "https://clip.naver.com/contents?seedMediaId=F988EBD87F0267CEFCE4024B84084030AAF1"
   },
   {
    "date": "2026-12-31",
@@ -1826,7 +1830,7 @@
    "youtubePostId": "post_1d0eb54172aa87b4",
    "snsPostId": "post_a51b386c85ca556f",
    "clipPostId": "post_ec986f13c6449a4a",
-   "mediaId": "med_0ce8d68dac844e07 (10,789,689 bytes, 만료 12-30 09:02 - 수 06:20 확인이 다시 올려 교체)",
+   "mediaId": "med_be6234206dc8a690 (12-30 06:21 다시 올려 3건 교체, 10,789,689 bytes 저장소와 같음, 만료 01-01 06:21)",
    "playlist": "",
    "playlistTodo": "자미두수 처음이라면 (PC 대화에서 넣는다)"
   },
