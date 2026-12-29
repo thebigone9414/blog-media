@@ -2,6 +2,742 @@
  "note": "매주 전략 점검이 누적한다. 최신 실행이 runs 맨 앞. 숫자는 도구가 준 값 그대로, 못 읽은 것은 unread 에 적는다.",
  "runs": [
   {
+   "checkedAt": "2026-12-30 04:55 KST",
+   "window": "2026-12-02 ~ 2026-12-30 (12-05 · 12-12 · 12-19 · 12-26 발행분)",
+   "source": "uplika get_insights (누적값, 도구 표시 기준일 12-29) · check_naver_visibility · search_youtube_videos · 댓글은 sureview/engage-log.md 12-29 21:40 회차 기록(블로그 75 · 유튜브 22 · 인스타 18편 확인)을 따름",
+   "totals": {
+    "유튜브 쇼츠": {
+     "videos": 12,
+     "views": 635,
+     "likes": 0,
+     "viewerComments": 0,
+     "byWeek": {
+      "12-26": [
+       4,
+       0,
+       0
+      ],
+      "12-19": [
+       175,
+       0,
+       0
+      ],
+      "12-12": [
+       219,
+       7,
+       4
+      ],
+      "12-05": [
+       226,
+       0,
+       0
+      ]
+     },
+     "order": "정보시스템감리 / 주간 AI / 주간 시황"
+    },
+    "틱톡": {
+     "videos": 12,
+     "views": 1197,
+     "likes": 2,
+     "viewerComments": 0,
+     "byWeek": {
+      "12-26": [
+       54,
+       56,
+       81
+      ],
+      "12-19": [
+       86,
+       73,
+       79
+      ],
+      "12-12": [
+       87,
+       63,
+       458
+      ],
+      "12-05": [
+       53,
+       40,
+       67
+      ]
+     }
+    },
+    "네이버 클립": {
+     "videos": 12,
+     "views": 53,
+     "likes": 0,
+     "byWeek": {
+      "12-26": [
+       1,
+       1,
+       0
+      ],
+      "12-19": [
+       0,
+       1,
+       0
+      ],
+      "12-12": [
+       4,
+       6,
+       12
+      ],
+      "12-05": [
+       12,
+       6,
+       10
+      ]
+     }
+    },
+    "인스타 릴스": {
+     "videos": 3,
+     "views": 2,
+     "note": "12-26 3편만 읽음(0 / 2 / 0). 보관용"
+    },
+    "네이버 블로그": {
+     "posts": 12,
+     "views": 120,
+     "likes": 4,
+     "bySeries": {
+      "정보시스템감리": 47,
+      "주간 AI": 46,
+      "주간 시황": 27
+     },
+     "byWeek": {
+      "12-26": [
+       8,
+       14,
+       8
+      ],
+      "12-19": [
+       11,
+       15,
+       4
+      ],
+      "12-12": [
+       20,
+       14,
+       12
+      ],
+      "12-05": [
+       8,
+       3,
+       3
+      ]
+     }
+    }
+   },
+   "unread": [
+    "인스타 릴스 12-05 ~ 12-19 9편(읽지 않음, 보관용)",
+    "틱톡 · 네이버 클립 댓글 내용(도구 미지원)",
+    "유튜브 예약 발행 날 주간 6편의 0회 원인",
+    "네이버 블로그 12-05 이전 글의 이번 주 조회(읽지 않음)",
+    "get_naver_visibility 블로그 성적표(기록 없음으로 빈 값 - check_naver_visibility 로 대신 읽음)",
+    "웹 검색 2회는 결과 제목만 봄"
+   ],
+   "comments": {
+    "viewer": 2,
+    "note": "engage-log 12-28 12:40 주간 지표: 이번 주 새 바깥 댓글 2건, 둘 다 네이버 블로그 12-26 글(주간 AI 짧은 반응 1 · 정보시스템감리 20편 서로이웃 인사 1). 숏츠 4채널 시청자 댓글 0건(일곱 주째)"
+   },
+   "naverSearch": {
+    "checkedAt": "2026-12-30 04:53 KST",
+    "tool": "check_naver_visibility (통합검색, 블로그 sureview26)",
+    "results": [
+     {
+      "keyword": "정보시스템감리사 응시자격",
+      "organicRank": null,
+      "note": "읽힌 7건 안에 없음. AI 브리핑 인용 없음"
+     },
+     {
+      "keyword": "정보시스템감리사 시험",
+      "organicRank": null,
+      "note": "읽힌 5건 안에 없음"
+     },
+     {
+      "keyword": "정보시스템감리사",
+      "organicRank": 4,
+      "post": "18편 좋은 감리사의 조건",
+      "note": "읽힌 6건 가운데 4위(12-23 에는 읽힌 3건 안에 없음)"
+     },
+     {
+      "keyword": "정보시스템감리사 하루",
+      "organicRank": 1,
+      "post": "19편 감리 현장의 하루",
+      "note": "읽힌 8건 가운데 1위. AI 브리핑 본문 출처 1위(문단 2개) + 18편이 3위(문단 1개) - 12-23 에는 인용 없음"
+     },
+     {
+      "keyword": "AI 사업 감리",
+      "organicRank": 2,
+      "post": "20편 AI 감리 실전",
+      "note": "읽힌 6건 가운데 2위(12편이 6위). AI 브리핑 본문 출처 3위(문단 2개)"
+     },
+     {
+      "keyword": "정보시스템감리사 하는 일",
+      "organicRank": 7,
+      "post": "18편",
+      "note": "읽힌 12건 가운데 7위, 11편이 11위"
+     },
+     {
+      "keyword": "정보시스템감리사 AI",
+      "organicRank": 2,
+      "post": "12편 숫자로 보는 감리 업계",
+      "note": "읽힌 7건 가운데 2위, 13편이 6위"
+     }
+    ]
+   },
+   "outside": {
+    "youtubeSearches": 6,
+    "notes": [
+     "「정보시스템감리사」(1개월, 쇼츠 23건): SureView 2편이 목록에 있음 - 12-05 시험 226회, 12-12 조건 219회(구독 1명). 퀴즈형 한 채널(구독 298명) 16편 43 ~ 949회, 기출풀이 앱 소개 304 · 218회, 「50대 / 은퇴를 앞둔 직장인이 준비해야 하는 이유」 120 · 173회(11 · 16초)",
+     "「코스피 이번 주」(7일, 25건): 482 ~ 6,794회. 구독 100명 이하 채널 15편이 493 ~ 1,410회. 「기관 3.7조 순매수 vs 외국인 2.3조 매도… 코스피 5,246 회복」 955회(구독 5명, 17초) - 우리 12-26 주간 시황 편과 같은 소재 · 같은 길이. 「기관 3.8조 샀다, 코스피만 오른 이유」 679회(구독 205명, 50초)",
+     "「AI 뉴스」(7일, 14건): 125,742 ~ 3,501,001회, 큰 채널. 「[모두의 AI] 오늘 주요 뉴스들이 궁금할 때」 3,501,001회(통신사 채널), 「서울에 살면 공짜로 받을 수 있다는 AI 지원금」 399,819회, 「요즘 유행하고 있다는 가짜 AI 사이트 근황」 217,159회, 「AI로 만든 가짜 서류 구별법」 202,769회",
+     "「IT 자격증 2027」(1개월, 14건): 「2027년에 따면 이득인 자격증 TOP 5」 1,280,061회(구독 1,400명, 37초), 「2027년 AI 필수 자격증 ... 1분 완벽 정리」 834회(구독 41명, 13초), 「정보처리기사 필기, 5과목→4과목! 2027년 개편」 118회(구독 28명)",
+     "「2027 증시 일정」(1개월, 23건): 「12/28(월)까지 사야 2026년 배당? 연말 증시 일정 30초 정리」 1,166회(구독 7명, 32초), 「2027년 1월 미국 증시 일정 총정리」 577회(구독 6명), 「1월 코스피 ... 2027년 1월 증시 일정 5개」 476회(구독 62명). 1 ~ 35회에 그친 것도 11건",
+     "「정보시스템감리사 하는 일」(3개월, 7건): 「정보시스템감리사 자격증, IT 경력자라면 도전할 만할까? 응시자격·시험·취업 전망」 199회(구독 10명, 10초). 나머지 6건은 한 채널(구독 0명, 50 ~ 59초 문제풀이) 0 ~ 48회"
+    ]
+   },
+   "items": [
+    {
+     "date": "2026-12-26",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 AI, 뭘 확인할까?",
+     "channel": "유튜브 쇼츠",
+     "views": 4,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=39CnBpIOAk8",
+     "note": "예약 발행 셋째(17:20 KST). 0(12-27) → 3 → 4(12-29, 사흘째). 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 AI, 뭘 확인할까?",
+     "channel": "틱톡",
+     "views": 54,
+     "likes": 1,
+     "comments": 0,
+     "url": "post_1560d4535e2d05e8",
+     "note": "댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 AI, 뭘 확인할까?",
+     "channel": "네이버 클립",
+     "views": 1,
+     "likes": 0,
+     "comments": "도구가 주지 않음",
+     "url": "post_581732d3e7f63bf6"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 AI, 뭘 확인할까?",
+     "channel": "인스타 릴스",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhZKfIYBd4q/",
+     "note": "보관용. 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 AI, 뭘 확인할까?",
+     "channel": "네이버 블로그",
+     "views": 8,
+     "likes": 1,
+     "comments": "도구 값은 운영 계정 댓글 포함 - 바깥 댓글은 comments 항목",
+     "url": "https://blog.naver.com/sureview26/224531100808"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "주간 AI",
+     "title": "카카오 하츠, 송금도 대신?",
+     "channel": "유튜브 쇼츠",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=xoRla7l-k28",
+     "note": "예약 발행 첫째(17:10 KST, 실험 H). 사흘 내내 0회 - 배포 이상으로 따로 적음. 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "주간 AI",
+     "title": "카카오 하츠, 송금도 대신?",
+     "channel": "틱톡",
+     "views": 56,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_c469cdefc80a2fb9",
+     "note": "댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "주간 AI",
+     "title": "카카오 하츠, 송금도 대신?",
+     "channel": "네이버 클립",
+     "views": 1,
+     "likes": 0,
+     "comments": "도구가 주지 않음",
+     "url": "post_d35fa581cda14112"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "주간 AI",
+     "title": "카카오 하츠, 송금도 대신?",
+     "channel": "인스타 릴스",
+     "views": 2,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhZKLTVJkYU/",
+     "note": "보관용. 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "주간 AI",
+     "title": "카카오 하츠, 송금도 대신?",
+     "channel": "네이버 블로그",
+     "views": 14,
+     "likes": 1,
+     "comments": "도구 값은 운영 계정 댓글 포함 - 바깥 댓글은 comments 항목",
+     "url": "https://blog.naver.com/sureview26/224531071288"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "주간 시황",
+     "title": "팔린 4조원, 누가 받았나?",
+     "channel": "유튜브 쇼츠",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=j9TFqE3S27k",
+     "note": "예약 발행 둘째(17:15 KST). 사흘 내내 0회 - 배포 이상으로 따로 적음. 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "주간 시황",
+     "title": "팔린 4조원, 누가 받았나?",
+     "channel": "틱톡",
+     "views": 81,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_c80a75e5cc806bbd",
+     "note": "댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "주간 시황",
+     "title": "팔린 4조원, 누가 받았나?",
+     "channel": "네이버 클립",
+     "views": 0,
+     "likes": 0,
+     "comments": "도구가 주지 않음",
+     "url": "post_275a038fffd780d9"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "주간 시황",
+     "title": "팔린 4조원, 누가 받았나?",
+     "channel": "인스타 릴스",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhZKXDih-Wn/",
+     "note": "보관용. 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "주간 시황",
+     "title": "팔린 4조원, 누가 받았나?",
+     "channel": "네이버 블로그",
+     "views": 8,
+     "likes": 0,
+     "comments": "도구 값은 운영 계정 댓글 포함 - 바깥 댓글은 comments 항목",
+     "url": "https://blog.naver.com/sureview26/224531097081"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 하루, 뭘 할까?",
+     "channel": "유튜브 쇼츠",
+     "views": 175,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=wDmpZrNAjvc",
+     "note": "예약 발행 첫째. 160(사흘째) → 168(12-26) → 175(12-29, 열흘째). 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 하루, 뭘 할까?",
+     "channel": "틱톡",
+     "views": 86,
+     "likes": 1,
+     "comments": 0,
+     "url": "post_c562c1b12a870722",
+     "note": "댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 하루, 뭘 할까?",
+     "channel": "네이버 클립",
+     "views": 0,
+     "likes": 0,
+     "comments": "도구가 주지 않음",
+     "url": "post_c6f63ba32b530dec"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 하루, 뭘 할까?",
+     "channel": "네이버 블로그",
+     "views": 11,
+     "likes": 0,
+     "comments": "도구 값은 운영 계정 댓글 포함 - 바깥 댓글은 comments 항목",
+     "url": "https://blog.naver.com/sureview26/224522424221"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 AI",
+     "title": "칩 수출 완화? 반도체지수 +11.2%",
+     "channel": "유튜브 쇼츠",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=IEHXhuxvCyQ",
+     "note": "예약 발행. 열흘째 0회. 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 AI",
+     "title": "칩 수출 완화? 반도체지수 +11.2%",
+     "channel": "틱톡",
+     "views": 73,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_6189b8a96da61f15",
+     "note": "댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 AI",
+     "title": "칩 수출 완화? 반도체지수 +11.2%",
+     "channel": "네이버 클립",
+     "views": 1,
+     "likes": 0,
+     "comments": "도구가 주지 않음",
+     "url": "post_8dfaf98ad20a5e1b"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 AI",
+     "title": "칩 수출 완화? 반도체지수 +11.2%",
+     "channel": "네이버 블로그",
+     "views": 15,
+     "likes": 1,
+     "comments": "도구 값은 운영 계정 댓글 포함 - 바깥 댓글은 comments 항목",
+     "url": "https://blog.naver.com/sureview26/224522401520"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 시황",
+     "title": "반도체 +15.2%, 코스피 한 주는?",
+     "channel": "유튜브 쇼츠",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=it1uiXhJ5HU",
+     "note": "예약 발행. 열흘째 0회. 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 시황",
+     "title": "반도체 +15.2%, 코스피 한 주는?",
+     "channel": "틱톡",
+     "views": 79,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_880a7b4c8aace318",
+     "note": "댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 시황",
+     "title": "반도체 +15.2%, 코스피 한 주는?",
+     "channel": "네이버 클립",
+     "views": 0,
+     "likes": 0,
+     "comments": "도구가 주지 않음",
+     "url": "post_6f16d091c104e389"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "주간 시황",
+     "title": "반도체 +15.2%, 코스피 한 주는?",
+     "channel": "네이버 블로그",
+     "views": 4,
+     "likes": 0,
+     "comments": "도구 값은 운영 계정 댓글 포함 - 바깥 댓글은 comments 항목",
+     "url": "https://blog.naver.com/sureview26/224522422502"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 조건, 몇 가지?",
+     "channel": "유튜브 쇼츠",
+     "views": 219,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=E_W_pNgKmeo",
+     "note": "즉시 발행. 152(사흘째) → 192(12-26, 2주 뒤) → 219(12-29, 17일째). 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 조건, 몇 가지?",
+     "channel": "틱톡",
+     "views": 87,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_83227a3d431bd453",
+     "note": "댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 조건, 몇 가지?",
+     "channel": "네이버 클립",
+     "views": 4,
+     "likes": 0,
+     "comments": "도구가 주지 않음",
+     "url": "post_05558d6533407aa6"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 조건, 몇 가지?",
+     "channel": "네이버 블로그",
+     "views": 20,
+     "likes": 0,
+     "comments": "도구 값은 운영 계정 댓글 포함 - 바깥 댓글은 comments 항목",
+     "url": "https://blog.naver.com/sureview26/224513199297"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 AI",
+     "title": "엔스케일 중단, 450억달러 약정은?",
+     "channel": "유튜브 쇼츠",
+     "views": 7,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=lSc8GBiTTg0",
+     "note": "12-13 부터 그대로. 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 AI",
+     "title": "엔스케일 중단, 450억달러 약정은?",
+     "channel": "틱톡",
+     "views": 63,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_3681dbb4d1530a8f",
+     "note": "댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 AI",
+     "title": "엔스케일 중단, 450억달러 약정은?",
+     "channel": "네이버 클립",
+     "views": 6,
+     "likes": 0,
+     "comments": "도구가 주지 않음",
+     "url": "post_253ef04337111b04"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 AI",
+     "title": "엔스케일 중단, 450억달러 약정은?",
+     "channel": "네이버 블로그",
+     "views": 14,
+     "likes": 0,
+     "comments": "도구 값은 운영 계정 댓글 포함 - 바깥 댓글은 comments 항목",
+     "url": "https://blog.naver.com/sureview26/224513162910"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 시황",
+     "title": "연준 +0.25%p, 코스피 한 주는?",
+     "channel": "유튜브 쇼츠",
+     "views": 4,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=dbjJff6s3W4",
+     "note": "12-13 부터 그대로. 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 시황",
+     "title": "연준 +0.25%p, 코스피 한 주는?",
+     "channel": "틱톡",
+     "views": 458,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_ca41f6653d26e525",
+     "note": "댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 시황",
+     "title": "연준 +0.25%p, 코스피 한 주는?",
+     "channel": "네이버 클립",
+     "views": 12,
+     "likes": 0,
+     "comments": "도구가 주지 않음",
+     "url": "post_86e6eabdd0aad7f1"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "주간 시황",
+     "title": "연준 +0.25%p, 코스피 한 주는?",
+     "channel": "네이버 블로그",
+     "views": 12,
+     "likes": 1,
+     "comments": "도구 값은 운영 계정 댓글 포함 - 바깥 댓글은 comments 항목",
+     "url": "https://blog.naver.com/sureview26/224513191329"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 시험, 40명만?",
+     "channel": "유튜브 쇼츠",
+     "views": 226,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=ZkDPeWU2B6c",
+     "note": "예약 발행 첫째. 20(사흘째) → 148(12-22) → 226(12-29, 24일째). 한 주 사이 +78. 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 시험, 40명만?",
+     "channel": "틱톡",
+     "views": 53,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_8e7f59e54c14bbfa",
+     "note": "댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 시험, 40명만?",
+     "channel": "네이버 클립",
+     "views": 12,
+     "likes": 0,
+     "comments": "도구가 주지 않음",
+     "url": "post_b20e1afd513f9037"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "정보시스템감리",
+     "title": "정보시스템감리사 시험, 40명만?",
+     "channel": "네이버 블로그",
+     "views": 8,
+     "likes": 0,
+     "comments": "도구 값은 운영 계정 댓글 포함 - 바깥 댓글은 comments 항목",
+     "url": "https://blog.naver.com/sureview26/224504753229"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 AI",
+     "title": "OpenAI 매출, 목표 20% 미달?",
+     "channel": "유튜브 쇼츠",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=yXGRPZSFBTQ",
+     "note": "예약 발행. 24일째 0회. 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 AI",
+     "title": "OpenAI 매출, 목표 20% 미달?",
+     "channel": "틱톡",
+     "views": 40,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_cfcf3e53db242d6a",
+     "note": "댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 AI",
+     "title": "OpenAI 매출, 목표 20% 미달?",
+     "channel": "네이버 클립",
+     "views": 6,
+     "likes": 0,
+     "comments": "도구가 주지 않음",
+     "url": "post_9a9a4ce759d3ef03"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 AI",
+     "title": "OpenAI 매출, 목표 20% 미달?",
+     "channel": "네이버 블로그",
+     "views": 3,
+     "likes": 0,
+     "comments": "도구 값은 운영 계정 댓글 포함 - 바깥 댓글은 comments 항목",
+     "url": "https://blog.naver.com/sureview26/224504719110"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 시황",
+     "title": "코스피 +6.63%, 누가 샀나?",
+     "channel": "유튜브 쇼츠",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=nqG8o14mHtI",
+     "note": "예약 발행. 24일째 0회. 댓글 수 1은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 시황",
+     "title": "코스피 +6.63%, 누가 샀나?",
+     "channel": "틱톡",
+     "views": 67,
+     "likes": 0,
+     "comments": 0,
+     "url": "post_81eb975e4d51f92d",
+     "note": "댓글 내용은 도구 미지원(수는 0)"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 시황",
+     "title": "코스피 +6.63%, 누가 샀나?",
+     "channel": "네이버 클립",
+     "views": 10,
+     "likes": 0,
+     "comments": "도구가 주지 않음",
+     "url": "post_f210c027dc7a96b9"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "주간 시황",
+     "title": "코스피 +6.63%, 누가 샀나?",
+     "channel": "네이버 블로그",
+     "views": 3,
+     "likes": 0,
+     "comments": "도구 값은 운영 계정 댓글 포함 - 바깥 댓글은 comments 항목",
+     "url": "https://blog.naver.com/sureview26/224504743390"
+    }
+   ]
+  },
+  {
    "checkedAt": "2026-12-26 10:25 KST",
    "window": "12-19 · 12-12 발행분",
    "source": "uplika get_insights (누적값) · list_replies(유튜브 12-19 정보시스템감리 편 1건)",
