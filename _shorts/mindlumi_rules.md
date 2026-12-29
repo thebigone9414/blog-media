@@ -189,3 +189,6 @@ cta           { naver, tistory, site: "mindlumi.ai",
 - image 는 http 주소 또는 remotion/public 아래 경로. 장면 그림은 `_shorts/assets/mindlumi/scene/<이름>/` 에 온다(WEEKLY_RUNBOOK 화요일 줄 「장면 그림 만드는 법」). 그림은 정사각 1K 로 만든다(한 장 약 0.067달러).
 - 전설이 아닌 영화형(설명 · 인물)은 카드마다 "kicker": "사주 귀인운" 처럼 준다. 안 주면 위쪽에 「자미두수 전설」 이 찍힌다(12-21). 장면 묘사에는 「no signposts, no writing anywhere」 를 넣는다(팻말 · 족자에 글자가 박혀 2장을 다시 받았다)
 - ⛔ 장면 그림이 없으면 영화형을 쓰지 않는다(캐릭터 그림 한 장을 늘려 쓰면 예전 영상의 결이 안 난다).
+
+## AI 말투 금지 10가지 (2026-12-29 운영자 지정)
+자막 · narration · 제목 · 설명란에 「또한 · 더불어 · ~를 통해 · 다양한 · 혁신적인 · 살펴보겠습니다 · 매우 중요합니다 · 시사하는 바 · 결론적으로 · 도움이 되셨길 바랍니다」 를 쓰지 않는다. 바꿔 쓰는 법은 `mindlumi/WEEKLY_RUNBOOK.md` 의 [AI 말투 금지 10가지] 표.
