@@ -1,0 +1,47 @@
+{
+ "series": "MindLumi",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 무료로 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "cards": [
+  {
+   "dur": 12,
+   "pop": true,
+   "motion": true,
+   "theme": "violet",
+   "narration2": "어느 자리에서 겹치는지는 마인드루미에서 무료로 확인하세요.",
+   "narration2_at": 8.5,
+   "tag": "2027년 재물운",
+   "title": "💰 2027년 재물의 별<br><b>겹치는 출생연도</b>",
+   "sub": "내 출생연도가 있는지 찾아보세요",
+   "rows": [
+    [
+     "록존",
+     "7년생",
+     "1957 · 1967 · 1977",
+     "1987 · 1997 · 2007"
+    ],
+    [
+     "록존",
+     "9년생",
+     "1959 · 1969 · 1979",
+     "1989 · 1999 · 2009"
+    ]
+   ],
+   "note": "설 전 출생은 전년도 기준",
+   "narration": "이천이십칠 년, 타고난 재물의 별에 그 해 재물의 별이 한 번 더 겹치는 출생연도입니다. 내 출생연도가 있나요?",
+   "pill": "👇 내 출생연도 찾기",
+   "ask": "👉 어느 자리인지 · mindlumi.ai",
+   "ask2": "💬 내 출생연도, 댓글로 남기기",
+   "faceBase": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/face/"
+  }
+ ]
+}
