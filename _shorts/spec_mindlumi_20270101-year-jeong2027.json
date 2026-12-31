@@ -1,0 +1,71 @@
+{
+ "series": "MindLumi",
+ "accent": "#a855f7",
+ "accent2": "#f5c542",
+ "footer_brand": "MindLumi",
+ "cta": {
+  "naver": "blog.naver.com/sweetspring978",
+  "tistory": "mindlumi.ai",
+  "site": "mindlumi.ai",
+  "siteLabel": "내 원반과 제2명반 무료로 보기"
+ },
+ "voice_sid": 8,
+ "voice_speed": 1.1,
+ "cards": [
+  {
+   "dur": 12,
+   "pop": true,
+   "motion": true,
+   "theme": "violet",
+   "narration2": "무엇이 겹치는지는 마인드루미에서 무료로 확인하세요.",
+   "narration2_at": 9.0,
+   "tag": "2027년 운세",
+   "title": "✨ 2027년 타고난 운이<br><b>두 배로 겹치는 해</b>",
+   "sub": "내 출생연도가 있는지 찾아보세요",
+   "rows": [
+    [
+     "태음",
+     "1957",
+     "정유년",
+     "닭띠"
+    ],
+    [
+     "천동",
+     "1967",
+     "정미년",
+     "양띠"
+    ],
+    [
+     "천기",
+     "1977",
+     "정사년",
+     "뱀띠"
+    ],
+    [
+     "거문",
+     "1987",
+     "정묘년",
+     "토끼띠"
+    ],
+    [
+     "태음",
+     "1997",
+     "정축년",
+     "소띠"
+    ],
+    [
+     "천동",
+     "2007",
+     "정해년",
+     "돼지띠"
+    ]
+   ],
+   "note": "설 전 출생은 전년도 기준",
+   "narration": "이천이십칠 년, 타고난 운이 그대로 한 번 더 겹치는 출생연도입니다. 좋은 것도 조심할 것도 두 배입니다. 내 출생연도가 있나요?",
+   "pill": "👇 7로 끝나는 출생연도",
+   "ask": "👉 무엇이 겹치는지 · mindlumi.ai",
+   "ask2": "💬 내 출생연도, 댓글로 남기기",
+   "faceBase": "https://raw.githubusercontent.com/thebigone9414/blog-media/main/_shorts/assets/mindlumi/face/"
+  }
+ ]
+}
