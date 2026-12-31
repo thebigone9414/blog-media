@@ -100,5 +100,26 @@ def newyear(out):
     text_slide(out, 1, T, '2027년 정미년', ['새해 복 많이', '받으세요'], ['올 한 해도 평안하시기를 바랍니다', '', 'MindLumi 드림'], ['자미', '천기', '태양', '무곡', '천동'])
     text_slide(out, 2, T, '새해 첫날', ['올해의 나를', '먼저 읽어 보세요'], STEPS + ['', '★ 명반과 내 특성은 무료입니다'])
     rows_slide(out, 3, T, 'mindlumi.ai', '2027년 한 해를 보려면', PRICES[:1] + PRICES[2:3], '연도에서 2027년을 고르면 됩니다')
+def list_slide(out, n, total, kicker, title, items):
+    """별 이름 - 한 줄 풀이 목록 카드. 문장은 책 표 그대로(BOOK.md)."""
+    im, d = canvas(); center(d, 90, kicker, font(M, 34), GOLD); center(d, 150, title, font(B, 58), WHITE); y = 290
+    for name, line in items:
+        d.rounded_rectangle([70, y, 1010, y + 118], 22, outline=GOLD, width=2)
+        try:
+            fc = Image.open(f'{FACE}{name}.png').convert('RGB').resize((86, 86), Image.LANCZOS); im.paste(fc, (90, y + 16))
+        except Exception: pass
+        d.text((196, y + 18), name, font=font(B, 38), fill=GOLD)
+        f = font(M, 30 if d.textlength(line, font=font(M, 32)) > 780 else 32); d.text((196, y + 68), line, font=f, fill=WHITE); y += 134
+    footer(d, n, total); im.save(f'{out}/{n}.jpg', quality=92)
+JAEBAEK = [('자미', '창고가 가득 차는 재물'), ('천기', '머리와 노력으로 버는 돈'), ('태양', '밝은 자리에서는 풍족, 어두운 자리에서는 수고'), ('무곡', '타고난 재물의 별'),
+           ('천동', '맨손으로 일구는 늦복'), ('염정', '크게 벌고 크게 잃는 기질'), ('천부', '든든한 재물 창고'), ('태음', '밝으면 창고 가득, 어두우면 흩어진다'),
+           ('탐랑', '한꺼번에 큰돈을 만지는 기운'), ('거문', '경쟁 속에서 버는 돈, 무너질 위험도 함께'), ('천상', '모자람 없이 풍족한 재물'), ('천량', '밝으면 상등의 부, 어두우면 하루살이'),
+           ('칠살', '움직이며 버는 돈'), ('파군', '자리에 따라 금은보화, 혹은 흩어짐')]
+def book_jaebaek(out):
+    T = 4
+    text_slide(out, 1, T, '책 「열두 궁으로 읽는 나의 삶」', ['내 돈복은', '어느 별에', '있을까요'], ['돈은 명반의 재백궁에서 봅니다', '그 칸에 앉은 별 하나만 찾으면 됩니다'], ['무곡', '천부', '태음', '자미', '탐랑'])
+    list_slide(out, 2, T, '재백궁 한눈에 보기 ①', '내 재백궁의 별을 찾아보세요', JAEBAEK[:7])
+    list_slide(out, 3, T, '재백궁 한눈에 보기 ②', '내 재백궁의 별을 찾아보세요', JAEBAEK[7:])
+    rows_slide(out, 4, T, '책 68~69쪽에서 옮겼습니다', '더 읽으려면', [('내 명반 열기', 'mindlumi.ai 에서 재백궁의 별 확인', '무료'), ('요약본 21쪽', 'mindlumi.ai 에서 내려받기', '무료'), ('전체 책 PDF 165쪽', '탈잉 · 크몽', '19,000원')], '별마다 카드 한 장씩 풀어 둔 책입니다')
 if __name__ == '__main__':
-    {'book': book, 'sohan2027': sohan2027, 'site': site, 'newyear': newyear}[sys.argv[1]](sys.argv[2])
+    {'book': book, 'sohan2027': sohan2027, 'site': site, 'newyear': newyear, 'book_jaebaek': book_jaebaek}[sys.argv[1]](sys.argv[2])
