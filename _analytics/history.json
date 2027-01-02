@@ -2,6 +2,99 @@
  "note": "매주 전략 점검이 누적한다. 최신 실행이 runs 맨 앞. 숫자는 도구가 준 값 그대로, 못 읽은 것은 unread 에 적는다.",
  "runs": [
   {
+   "checkedAt": "2027-01-02 10:24 KST",
+   "window": "2026-12-12 ~ 2027-01-02",
+   "source": "uplika get_insights (누적값) · list_replies(유튜브 12-26 정보시스템감리 1편만 읽음)",
+   "notRead": "12-26 릴스·클립(네이버 확장 offline), 12-19 주간 2편 유튜브·틱톡, 12-12 주간 2편·틱톡, 12-05 이전 편, 네이버 블로그, 틱톡·클립 댓글(도구 미지원), 01-02 새 2편(발행 직후·예약)",
+   "items": [
+    {
+     "date": "2026-12-26",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "title": "정보시스템감리사 AI, 뭘 확인할까?",
+     "views": 18,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=39CnBpIOAk8",
+     "note": "날짜별 0(12-27) → 3 → 4 → 5 → 12 → 18(01-01) → 18(01-02). 댓글 1건은 운영 계정 첫 댓글"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "주간 AI",
+     "channel": "유튜브 쇼츠",
+     "title": "카카오 하츠, 송금도 대신?",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=xoRla7l-k28",
+     "note": "이레째 0회(예약 발행, 배포 이상으로 따로 적음). 댓글 1건은 운영 계정"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "주간 시황",
+     "channel": "유튜브 쇼츠",
+     "title": "팔린 4조원, 누가 받았나?",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=j9TFqE3S27k",
+     "note": "이레째 0회(예약 발행, 배포 이상으로 따로 적음). 댓글 1건은 운영 계정"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "정보시스템감리",
+     "channel": "틱톡",
+     "title": "정보시스템감리사 AI, 뭘 확인할까?",
+     "views": 54,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7723428719632616724"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "주간 AI",
+     "channel": "틱톡",
+     "title": "카카오 하츠, 송금도 대신?",
+     "views": 57,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7723430028125670663"
+    },
+    {
+     "date": "2026-12-26",
+     "series": "주간 시황",
+     "channel": "틱톡",
+     "title": "팔린 4조원, 누가 받았나?",
+     "views": 81,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@sureview_2026/video/7723424848638135570"
+    },
+    {
+     "date": "2026-12-19",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "title": "정보시스템감리사 하루, 뭘 할까?",
+     "views": 175,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=wDmpZrNAjvc",
+     "note": "168(12-26) → 175(12-29) → 175(01-02)"
+    },
+    {
+     "date": "2026-12-12",
+     "series": "정보시스템감리",
+     "channel": "유튜브 쇼츠",
+     "title": "정보시스템감리사 조건, 몇 가지?",
+     "views": 223,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.youtube.com/watch?v=E_W_pNgKmeo",
+     "note": "192(12-26) → 219(12-29) → 223(01-02)"
+    }
+   ]
+  },
+  {
    "checkedAt": "2026-12-30 04:55 KST",
    "window": "2026-12-02 ~ 2026-12-30 (12-05 · 12-12 · 12-19 · 12-26 발행분)",
    "source": "uplika get_insights (누적값, 도구 표시 기준일 12-29) · check_naver_visibility · search_youtube_videos · 댓글은 sureview/engage-log.md 12-29 21:40 회차 기록(블로그 75 · 유튜브 22 · 인스타 18편 확인)을 따름",

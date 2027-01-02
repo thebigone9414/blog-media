@@ -11,6 +11,11 @@
 - S6 gamli 릴스 = published (post_070590df479f4b18, https://www.instagram.com/reel/DhrLkkrOsWR/), 클립 = publishing(네이버 확장 offline 대기열, 같은 post), 유튜브 = failed(youtube_daily_cap: "Uplika's daily YouTube upload limit has run out ... refills at 2027-01-02 08:00 UTC") → 유튜브만 17:10 KST 예약(post_663de2d927e9a447), 틱톡 = scheduled 10:33 (post_bd16adaa083015db)
 - S6 market 릴스 = publishing(확인 중) · 클립 = publishing(네이버 확장 offline 대기열) (post_2e916a264316effb), 유튜브 = scheduled 20:15 KST (post_9520c9f1b83706f5), 틱톡 = scheduled 10:38 (post_6130c6c21b62e8b5)
 - S6 실험 I 적용: 유튜브 한도(youtube_daily_cap)에 걸려 예약 발행. 정보시스템감리 17:10 KST · 주간 시황 20:15 KST(주간 AI 편은 이번 주 글이 없어 없음). gamli 첫 발행(post_070590df479f4b18)의 유튜브 failed 는 retry 하지 않는다(예약분과 중복된다). 네이버 글 2편이 아직 안 나가 유튜브 설명에 글 주소 없음. S7 index 2건 추가(커밋 976ba76)
+- S6 market 릴스 = published (https://www.instagram.com/reel/DhrLohniJEe/). 두 편 모두 클립은 publishing(네이버 확장 offline, 마지막 접속 01-01 11:18 KST. 켜지면 자동으로 나감, 대기 7일). 클립은 failed 가 아니라 대기라 다시 보내지 않음
+- S7 index 2건에 릴스 주소 반영(유튜브·틱톡은 예약 postId, 클립은 대기 postId, naverUrl 은 글이 나간 뒤 채움), playbook 관찰 1줄
+- S8 성과 읽음(01-02 10:24) - 12-26 편 유튜브 18 / 0 / 0 (정보시스템감리 편 0 → 3 → 4 → 5 → 12 → 18, 주간 두 편은 이레째 0회), 틱톡 54 / 57 / 81. 12-19 정보시스템감리 유튜브 175(그대로), 12-12 정보시스템감리 유튜브 219 → 223. 시청자 댓글 0건(유튜브 댓글 수 1은 운영 계정 첫 댓글). 못 읽음: 12-26 릴스·클립(확장 offline), 12-19 · 12-12 주간 편, 12-05 이전 편, 블로그, 틱톡·클립 댓글(도구 미지원). `_analytics/history.json` 에 누적
+- ★뒤 회차가 볼 것: (15:12) 틱톡 예약 2편(post_bd16adaa083015db 10:33 / post_6130c6c21b62e8b5 10:38)의 발행 여부를 get_post 로 확인하고 index 의 tiktokUrl 을 실제 주소로 바꾼다. (01-03 회차) 유튜브 예약 2편(post_663de2d927e9a447 17:10 / post_9520c9f1b83706f5 20:15)의 발행 여부를 확인하고 youtubeUrl 을 실제 주소로 바꾼다. youtube_daily_cap 으로 실패했으면 그 편만 유튜브로 다시 예약한다. 클립 2건(post_070590df479f4b18 · post_2e916a264316effb)이 나갔으면 clipUrl 을, 블로그 글 2편이 나갔으면 naverUrl 을 채운다. 두 글 모두 index 에 있으므로 다시 만들지 않는다. gamli 첫 발행의 유튜브 failed 는 retry 하지 않는다. 주간 AI 글이 새로 올라오면 그 편만 만든다(유튜브는 한도에 걸리면 20:10 KST 예약)
+- S9 끝
 
 ## 2026-12-27 15:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 동기화. add_repo 도구는 이 세션에 없음)
