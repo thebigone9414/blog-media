@@ -2,6 +2,12 @@
 
 ## 2027-01-02 15:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 동기화. add_repo 도구는 이 세션에 없음)
+- S1 대상 없음(이미 제작됨) - list_posts(since 12-30, 8건) 블로그 글은 [감리사로 가는 길] 21 post_c2260a36e4fcc779 · [주간 시황] post_cc6f50e65f2a838c 2건뿐이고 둘 다 shorts/index.json 에 있음. [주간 AI] 이번 주 글은 아직 없음(최신은 12-26 post_34d9a92d445bc64a, 이미 index 에 있음)
+- 참고: 10:12 회차가 넘긴 확인 - 틱톡 예약 2편 모두 published (gamli post_bd16adaa083015db video/7726063767955442965 · market post_6130c6c21b62e8b5 video/7726049602184645896). index 의 tiktokUrl 2건을 실제 주소로 바꿈
+- 참고: 유튜브 예약 2편(post_663de2d927e9a447 17:10 / post_9520c9f1b83706f5 20:15 KST)은 아직 scheduled(예약 시각 전). 릴스 2편 published 그대로. 클립 2건(post_070590df479f4b18 · post_2e916a264316effb)과 블로그 글 2편은 여전히 publishing - 네이버 확장 offline(마지막 접속 01-02 13:20 KST), 켜지면 자동으로 나감. failed 가 아니라 대기라 다시 보내지 않음
+- S2~S8 건너뜀(대상 없음. 성과는 10:12 회차에 읽음)
+- ★뒤 회차가 볼 것: (01-03 회차) 유튜브 예약 2편 발행 여부 확인 후 youtubeUrl 을 실제 주소로, youtube_daily_cap 으로 실패했으면 그 편만 다시 예약. 클립 2건이 나갔으면 clipUrl, 블로그 글 2편이 나갔으면 naverUrl 을 채운다. 주간 AI 글이 새로 올라오면 그 편만 만든다
+- S9 끝
 
 ## 2027-01-02 10:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 9942d06 동기화. add_repo 도구는 이 세션에 없음)
