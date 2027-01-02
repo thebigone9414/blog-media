@@ -347,5 +347,43 @@
   "youtubePostId": "post_6d9f64aae90d7078",
   "tiktokPostId": "post_1560d4535e2d05e8",
   "note": "규칙(정보시스템감리사 + 검색어 「AI」) · 실험 H(유튜브 셋째, youtube_daily_cap 으로 17:20 KST 예약 발행) · ask 번호 고르기 꼴 · 캡션 첫 줄 훅 + 커버 지정"
+ },
+ {
+  "date": "2027-01-02",
+  "series": "감리사로 가는 길",
+  "postId": "post_c2260a36e4fcc779",
+  "naverUrl": "",
+  "mp4Url": "https://raw.githubusercontent.com/thebigone9414/blog-media/3823a0f660f04955ade6efc5ba335494b8f93926/shorts/gamli/20270102.mp4",
+  "youtubeUrl": "예약 post_663de2d927e9a447",
+  "reelsUrl": "",
+  "tiktokUrl": "예약 post_bd16adaa083015db",
+  "clipUrl": "대기 post_070590df479f4b18",
+  "hookType": "question",
+  "title": "정보시스템감리사 하는 일, 데이터?",
+  "ask": "더 어려운 건? 1 라벨 2 분리",
+  "format": "violet-3scene",
+  "shortsPostId": "post_070590df479f4b18",
+  "youtubePostId": "post_663de2d927e9a447",
+  "tiktokPostId": "post_bd16adaa083015db",
+  "note": "실험 J(검색어 자리에 「하는 일」) · 실험 I(youtube_daily_cap 으로 17:10 KST 예약 발행) · ask 번호 고르기 꼴 · 캡션 첫 줄 훅 + 커버 지정 · 블로그 글이 네이버 확장 대기 중이라 네이버 글 주소 없이 올림 · 클립은 확장 대기열"
+ },
+ {
+  "date": "2027-01-02",
+  "series": "주간 시황",
+  "postId": "post_cc6f50e65f2a838c",
+  "naverUrl": "",
+  "mp4Url": "https://raw.githubusercontent.com/thebigone9414/blog-media/3823a0f660f04955ade6efc5ba335494b8f93926/shorts/market/20270102.mp4",
+  "youtubeUrl": "예약 post_9520c9f1b83706f5",
+  "reelsUrl": "",
+  "tiktokUrl": "예약 post_6130c6c21b62e8b5",
+  "clipUrl": "대기 post_2e916a264316effb",
+  "hookType": "question",
+  "title": "개인 2.2조, 누가 받았나?",
+  "ask": "더 눈에 띈 건? 1 코스닥 2 개인",
+  "format": "violet-3scene",
+  "shortsPostId": "post_2e916a264316effb",
+  "youtubePostId": "post_9520c9f1b83706f5",
+  "tiktokPostId": "post_6130c6c21b62e8b5",
+  "note": "주간 시황 기본 꼴(수급 주체) · 실험 I(youtube_daily_cap 으로 20:15 KST 예약 발행) · ask 번호 고르기 꼴 · 캡션 첫 줄 훅 + 커버 지정 · 블로그 글이 네이버 확장 대기 중이라 네이버 글 주소 없이 올림 · 클립은 확장 대기열"
  }
 ]
