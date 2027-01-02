@@ -3,6 +3,8 @@
 ## 2027-01-02 10:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 9942d06 동기화. add_repo 도구는 이 세션에 없음)
 - S1 대상 2건 - [감리사로 가는 길] 21. AI 학습 데이터 검증, 데이터가 전부다 (post_c2260a36e4fcc779) / [주간 시황] 코스피 -1.31%, 코스닥 +5.68% - 반도체에서 2차전지·바이오로 이동한 폐장 주간 (post_cc6f50e65f2a838c). 둘 다 status publishing(네이버 확장 offline 대기) - 본문은 uplika 기록에 있어 영상은 만들고 네이버 글 주소는 빼고 올린다. [주간 AI] 이번 주 글 없음(list_posts since 12-30 2건에 없음. 최신은 12-26 post_34d9a92d445bc64a 로 이미 index 에 있음) - 주간 AI 편은 만들지 않는다
+- S2 설치 성공 (sherpa-onnx, npm rc=0)
+- S3 gamli 렌더 성공(18.58초) / market 렌더 성공(18.05초)
 
 ## 2026-12-27 15:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 동기화. add_repo 도구는 이 세션에 없음)
