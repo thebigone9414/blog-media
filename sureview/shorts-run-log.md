@@ -8,6 +8,9 @@
 - 적용: strategy 맨 위(12-30 일곱째 점검) 실험 J(21편 글 제목에 수험·직업 낱말이 없어 검색어 자리에 「하는 일」) · 실험 I(유튜브 순서 정보시스템감리 → 주간 시황, 한도에 걸리면 정보시스템감리 17:10 · 주간 시황 20:15 KST 예약) · 주간 시황 기본 꼴(수급 주체 「개인 2.2조, 누가 받았나?」) · ask 번호 고르기 꼴 · 캡션 첫 줄 훅 + 커버
 - S4 gamli · market 검증 통과 - 두 편 모두 1080x1920 + 오디오, 3장면(0.8초 훅 · 9초 표 · 끝 1초 전 블로그 안내) 직접 확인: 잘림·겹침·줄 넘침 없음, 표와 주소 줄 y 1400 위, 3장에 blog.naver.com/sureview26 보임, MindLumi 문구 없음. 표·음성·blog.sub 를 원문과 직접 대조 + 서브에이전트 교차 점검: 수치·날짜·이름 불일치 0건. 고친 것 없음
 - S5 저장 성공 - 커밋 3823a0f, shorts/{gamli,market}/20270102.mp4 + _cover.jpg
+- S6 gamli 릴스 = published (post_070590df479f4b18, https://www.instagram.com/reel/DhrLkkrOsWR/), 클립 = publishing(네이버 확장 offline 대기열, 같은 post), 유튜브 = failed(youtube_daily_cap: "Uplika's daily YouTube upload limit has run out ... refills at 2027-01-02 08:00 UTC") → 유튜브만 17:10 KST 예약(post_663de2d927e9a447), 틱톡 = scheduled 10:33 (post_bd16adaa083015db)
+- S6 market 릴스 = publishing(확인 중) · 클립 = publishing(네이버 확장 offline 대기열) (post_2e916a264316effb), 유튜브 = scheduled 20:15 KST (post_9520c9f1b83706f5), 틱톡 = scheduled 10:38 (post_6130c6c21b62e8b5)
+- S6 실험 I 적용: 유튜브 한도(youtube_daily_cap)에 걸려 예약 발행. 정보시스템감리 17:10 KST · 주간 시황 20:15 KST(주간 AI 편은 이번 주 글이 없어 없음). gamli 첫 발행(post_070590df479f4b18)의 유튜브 failed 는 retry 하지 않는다(예약분과 중복된다). 네이버 글 2편이 아직 안 나가 유튜브 설명에 글 주소 없음. S7 index 2건 추가(커밋 976ba76)
 
 ## 2026-12-27 15:12 KST 회차
 - S0 저장소 준비 성공 (작업 폴더에 clone 되어 있음, origin/main 동기화. add_repo 도구는 이 세션에 없음)
